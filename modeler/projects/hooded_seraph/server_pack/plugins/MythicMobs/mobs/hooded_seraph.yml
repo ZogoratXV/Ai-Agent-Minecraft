@@ -48,6 +48,17 @@ HoodedSeraph:
   - skill{s=Seraph_Slam} @target ~onTimer:40
   # volo verso il bersaglio quando e' lontano
   - skill{s=Seraph_Flight} @target ~onTimer:60
+  # danni ambientali annullati del tutto: niente vita persa e niente lampeggio rosso del modello
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FIRE}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FIRE_TICK}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=LAVA}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=HOT_FLOOR}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FALL}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=SUFFOCATION}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=DROWNING}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=CONTACT}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FREEZE}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=CRAMMING}
   - skill{s=Seraph_Death} @self ~onDeath
   # DEBUG: togli il # qui sotto per vedere in chat cosa lo ferisce (poi rimettilo)
   # - message{m="&7[Seraph] danno <skill.var.damage-amount> da <skill.var.damage-cause>"} @PlayersInRadius{r=30} ~onDamaged

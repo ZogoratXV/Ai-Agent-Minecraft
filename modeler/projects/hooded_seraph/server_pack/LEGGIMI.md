@@ -17,6 +17,7 @@
 
 ## Comportamento del mob
 - Mob normale: nessuna bossbar, despawn come gli altri mob. Base VINDICATOR (nessuna bruciatura al sole) + PreventSunburn. Bersagli solo giocatori: non attacca i villager.
+- Immune ai danni ambientali (caduta, fuoco, lava, soffocamento, annegamento, cactus): lo feriscono solo giocatori e mob.
 - Comparsa: animazione `spawn`, fermo per 2,6 s.
 - Attacco base: affondo di lancia, danno 8 a tempo con l'animazione (il danno vanilla è annullato).
 - Schianto (ogni ~12 s se un bersaglio è entro 7 blocchi): salta, ricade e colpisce 10 nel raggio di 5 blocchi con spinta.
@@ -27,3 +28,5 @@
 - `meg reload` segnala errori sul modello → mandami il log.
 - Se la tua versione di ModelEngine non accetta `state{...}`, usa il nome che riporta la sua wiki
   (nelle versioni recenti esiste anche `animation{...}`): basta sostituirlo nel file skills.
+
+- Per capire cosa ferisce il mob: in `mobs/hooded_seraph.yml` togli il `#` dalla riga DEBUG, `mm reload`, evoca un mob nuovo: in chat compare la causa di ogni danno.

@@ -17,6 +17,17 @@ HoodedSeraph:
     PreventItemPickup: true
     PreventOtherDrops: true
     Silent: true
+  # immune ai danni ambientali: caduta (salto del volo), fuoco/sole, soffocamento, magma.
+  # Lo feriscono solo giocatori e mob.
+  DamageModifiers:
+  - FALL 0
+  - FIRE 0
+  - FIRE_TICK 0
+  - LAVA 0
+  - HOT_FLOOR 0
+  - SUFFOCATION 0
+  - DROWNING 0
+  - CONTACT 0
   AIGoalSelectors:
   - clear
   - meleeattack
@@ -38,3 +49,5 @@ HoodedSeraph:
   # volo verso il bersaglio quando e' lontano
   - skill{s=Seraph_Flight} @target ~onTimer:60
   - skill{s=Seraph_Death} @self ~onDeath
+  # DEBUG: togli il # qui sotto per vedere in chat cosa lo ferisce (poi rimettilo)
+  # - message{m="&7[Seraph] danno <skill.var.damage-amount> da <skill.var.damage-cause>"} @PlayersInRadius{r=30} ~onDamaged

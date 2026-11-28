@@ -1,0 +1,45 @@
+# The Hooded Seraph — boss (MythicMobs + ModelEngine)
+# Spawn: /mm mobs spawn HoodedSeraph
+HoodedSeraph:
+  Type: ZOMBIE
+  Display: '&f&lIl Serafino Incappucciato'
+  Health: 800
+  Damage: 12
+  Armor: 12
+  BossBar:
+    Enabled: true
+    Title: '&f&lIl Serafino Incappucciato'
+    Range: 48
+    Color: WHITE
+    Style: SEGMENTED_10
+  Options:
+    MovementSpeed: 0.24
+    FollowRange: 40
+    KnockbackResistance: 1
+    Baby: false
+    PreventSunburn: true
+    PreventItemPickup: true
+    PreventOtherDrops: true
+    Silent: true
+    Despawn: false
+  AIGoalSelectors:
+  - clear
+  - meleeattack
+  - randomstroll
+  - lookatplayers
+  AITargetSelectors:
+  - clear
+  - attacker
+  - players
+  Skills:
+  # modello ModelEngine (idle, walk e death partono da soli)
+  - model{mid=hooded_seraph} @self ~onSpawn
+  - skill{s=Seraph_Spawn} @self ~onSpawn
+  # attacco base: il danno vanilla viene annullato e applicato a tempo con l'affondo
+  - cancelevent ~onAttack
+  - skill{s=Seraph_Thrust} @target ~onAttack
+  # secondo attacco: salto e schianto ad area
+  - skill{s=Seraph_Slam} @target ~onTimer:40
+  # volo verso il bersaglio quando e' lontano
+  - skill{s=Seraph_Flight} @target ~onTimer:60
+  - skill{s=Seraph_Death} @self ~onDeath

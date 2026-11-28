@@ -1,27 +1,20 @@
-# The Hooded Seraph — boss (MythicMobs + ModelEngine)
+# The Hooded Seraph — mob (MythicMobs + ModelEngine)
+# Base WITHER_SKELETON: non brucia al sole, immune al fuoco, nessuna conversione.
 # Spawn: /mm mobs spawn HoodedSeraph
 HoodedSeraph:
-  Type: ZOMBIE
+  Type: WITHER_SKELETON
   Display: '&f&lIl Serafino Incappucciato'
-  Health: 800
-  Damage: 12
-  Armor: 12
-  BossBar:
-    Enabled: true
-    Title: '&f&lIl Serafino Incappucciato'
-    Range: 48
-    Color: WHITE
-    Style: SEGMENTED_10
+  Health: 100
+  Damage: 8
+  Armor: 6
   Options:
     MovementSpeed: 0.24
     FollowRange: 40
     KnockbackResistance: 1
-    Baby: false
-    PreventSunburn: true
+    PreventRandomEquipment: true
     PreventItemPickup: true
     PreventOtherDrops: true
     Silent: true
-    Despawn: false
   AIGoalSelectors:
   - clear
   - meleeattack

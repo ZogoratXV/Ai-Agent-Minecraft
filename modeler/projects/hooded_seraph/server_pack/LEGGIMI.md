@@ -15,12 +15,13 @@
 - Bone `hitbox` (1,1 × 2,9 blocchi): non si vede, definisce la hitbox. Per cambiarla modifica il cubo in Blockbench.
 - Animazioni: `idle`, `walk`, `death` (automatiche in ModelEngine), `spawn`, `attack`, `attack2`, `fly` (lanciate dalle skill).
 
-## Comportamento del boss
+## Comportamento del mob
+- Mob normale: nessuna bossbar, despawn come gli altri mob. Base WITHER_SKELETON (non brucia di giorno).
 - Comparsa: animazione `spawn`, fermo per 2,6 s.
-- Attacco base: affondo di lancia, danno 12 a tempo con l'animazione (il danno vanilla è annullato).
-- Schianto (ogni ~12 s se un bersaglio è entro 7 blocchi): salta, ricade e colpisce 16 nel raggio di 5 blocchi con spinta.
+- Attacco base: affondo di lancia, danno 8 a tempo con l'animazione (il danno vanilla è annullato).
+- Schianto (ogni ~12 s se un bersaglio è entro 7 blocchi): salta, ricade e colpisce 10 nel raggio di 5 blocchi con spinta.
 - Volo (ogni ~20 s se il bersaglio è oltre 8 blocchi): vola verso di lui.
-- Valori (vita 800, danni, cooldown) modificabili nei due .yml.
+- Valori (vita 100, danni, cooldown) modificabili nei due .yml.
 
 ## Se qualcosa non va
 - `meg reload` segnala errori sul modello → mandami il log.

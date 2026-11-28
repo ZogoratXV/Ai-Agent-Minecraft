@@ -22,7 +22,7 @@ Seraph_ThrustHit:
   TargetConditions:
   - distance{d=<4.5} true
   Skills:
-  - damage{a=12}
+  - damage{a=8}
   - throw{velocity=4;velocityY=2}
   - particle{p=crit;a=15;y=1}
 
@@ -43,7 +43,7 @@ Seraph_Slam:
 
 Seraph_SlamHit:
   Skills:
-  - damage{a=16}
+  - damage{a=10}
   - throw{velocity=8;velocityY=4}
 
 # volo (animazione "fly", in loop finche' e' in aria)

@@ -24,6 +24,8 @@ export interface Cube {
   inflate: number;
   mirror?: boolean;
   faces: Partial<Record<FaceDir, Face>>;
+  /** pezzi ritagliati dalla stessa tela dipinta (uvRegionOf): possono condividere pixel di proposito */
+  uvGroup?: string;
 }
 
 export interface Group {

@@ -124,6 +124,7 @@ export function partialUvOverlaps(m: Model): string[] {
   for (let i = 0; i < r.length; i++)
     for (let j = i + 1; j < r.length; j++) {
       if (r[i].tex !== r[j].tex) continue;
+      if (r[i].group && r[i].group === r[j].group) continue; // stessa tela dipinta: sovrapposizione voluta
       const a = r[i].rect, b = r[j].rect;
       const ix = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x), iy = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
       if (ix <= 0.01 || iy <= 0.01) continue;

@@ -180,6 +180,11 @@ export function buildModel(spec: ModelSpec): BuildResult {
     } else root.push(g.node);
   }
 
+  const uvGroupOf = (name: string, depth = 0): string | undefined => {
+    const c = spec.cubes.find((x) => x.name === name);
+    if (!c || depth > 8) return undefined;
+    return c.uvRegionOf ?? (c.uvFrom ? uvGroupOf(c.uvFrom, depth + 1) : undefined);
+  };
   for (const c of spec.cubes) {
     const center: Vec3 = [0, 1, 2].map((i) => (c.from[i] + c.to[i]) / 2) as Vec3;
     const faces: Partial<Record<FaceDir, Face>> = {};
@@ -200,6 +205,7 @@ export function buildModel(spec: ModelSpec): BuildResult {
       inflate: c.inflate ?? 0,
       mirror: !!c.mirrorUv,
       faces,
+      ...(uvGroupOf(c.name) ? { uvGroup: uvGroupOf(c.name) } : {}),
     };
     const node: OutlineNode = { kind: "cube", cube };
     if (c.uvOnly) continue; // solo tela di pittura
@@ -228,8 +234,8 @@ export function buildModel(spec: ModelSpec): BuildResult {
 }
 
 /** Rettangoli UV (pixel) di tutte le facce di un modello qualsiasi, per overlay e analisi. */
-export function faceRects(m: Model): { cube: string; dir: FaceDir; tex: number; rect: Rect; size: [number, number] }[] {
-  const out: { cube: string; dir: FaceDir; tex: number; rect: Rect; size: [number, number] }[] = [];
+export function faceRects(m: Model): { cube: string; dir: FaceDir; tex: number; rect: Rect; size: [number, number]; group?: string }[] {
+  const out: { cube: string; dir: FaceDir; tex: number; rect: Rect; size: [number, number]; group?: string }[] = [];
   const walk = (ns: OutlineNode[]) => {
     for (const n of ns) {
       if (n.kind === "group") walk(n.children);
@@ -242,7 +248,7 @@ export function faceRects(m: Model): { cube: string; dir: FaceDir; tex: number; 
           const sx = t.img.width / t.uvWidth, sy = t.img.height / t.uvHeight;
           const x1 = Math.min(f.uv[0], f.uv[2]) * sx, x2 = Math.max(f.uv[0], f.uv[2]) * sx;
           const y1 = Math.min(f.uv[1], f.uv[3]) * sy, y2 = Math.max(f.uv[1], f.uv[3]) * sy;
-          out.push({ cube: n.cube.name, dir: d, tex: f.texture, rect: { x: x1, y: y1, w: x2 - x1, h: y2 - y1 }, size: faceSize(n.cube, d) });
+          out.push({ cube: n.cube.name, dir: d, tex: f.texture, rect: { x: x1, y: y1, w: x2 - x1, h: y2 - y1 }, size: faceSize(n.cube, d), group: n.cube.uvGroup });
         }
     }
   };

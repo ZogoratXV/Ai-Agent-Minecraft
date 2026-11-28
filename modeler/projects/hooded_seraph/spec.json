@@ -984,7 +984,7 @@
         4
       ],
       "to": [
-        24,
+        28,
         49,
         4
       ],
@@ -994,14 +994,14 @@
       "name": "wing_out_r",
       "bone": "RightWingTip",
       "from": [
-        24,
+        20,
         5,
-        4
+        4.1
       ],
       "to": [
         64,
         49,
-        4
+        4.1
       ],
       "uvRegionOf": "wing_r"
     },
@@ -1009,7 +1009,7 @@
       "name": "wing_in_l",
       "bone": "LeftWing",
       "from": [
-        -24,
+        -28,
         5,
         4
       ],
@@ -1027,12 +1027,12 @@
       "from": [
         -64,
         5,
-        4
+        4.1
       ],
       "to": [
-        -24,
+        -20,
         49,
-        4
+        4.1
       ],
       "uvFrom": "wing_out_r",
       "mirrorUv": true

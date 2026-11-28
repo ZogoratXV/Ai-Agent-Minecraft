@@ -16,7 +16,7 @@
 - Animazioni: `idle`, `walk`, `death` (automatiche in ModelEngine), `spawn`, `attack`, `attack2`, `fly` (lanciate dalle skill).
 
 ## Comportamento del mob
-- Mob normale: nessuna bossbar, despawn come gli altri mob. Base WITHER_SKELETON (non brucia di giorno).
+- Mob normale: nessuna bossbar, despawn come gli altri mob. Base VINDICATOR (nessuna bruciatura al sole) + PreventSunburn. Bersagli solo giocatori: non attacca i villager.
 - Comparsa: animazione `spawn`, fermo per 2,6 s.
 - Attacco base: affondo di lancia, danno 8 a tempo con l'animazione (il danno vanilla è annullato).
 - Schianto (ogni ~12 s se un bersaglio è entro 7 blocchi): salta, ricade e colpisce 10 nel raggio di 5 blocchi con spinta.

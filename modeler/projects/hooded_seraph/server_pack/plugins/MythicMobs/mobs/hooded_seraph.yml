@@ -1,8 +1,9 @@
 # The Hooded Seraph — mob (MythicMobs + ModelEngine)
-# Base WITHER_SKELETON: non brucia al sole, immune al fuoco, nessuna conversione.
+# Base VINDICATOR: non ha alcuna logica di bruciatura al sole (gli scheletri, wither compresi, si incendiano comunque).
+# PreventSunburn come ulteriore sicurezza.
 # Spawn: /mm mobs spawn HoodedSeraph
 HoodedSeraph:
-  Type: WITHER_SKELETON
+  Type: VINDICATOR
   Display: '&f&lIl Serafino Incappucciato'
   Health: 100
   Damage: 8
@@ -11,6 +12,7 @@ HoodedSeraph:
     MovementSpeed: 0.24
     FollowRange: 40
     KnockbackResistance: 1
+    PreventSunburn: true
     PreventRandomEquipment: true
     PreventItemPickup: true
     PreventOtherDrops: true

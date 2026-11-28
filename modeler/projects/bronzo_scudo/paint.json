@@ -1,0 +1,75 @@
+{
+  "palette": {
+    "bz0": "#4a1f30",
+    "bz1": "#8c3a2c",
+    "bz2": "#c4612f",
+    "bz3": "#e8933c",
+    "bz4": "#f8c164",
+    "bz5": "#fff2c0",
+    "gb0": "#26142a",
+    "gb1": "#4a2534",
+    "gb2": "#6e3a38",
+    "gb3": "#9a5a40",
+    "gb4": "#c8844e",
+    "lt0": "#170f1c",
+    "lt1": "#2b1a26",
+    "lt2": "#43282e",
+    "lt3": "#5e3a36",
+    "rd0": "#5a1230",
+    "rd1": "#9a1e34",
+    "rd2": "#d6343c",
+    "rd3": "#ff6a55"
+  },
+  "ramps": {},
+  "ops": [
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "*"
+      },
+      "color": "bz3"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "rim*",
+          "stud*",
+          "crest",
+          "rivet*"
+        ]
+      },
+      "color": "gb3"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "boss_gem",
+          "grip_ring*"
+        ]
+      },
+      "color": "rd2"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "strap*",
+          "grip"
+        ]
+      },
+      "color": "lt2"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "rib",
+          "boss_mid"
+        ]
+      },
+      "color": "bz4"
+    }
+  ]
+}

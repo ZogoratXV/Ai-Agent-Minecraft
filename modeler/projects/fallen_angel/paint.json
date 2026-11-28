@@ -24,10 +24,33 @@
     "e2": "#e8741a",
     "e3": "#ffb238",
     "e4": "#ffe9a0",
-    "b0": "#24201f",
-    "b1": "#433c39",
-    "b2": "#6a6059",
-    "b3": "#928679"
+    "b0": "#1e1511",
+    "b1": "#4b3b2f",
+    "b2": "#8c7760",
+    "b3": "#c4ae8a",
+    "b4": "#e4d4b2",
+    "rp0": "#0b0911",
+    "rp1": "#1a1626",
+    "rp2": "#463a6c",
+    "rs0": "#0d0a15",
+    "rs1": "#1f192e",
+    "rs2": "#52437c",
+    "rc0": "#120e1d",
+    "rc1": "#2a2140",
+    "rc2": "#6b58a0",
+    "np0": "#0b0a10",
+    "np1": "#1a1722",
+    "np2": "#3e3658",
+    "ns0": "#0c0b13",
+    "ns1": "#1e1a28",
+    "ns2": "#483e63",
+    "nc0": "#110e17",
+    "nc1": "#272134",
+    "nc2": "#5d4f80",
+    "wo": "#060509",
+    "x0": "#0a0706",
+    "x1": "#21150f",
+    "xo": "#050303"
   },
   "ramps": {},
   "ops": [
@@ -371,7 +394,6 @@
         "cubes": [
           "buckle",
           "anchor_r",
-          "halo_*",
           "sword_guard",
           "sword_quillon_r",
           "sword_pommel"
@@ -407,7 +429,6 @@
       "target": {
         "cubes": [
           "buckle",
-          "halo_*",
           "sword_guard",
           "sword_pommel"
         ],
@@ -422,7 +443,6 @@
       "target": {
         "cubes": [
           "buckle",
-          "halo_*",
           "sword_guard",
           "anchor_r"
         ],
@@ -1206,177 +1226,6 @@
     {
       "op": "pattern",
       "target": {
-        "cubes": "halo_t",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "rows": [
-        "gGg"
-      ],
-      "key": {
-        "g": "g2",
-        "G": "g3"
-      },
-      "x": 0,
-      "y": 0,
-      "tile": false,
-      "anchor": "top-left"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "halo_t",
-        "faces": [
-          "west"
-        ]
-      },
-      "color": "e3"
-    },
-    {
-      "op": "pattern",
-      "target": {
-        "cubes": "halo_b",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "rows": [
-        "gEgG"
-      ],
-      "key": {
-        "g": "g2",
-        "G": "g3",
-        "E": "e2"
-      },
-      "x": 0,
-      "y": 0,
-      "tile": false,
-      "anchor": "top-left"
-    },
-    {
-      "op": "pattern",
-      "target": {
-        "cubes": "halo_r",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "rows": [
-        "G",
-        "g",
-        "F",
-        "g"
-      ],
-      "key": {
-        "g": "g2",
-        "G": "g3",
-        "F": "e3"
-      },
-      "x": 0,
-      "y": 0,
-      "tile": false,
-      "anchor": "top-left"
-    },
-    {
-      "op": "pattern",
-      "target": {
-        "cubes": "halo_l",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "rows": [
-        "E",
-        "g"
-      ],
-      "key": {
-        "g": "g2",
-        "E": "e2"
-      },
-      "x": 0,
-      "y": 0,
-      "tile": false,
-      "anchor": "top-left"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "halo_l",
-        "faces": [
-          "up"
-        ]
-      },
-      "color": "e3"
-    },
-    {
-      "op": "pattern",
-      "target": {
-        "cubes": "halo_tr",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "rows": [
-        "GgGg"
-      ],
-      "key": {
-        "g": "g2",
-        "G": "g3"
-      },
-      "x": 0,
-      "y": 0,
-      "tile": false,
-      "anchor": "top-left"
-    },
-    {
-      "op": "pattern",
-      "target": {
-        "cubes": "halo_br",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "rows": [
-        "gGgE"
-      ],
-      "key": {
-        "g": "g2",
-        "G": "g3",
-        "E": "e2"
-      },
-      "x": 0,
-      "y": 0,
-      "tile": false,
-      "anchor": "top-left"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "halo_frag"
-      },
-      "color": "g3"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "halo_frag",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "color": "e3"
-    },
-    {
-      "op": "pattern",
-      "target": {
         "cubes": "fist_r",
         "faces": [
           "east",
@@ -1854,20 +1703,20 @@
         ]
       },
       "rows": [
-        "D20D",
-        "E31E",
-        "E31E",
-        "F31E",
-        "F31F",
-        "H31F",
-        "F31F",
-        "F31F",
-        "F21F",
-        "H31F",
-        "F31F",
-        "F31F",
+        "F11F",
         "F31H",
-        "F11F"
+        "F31F",
+        "F31F",
+        "H31F",
+        "F21F",
+        "F31F",
+        "F31F",
+        "H31F",
+        "F31F",
+        "F31E",
+        "E31E",
+        "E31E",
+        "D20D"
       ],
       "key": {
         "0": "a0",
@@ -1900,7 +1749,7 @@
       "target": {
         "cubes": "sword_blade",
         "faces": [
-          "down"
+          "up"
         ]
       },
       "rows": [
@@ -1925,8 +1774,8 @@
         ]
       },
       "rows": [
-        "FE",
-        "HF"
+        "HF",
+        "FE"
       ],
       "key": {
         "E": "e2",
@@ -1945,7 +1794,7 @@
         "faces": [
           "east",
           "west",
-          "down"
+          "up"
         ]
       },
       "color": "e3"
@@ -1992,6 +1841,16 @@
       "color": "g3"
     },
     {
+      "op": "fill",
+      "target": {
+        "cubes": "sword_quillon_r",
+        "faces": [
+          "up"
+        ]
+      },
+      "color": "g4"
+    },
+    {
       "op": "pattern",
       "target": {
         "cubes": "sword_grip",
@@ -2034,6 +1893,16 @@
       "y": 0,
       "tile": false,
       "anchor": "top-left"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "sword_pommel",
+        "faces": [
+          "down"
+        ]
+      },
+      "color": "g1"
     },
     {
       "op": "pattern",
@@ -2363,19 +2232,48 @@
         ]
       },
       "rows": [
-        "3223322323322332232",
-        "1110111D1101111D110"
+        "4334433434433443343",
+        "2112D1121112E1121D1"
       ],
       "key": {
-        "0": "b0",
         "1": "b1",
         "2": "b2",
         "3": "b3",
-        "D": "e1"
+        "4": "b4",
+        "D": "e1",
+        "E": "e2"
       },
       "x": 0,
       "y": 0,
       "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": [
+          "wbone1_l",
+          "wbone2_l",
+          "wbone3_l"
+        ],
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "rows": [
+        "43",
+        "21"
+      ],
+      "key": {
+        "1": "b1",
+        "2": "b2",
+        "3": "b3",
+        "4": "b4"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": true,
       "anchor": "top-left"
     },
     {
@@ -2388,13 +2286,15 @@
         ]
       },
       "rows": [
-        "3223232D22323220"
+        "4334E3443D433420"
       ],
       "key": {
         "0": "b0",
         "2": "b2",
         "3": "b3",
-        "D": "e1"
+        "4": "b4",
+        "D": "e1",
+        "E": "e2"
       },
       "x": 0,
       "y": 0,
@@ -2414,7 +2314,7 @@
           "up"
         ]
       },
-      "color": "b3"
+      "color": "b4"
     },
     {
       "op": "fill",
@@ -2429,7 +2329,17 @@
           "down"
         ]
       },
-      "color": "b0"
+      "color": "b1"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "wdigit_l",
+        "faces": [
+          "east"
+        ]
+      },
+      "color": "e2"
     },
     {
       "op": "feathers",
@@ -2443,113 +2353,91 @@
       "rows": [
         {
           "from": [
-            14,
-            7
+            16,
+            6
           ],
           "to": [
-            27,
-            9
-          ],
-          "count": 4,
-          "angleFrom": 8,
-          "angleTo": 27,
-          "lengthFrom": 25,
-          "lengthTo": 27,
-          "width": 7,
-          "colors": [
-            "#0a0a16",
-            "#191a33",
-            "#444a85"
-          ],
-          "outline": "#08070d"
-        },
-        {
-          "from": [
-            32,
-            10
-          ],
-          "to": [
-            35,
+            37,
             11
           ],
-          "count": 2,
-          "angleFrom": 36,
-          "angleTo": 42,
-          "lengthFrom": 26,
-          "lengthTo": 27,
+          "count": 7,
+          "angleFrom": 10,
+          "angleTo": 44,
+          "lengthFrom": 28,
+          "lengthTo": 30,
           "width": 7,
           "colors": [
-            "#0a0a16",
-            "#191a33",
-            "#444a85"
+            "rp0",
+            "rp1",
+            "rp2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            4,
+            5,
             14
           ],
           "to": [
-            16,
+            18,
             6
           ],
           "count": 5,
           "angleFrom": 2,
           "angleTo": 10,
-          "lengthFrom": 22,
-          "lengthTo": 24,
+          "lengthFrom": 23,
+          "lengthTo": 26,
           "width": 7,
           "colors": [
-            "#0c0a16",
-            "#1e1a30",
-            "#4a4278"
+            "rs0",
+            "rs1",
+            "rs2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            3,
+            4,
             15
           ],
           "to": [
-            19,
+            21,
             5
           ],
           "count": 7,
           "angleFrom": 4,
           "angleTo": 18,
-          "lengthFrom": 8,
-          "lengthTo": 9,
-          "width": 5.5,
-          "colors": [
-            "#100c18",
-            "#251f38",
-            "#5a4d88"
-          ],
-          "outline": "#08070d"
-        },
-        {
-          "from": [
-            22,
-            5
-          ],
-          "to": [
-            34,
-            10
-          ],
-          "count": 5,
-          "angleFrom": 22,
-          "angleTo": 36,
           "lengthFrom": 9,
           "lengthTo": 10,
           "width": 5.5,
           "colors": [
-            "#100c18",
-            "#251f38",
-            "#5a4d88"
+            "rc0",
+            "rc1",
+            "rc2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
+        },
+        {
+          "from": [
+            24,
+            5
+          ],
+          "to": [
+            37,
+            11
+          ],
+          "count": 5,
+          "angleFrom": 22,
+          "angleTo": 36,
+          "lengthFrom": 10,
+          "lengthTo": 11,
+          "width": 5.5,
+          "colors": [
+            "rc0",
+            "rc1",
+            "rc2"
+          ],
+          "outline": "wo"
         }
       ]
     },
@@ -2565,113 +2453,91 @@
       "rows": [
         {
           "from": [
-            42,
-            7
+            44,
+            6
           ],
           "to": [
-            29,
-            9
-          ],
-          "count": 4,
-          "angleFrom": -8,
-          "angleTo": -27,
-          "lengthFrom": 25,
-          "lengthTo": 27,
-          "width": 7,
-          "colors": [
-            "#0d0c13",
-            "#1d1b26",
-            "#3c3850"
-          ],
-          "outline": "#08070d"
-        },
-        {
-          "from": [
-            24,
-            10
-          ],
-          "to": [
-            21,
+            23,
             11
           ],
-          "count": 2,
-          "angleFrom": -36,
-          "angleTo": -42,
-          "lengthFrom": 26,
-          "lengthTo": 27,
+          "count": 7,
+          "angleFrom": -10,
+          "angleTo": -44,
+          "lengthFrom": 28,
+          "lengthTo": 30,
           "width": 7,
           "colors": [
-            "#0d0c13",
-            "#1d1b26",
-            "#3c3850"
+            "np0",
+            "np1",
+            "np2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            52,
+            55,
             14
           ],
           "to": [
-            40,
+            42,
             6
           ],
           "count": 5,
           "angleFrom": -2,
           "angleTo": -10,
-          "lengthFrom": 22,
-          "lengthTo": 24,
+          "lengthFrom": 23,
+          "lengthTo": 26,
           "width": 7,
           "colors": [
-            "#0e0c14",
-            "#211e2a",
-            "#433d56"
+            "ns0",
+            "ns1",
+            "ns2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            53,
+            56,
             15
           ],
           "to": [
-            37,
+            39,
             5
           ],
           "count": 7,
           "angleFrom": -4,
           "angleTo": -18,
-          "lengthFrom": 8,
-          "lengthTo": 9,
-          "width": 5.5,
-          "colors": [
-            "#110f17",
-            "#27232f",
-            "#4a4459"
-          ],
-          "outline": "#08070d"
-        },
-        {
-          "from": [
-            34,
-            5
-          ],
-          "to": [
-            22,
-            10
-          ],
-          "count": 5,
-          "angleFrom": -22,
-          "angleTo": -36,
           "lengthFrom": 9,
           "lengthTo": 10,
           "width": 5.5,
           "colors": [
-            "#110f17",
-            "#27232f",
-            "#4a4459"
+            "nc0",
+            "nc1",
+            "nc2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
+        },
+        {
+          "from": [
+            36,
+            5
+          ],
+          "to": [
+            23,
+            11
+          ],
+          "count": 5,
+          "angleFrom": -22,
+          "angleTo": -36,
+          "lengthFrom": 10,
+          "lengthTo": 11,
+          "width": 5.5,
+          "colors": [
+            "nc0",
+            "nc1",
+            "nc2"
+          ],
+          "outline": "wo"
         }
       ]
     },
@@ -2687,135 +2553,135 @@
       "rows": [
         {
           "from": [
-            24,
+            16,
             6
           ],
           "to": [
-            28,
+            20,
             7
           ],
           "count": 2,
-          "angleFrom": 14,
-          "angleTo": 20,
-          "lengthFrom": 24,
-          "lengthTo": 26,
+          "angleFrom": 10,
+          "angleTo": 16,
+          "lengthFrom": 27,
+          "lengthTo": 28,
           "width": 7,
           "colors": [
-            "#0d0c13",
-            "#1d1b26",
-            "#3c3850"
+            "np0",
+            "np1",
+            "np2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            33,
-            9
+            28,
+            8
           ],
           "to": [
-            36,
-            10
+            37,
+            11
           ],
-          "count": 2,
-          "angleFrom": 32,
-          "angleTo": 38,
+          "count": 3,
+          "angleFrom": 30,
+          "angleTo": 44,
           "lengthFrom": 15,
-          "lengthTo": 12,
-          "width": 4,
+          "lengthTo": 11,
+          "width": 4.5,
           "colors": [
-            "#0b0908",
-            "#1d1513",
-            "#c4561a"
+            "x0",
+            "x1",
+            "e2"
           ],
-          "outline": "#050404"
+          "outline": "xo"
         },
         {
           "from": [
-            4,
+            5,
             14
           ],
           "to": [
             8,
-            11
+            12
           ],
           "count": 2,
           "angleFrom": 2,
           "angleTo": 4,
-          "lengthFrom": 21,
-          "lengthTo": 22,
+          "lengthFrom": 23,
+          "lengthTo": 24,
           "width": 7,
           "colors": [
-            "#0e0c14",
-            "#211e2a",
-            "#433d56"
+            "ns0",
+            "ns1",
+            "ns2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            12,
-            8
+            11,
+            10
           ],
           "to": [
-            17,
-            6
+            16,
+            7
           ],
           "count": 3,
-          "angleFrom": 7,
-          "angleTo": 11,
+          "angleFrom": 6,
+          "angleTo": 9,
           "lengthFrom": 16,
           "lengthTo": 12,
-          "width": 4,
+          "width": 4.5,
           "colors": [
-            "#0b0908",
-            "#1d1513",
-            "#c4561a"
+            "x0",
+            "x1",
+            "e2"
           ],
-          "outline": "#050404"
+          "outline": "xo"
         },
         {
           "from": [
-            3,
+            4,
             15
           ],
           "to": [
-            19,
+            21,
             5
           ],
           "count": 7,
           "angleFrom": 4,
           "angleTo": 18,
-          "lengthFrom": 8,
-          "lengthTo": 9,
+          "lengthFrom": 9,
+          "lengthTo": 10,
           "width": 5.5,
           "colors": [
-            "#110f17",
-            "#27232f",
-            "#4a4459"
+            "nc0",
+            "nc1",
+            "nc2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            22,
+            24,
             5
           ],
           "to": [
-            28,
-            7
+            34,
+            9
           ],
-          "count": 3,
+          "count": 4,
           "angleFrom": 22,
-          "angleTo": 28,
+          "angleTo": 32,
           "lengthFrom": 7,
-          "lengthTo": 6,
+          "lengthTo": 5,
           "width": 4.5,
           "colors": [
-            "#0b0908",
-            "#1d1513",
-            "#a8420c"
+            "x0",
+            "x1",
+            "e2"
           ],
-          "outline": "#050404"
+          "outline": "xo"
         }
       ]
     },
@@ -2831,137 +2697,325 @@
       "rows": [
         {
           "from": [
-            32,
+            44,
             6
           ],
           "to": [
-            28,
+            40,
             7
           ],
           "count": 2,
-          "angleFrom": -14,
-          "angleTo": -20,
-          "lengthFrom": 24,
-          "lengthTo": 26,
+          "angleFrom": -10,
+          "angleTo": -16,
+          "lengthFrom": 27,
+          "lengthTo": 28,
           "width": 7,
           "colors": [
-            "#0a0a16",
-            "#191a33",
-            "#444a85"
+            "rp0",
+            "rp1",
+            "rp2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            23,
-            9
+            32,
+            8
           ],
           "to": [
-            20,
-            10
+            23,
+            11
           ],
-          "count": 2,
-          "angleFrom": -32,
-          "angleTo": -38,
+          "count": 3,
+          "angleFrom": -30,
+          "angleTo": -44,
           "lengthFrom": 15,
-          "lengthTo": 12,
-          "width": 4,
+          "lengthTo": 11,
+          "width": 4.5,
           "colors": [
-            "#0b0908",
-            "#1d1513",
-            "#c4561a"
+            "x0",
+            "x1",
+            "e2"
           ],
-          "outline": "#050404"
+          "outline": "xo"
         },
         {
           "from": [
-            52,
+            55,
             14
           ],
           "to": [
-            48,
-            11
+            52,
+            12
           ],
           "count": 2,
           "angleFrom": -2,
           "angleTo": -4,
-          "lengthFrom": 21,
-          "lengthTo": 22,
+          "lengthFrom": 23,
+          "lengthTo": 24,
           "width": 7,
           "colors": [
-            "#0c0a16",
-            "#1e1a30",
-            "#4a4278"
+            "rs0",
+            "rs1",
+            "rs2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            44,
-            8
+            49,
+            10
           ],
           "to": [
-            39,
-            6
+            44,
+            7
           ],
           "count": 3,
-          "angleFrom": -7,
-          "angleTo": -11,
+          "angleFrom": -6,
+          "angleTo": -9,
           "lengthFrom": 16,
           "lengthTo": 12,
-          "width": 4,
+          "width": 4.5,
           "colors": [
-            "#0b0908",
-            "#1d1513",
-            "#c4561a"
+            "x0",
+            "x1",
+            "e2"
           ],
-          "outline": "#050404"
+          "outline": "xo"
         },
         {
           "from": [
-            53,
+            56,
             15
           ],
           "to": [
-            37,
+            39,
             5
           ],
           "count": 7,
           "angleFrom": -4,
           "angleTo": -18,
-          "lengthFrom": 8,
-          "lengthTo": 9,
+          "lengthFrom": 9,
+          "lengthTo": 10,
           "width": 5.5,
           "colors": [
-            "#100c18",
-            "#251f38",
-            "#5a4d88"
+            "rc0",
+            "rc1",
+            "rc2"
           ],
-          "outline": "#08070d"
+          "outline": "wo"
         },
         {
           "from": [
-            34,
+            36,
             5
           ],
           "to": [
-            28,
-            7
+            26,
+            9
           ],
-          "count": 3,
+          "count": 4,
           "angleFrom": -22,
-          "angleTo": -28,
+          "angleTo": -32,
           "lengthFrom": 7,
-          "lengthTo": 6,
+          "lengthTo": 5,
           "width": 4.5,
           "colors": [
-            "#0b0908",
-            "#1d1513",
-            "#a8420c"
+            "x0",
+            "x1",
+            "e2"
           ],
-          "outline": "#050404"
+          "outline": "xo"
         }
       ]
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "sword_blade",
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "rows": [
+        "F11F",
+        "F31F",
+        "F31F",
+        "H31F",
+        "F31F",
+        "F21F",
+        "F31H",
+        "F31F",
+        "F31F",
+        "F31F",
+        "E31E",
+        "E31E",
+        "E21E",
+        "D20D"
+      ],
+      "key": {
+        "0": "a0",
+        "1": "a1",
+        "2": "a2",
+        "3": "a3",
+        "D": "e1",
+        "E": "e2",
+        "F": "e3",
+        "H": "e4"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "sword_blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "rows": [
+        "H",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "E",
+        "E",
+        "D"
+      ],
+      "key": {
+        "D": "e1",
+        "E": "e2",
+        "F": "e3",
+        "H": "e4"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "sword_blade",
+        "faces": [
+          "up"
+        ]
+      },
+      "rows": [
+        "E",
+        "1",
+        "1",
+        "E"
+      ],
+      "key": {
+        "1": "a1",
+        "E": "e2"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "sword_tip_a",
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "rows": [
+        "HF",
+        "FE"
+      ],
+      "key": {
+        "E": "e2",
+        "F": "e3",
+        "H": "e4"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "sword_guard",
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "rows": [
+        "Gg2F2gG"
+      ],
+      "key": {
+        "2": "a2",
+        "g": "g2",
+        "G": "g3",
+        "F": "e3"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "sword_guard",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "color": "g3"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "sword_pommel",
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "rows": [
+        "GF"
+      ],
+      "key": {
+        "G": "g3",
+        "F": "e3"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "sword_quillon_r",
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "color": "g3"
     }
   ]
 }

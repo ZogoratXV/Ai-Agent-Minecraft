@@ -26,20 +26,6 @@
       ]
     },
     {
-      "name": "Halo",
-      "parent": "Head",
-      "pivot": [
-        0,
-        46,
-        6.5
-      ],
-      "rotation": [
-        15,
-        0,
-        -12
-      ]
-    },
-    {
       "name": "RightArm",
       "parent": "Body",
       "pivot": [
@@ -62,9 +48,9 @@
         0
       ],
       "rotation": [
-        10,
-        0,
-        33
+        -7.827,
+        -1.658,
+        -11.887
       ]
     },
     {
@@ -132,7 +118,7 @@
       ],
       "rotation": [
         0,
-        30,
+        28,
         4
       ]
     },
@@ -613,160 +599,6 @@
       ]
     },
     {
-      "name": "halo_t",
-      "bone": "Halo",
-      "from": [
-        -1,
-        50.5,
-        6
-      ],
-      "to": [
-        2,
-        51.5,
-        7
-      ]
-    },
-    {
-      "name": "halo_b",
-      "bone": "Halo",
-      "from": [
-        -2,
-        40.5,
-        6
-      ],
-      "to": [
-        2,
-        41.5,
-        7
-      ]
-    },
-    {
-      "name": "halo_r",
-      "bone": "Halo",
-      "from": [
-        4.5,
-        44,
-        6
-      ],
-      "to": [
-        5.5,
-        48,
-        7
-      ]
-    },
-    {
-      "name": "halo_l",
-      "bone": "Halo",
-      "from": [
-        -5.5,
-        44,
-        6
-      ],
-      "to": [
-        -4.5,
-        46,
-        7
-      ]
-    },
-    {
-      "name": "halo_tr",
-      "bone": "Halo",
-      "from": [
-        1.54,
-        49.04,
-        5.8
-      ],
-      "to": [
-        5.54,
-        50.04,
-        6.8
-      ],
-      "pivot": [
-        3.54,
-        49.54,
-        6.3
-      ],
-      "rotation": [
-        0,
-        0,
-        -45
-      ]
-    },
-    {
-      "name": "halo_br",
-      "bone": "Halo",
-      "from": [
-        1.54,
-        41.96,
-        5.8
-      ],
-      "to": [
-        5.54,
-        42.96,
-        6.8
-      ],
-      "pivot": [
-        3.54,
-        42.46,
-        6.3
-      ],
-      "rotation": [
-        0,
-        0,
-        45
-      ]
-    },
-    {
-      "name": "halo_bl",
-      "bone": "Halo",
-      "from": [
-        -5.54,
-        41.96,
-        5.8
-      ],
-      "to": [
-        -1.54,
-        42.96,
-        6.8
-      ],
-      "pivot": [
-        -3.54,
-        42.46,
-        6.3
-      ],
-      "rotation": [
-        0,
-        0,
-        -45
-      ],
-      "uvFrom": "halo_br",
-      "mirrorUv": true
-    },
-    {
-      "name": "halo_frag",
-      "bone": "Halo",
-      "from": [
-        -5.2,
-        49.6,
-        6
-      ],
-      "to": [
-        -4.2,
-        50.6,
-        7
-      ],
-      "pivot": [
-        -4.7,
-        50.1,
-        6.5
-      ],
-      "rotation": [
-        0,
-        0,
-        30
-      ]
-    },
-    {
       "name": "arm_r",
       "bone": "RightArm",
       "from": [
@@ -1169,17 +1001,51 @@
       ]
     },
     {
+      "name": "sword_pommel",
+      "bone": "Sword",
+      "from": [
+        5,
+        12,
+        -1
+      ],
+      "to": [
+        7,
+        13,
+        1
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
+      ]
+    },
+    {
       "name": "sword_grip",
       "bone": "Sword",
       "from": [
         5.5,
-        12,
+        13,
         -0.5
       ],
       "to": [
         6.5,
-        18,
+        20,
         0.5
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
       ],
       "hideFaces": [
         "up",
@@ -1187,101 +1053,136 @@
       ]
     },
     {
-      "name": "sword_pommel",
-      "bone": "Sword",
-      "from": [
-        5,
-        18,
-        -1
-      ],
-      "to": [
-        7,
-        19,
-        1
-      ]
-    },
-    {
       "name": "sword_guard",
       "bone": "Sword",
       "from": [
-        1.5,
-        11,
-        -1
+        5,
+        20,
+        -3.5
       ],
       "to": [
-        10.5,
-        12,
-        1
+        7,
+        21,
+        3.5
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
       ]
     },
     {
       "name": "sword_quillon_r",
       "bone": "Sword",
       "from": [
-        9.5,
-        10,
-        -0.5
+        5.5,
+        21,
+        2.5
       ],
       "to": [
-        10.5,
-        11,
-        0.5
+        6.5,
+        22,
+        3.5
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
       ],
       "hideFaces": [
-        "up"
+        "down"
       ]
     },
     {
       "name": "sword_quillon_l",
       "bone": "Sword",
       "from": [
-        1.5,
-        10,
-        -0.5
+        5.5,
+        21,
+        -3.5
       ],
       "to": [
-        2.5,
-        11,
-        0.5
+        6.5,
+        22,
+        -2.5
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
       ],
       "hideFaces": [
-        "up"
+        "down"
       ],
-      "uvFrom": "sword_quillon_r",
-      "mirrorUv": true
+      "uvFrom": "sword_quillon_r"
     },
     {
       "name": "sword_blade",
       "bone": "Sword",
       "from": [
-        4,
-        -3,
-        -0.5
+        5.5,
+        21,
+        -2
       ],
       "to": [
-        8,
-        11,
-        0.5
+        6.5,
+        35,
+        2
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
       ],
       "hideFaces": [
-        "up"
+        "down"
       ]
     },
     {
       "name": "sword_tip_a",
       "bone": "Sword",
       "from": [
-        5,
-        -5,
-        -0.5
+        5.5,
+        35,
+        -1
       ],
       "to": [
-        7,
-        -3,
-        0.5
+        6.5,
+        37,
+        1
+      ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
       ],
       "hideFaces": [
-        "up"
+        "down"
       ]
     },
     {
@@ -1289,16 +1190,26 @@
       "bone": "Sword",
       "from": [
         5.5,
-        -6,
+        37,
         -0.5
       ],
       "to": [
         6.5,
-        -5,
+        38,
         0.5
       ],
+      "pivot": [
+        6,
+        15.5,
+        0
+      ],
+      "rotation": [
+        -60,
+        0,
+        0
+      ],
       "hideFaces": [
-        "up"
+        "down"
       ]
     },
     {
@@ -1564,11 +1475,11 @@
       "bone": "RightWing",
       "from": [
         2,
-        8,
+        6,
         3.5
       ],
       "to": [
-        58,
+        62,
         48,
         3.5
       ],
@@ -1579,7 +1490,7 @@
       "bone": "RightWing",
       "from": [
         2,
-        8,
+        6,
         3.5
       ],
       "to": [
@@ -1594,11 +1505,11 @@
       "bone": "RightWingTip",
       "from": [
         20,
-        8,
+        6,
         3.6
       ],
       "to": [
-        58,
+        62,
         48,
         3.6
       ],
@@ -1704,8 +1615,8 @@
       "name": "wing_lc",
       "bone": "LeftWing",
       "from": [
-        -58,
-        8,
+        -62,
+        6,
         3.5
       ],
       "to": [
@@ -1720,7 +1631,7 @@
       "bone": "LeftWing",
       "from": [
         -30,
-        8,
+        6,
         3.5
       ],
       "to": [
@@ -1734,8 +1645,8 @@
       "name": "wing_out_l",
       "bone": "LeftWingTip",
       "from": [
-        -58,
-        8,
+        -62,
+        6,
         3.6
       ],
       "to": [

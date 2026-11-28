@@ -176,7 +176,7 @@ export function artistTools() {
             const worn = await renderOnPlayer(st.model);
             fs.writeFileSync(path.join(dir, "worn.png"), worn);
             content.push(img(worn));
-          } else if (st.model.display?.head) {
+          } else if (st.model.display?.head && !st.model.display?.thirdperson_righthand && !st.model.display?.thirdperson_lefthand) {
             const head = await renderOnHead(st.model);
             fs.writeFileSync(path.join(dir, "onhead.png"), head);
             content.push(img(head));

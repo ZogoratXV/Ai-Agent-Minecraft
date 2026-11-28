@@ -878,6 +878,274 @@
         ]
       ],
       "color": "gb3"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "rows": [
+        "5433203213"
+      ],
+      "key": {
+        "0": "bz0",
+        "1": "bz1",
+        "2": "bz2",
+        "3": "bz3",
+        "4": "bz4",
+        "5": "bz5"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": true,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "rows": [
+        "5433322213",
+        "5433322213",
+        "5433322213",
+        "5433212213",
+        "5433202213"
+      ],
+      "key": {
+        "0": "bz0",
+        "1": "bz1",
+        "2": "bz2",
+        "3": "bz3",
+        "4": "bz4",
+        "5": "bz5"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "rows": [
+        "5433203213",
+        "4322102102",
+        "4322102102",
+        "4322102102",
+        "4322102102"
+      ],
+      "key": {
+        "0": "bz0",
+        "1": "bz1",
+        "2": "bz2",
+        "3": "bz3",
+        "4": "bz4",
+        "5": "bz5"
+      },
+      "x": 0,
+      "y": 45,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pixels",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "points": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          33
+        ]
+      ],
+      "color": "bz5"
+    },
+    {
+      "op": "pixels",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "points": [
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          3,
+          31
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          29
+        ]
+      ],
+      "color": "bz4"
+    },
+    {
+      "op": "pixels",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "points": [
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          7,
+          28
+        ],
+        [
+          8,
+          27
+        ]
+      ],
+      "color": "bz3"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "east"
+        ]
+      },
+      "color": "bz4"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "west"
+        ]
+      },
+      "color": "bz2"
+    },
+    {
+      "op": "rect",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "east"
+        ]
+      },
+      "x": 0,
+      "y": 46,
+      "w": 2,
+      "h": 5,
+      "color": "bz3"
+    },
+    {
+      "op": "rect",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "west"
+        ]
+      },
+      "x": 0,
+      "y": 46,
+      "w": 2,
+      "h": 5,
+      "color": "bz1"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "blade_tip",
+        "faces": [
+          "east"
+        ]
+      },
+      "color": "bz4"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "blade_tip",
+        "faces": [
+          "up"
+        ]
+      },
+      "color": "bz3"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "north",
+          "south"
+        ]
+      },
+      "rows": [
+        "5433203213",
+        "4322102102",
+        "4322102102",
+        "4322102102",
+        "4322102102",
+        "4322102102"
+      ],
+      "key": {
+        "0": "bz0",
+        "1": "bz1",
+        "2": "bz2",
+        "3": "bz3",
+        "4": "bz4",
+        "5": "bz5"
+      },
+      "x": 0,
+      "y": 45,
+      "tile": false,
+      "anchor": "top-left"
     }
   ]
 }

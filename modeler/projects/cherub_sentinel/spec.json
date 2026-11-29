@@ -1,0 +1,1042 @@
+{
+  "name": "cherub_sentinel",
+  "output": "model",
+  "format": "bedrock",
+  "pixelsPerUnit": 1,
+  "texture": {
+    "width": 128,
+    "height": 128
+  },
+  "bones": [
+    {
+      "name": "Body",
+      "pivot": [
+        0,
+        13,
+        0
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Body",
+      "pivot": [
+        0,
+        19,
+        0
+      ]
+    },
+    {
+      "name": "RightArm",
+      "parent": "Body",
+      "pivot": [
+        5.5,
+        17,
+        0
+      ],
+      "rotation": [
+        40,
+        0,
+        10
+      ]
+    },
+    {
+      "name": "Censer",
+      "parent": "RightArm",
+      "pivot": [
+        5.5,
+        11.5,
+        0
+      ],
+      "rotation": [
+        -39.57,
+        -6.408,
+        -7.69
+      ]
+    },
+    {
+      "name": "LeftArm",
+      "parent": "Body",
+      "pivot": [
+        -5.5,
+        17,
+        0
+      ],
+      "rotation": [
+        12,
+        0,
+        -16
+      ]
+    },
+    {
+      "name": "RightWing",
+      "parent": "Body",
+      "pivot": [
+        2,
+        16,
+        4.2
+      ],
+      "rotation": [
+        0,
+        -25,
+        28
+      ]
+    },
+    {
+      "name": "RightWingTip",
+      "parent": "RightWing",
+      "pivot": [
+        13.2,
+        23.953,
+        4.2
+      ]
+    },
+    {
+      "name": "LeftWing",
+      "parent": "Body",
+      "pivot": [
+        -2,
+        16,
+        4.2
+      ],
+      "rotation": [
+        0,
+        25,
+        -28
+      ]
+    },
+    {
+      "name": "LeftWingTip",
+      "parent": "LeftWing",
+      "pivot": [
+        -13.2,
+        23.953,
+        4.2
+      ]
+    },
+    {
+      "name": "RightWingLow",
+      "parent": "Body",
+      "pivot": [
+        2,
+        14,
+        4.1
+      ],
+      "rotation": [
+        0,
+        -12,
+        -8
+      ]
+    },
+    {
+      "name": "LeftWingLow",
+      "parent": "Body",
+      "pivot": [
+        -2,
+        14,
+        4.1
+      ],
+      "rotation": [
+        0,
+        12,
+        8
+      ]
+    },
+    {
+      "name": "RightLeg",
+      "pivot": [
+        2,
+        12,
+        0
+      ],
+      "rotation": [
+        10,
+        0,
+        3
+      ]
+    },
+    {
+      "name": "LeftLeg",
+      "pivot": [
+        -2,
+        12,
+        0
+      ],
+      "rotation": [
+        -5,
+        0,
+        -4
+      ]
+    }
+  ],
+  "cubes": [
+    {
+      "name": "chest",
+      "bone": "Body",
+      "from": [
+        -4,
+        15,
+        -3
+      ],
+      "to": [
+        4,
+        19,
+        3
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "sash",
+      "bone": "Body",
+      "from": [
+        -4.5,
+        13,
+        -3.5
+      ],
+      "to": [
+        4.5,
+        15,
+        3.5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "clasp",
+      "bone": "Body",
+      "from": [
+        -1,
+        13,
+        -4.5
+      ],
+      "to": [
+        1,
+        15,
+        -3.5
+      ],
+      "hideFaces": [
+        "south",
+        "down"
+      ]
+    },
+    {
+      "name": "skirt",
+      "bone": "Body",
+      "from": [
+        -5,
+        10,
+        -4
+      ],
+      "to": [
+        5,
+        13,
+        4
+      ]
+    },
+    {
+      "name": "head",
+      "bone": "Head",
+      "from": [
+        -5,
+        19,
+        -4.5
+      ],
+      "to": [
+        5,
+        28,
+        4.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "diadem",
+      "bone": "Head",
+      "from": [
+        -5.5,
+        25,
+        -5
+      ],
+      "to": [
+        5.5,
+        26,
+        5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "gem",
+      "bone": "Head",
+      "from": [
+        -0.5,
+        24.5,
+        -6
+      ],
+      "to": [
+        0.5,
+        26.5,
+        -4
+      ],
+      "hideFaces": [
+        "south"
+      ]
+    },
+    {
+      "name": "hair_top",
+      "bone": "Head",
+      "from": [
+        -5.5,
+        26,
+        -5
+      ],
+      "to": [
+        5.5,
+        29,
+        5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "hair_back",
+      "bone": "Head",
+      "from": [
+        -5.5,
+        22,
+        3
+      ],
+      "to": [
+        5.5,
+        25,
+        5
+      ],
+      "hideFaces": [
+        "up",
+        "north"
+      ]
+    },
+    {
+      "name": "crown",
+      "bone": "Head",
+      "from": [
+        -4.5,
+        29,
+        -4
+      ],
+      "to": [
+        4.5,
+        30,
+        4
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "tuft",
+      "bone": "Head",
+      "from": [
+        -1,
+        29,
+        -5
+      ],
+      "to": [
+        2,
+        31,
+        -2
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "fringe",
+      "bone": "Head",
+      "from": [
+        -4,
+        25.5,
+        -6
+      ],
+      "to": [
+        -1,
+        28.5,
+        -4
+      ],
+      "hideFaces": [
+        "south"
+      ]
+    },
+    {
+      "name": "curl_r_a",
+      "bone": "Head",
+      "from": [
+        4.5,
+        23,
+        -2.5
+      ],
+      "to": [
+        6.5,
+        27,
+        1.5
+      ],
+      "hideFaces": [
+        "west"
+      ]
+    },
+    {
+      "name": "curl_r_b",
+      "bone": "Head",
+      "from": [
+        4.5,
+        19.5,
+        -1.5
+      ],
+      "to": [
+        7.5,
+        22.5,
+        2.5
+      ],
+      "hideFaces": [
+        "west"
+      ]
+    },
+    {
+      "name": "curl_l_a",
+      "bone": "Head",
+      "from": [
+        -6.5,
+        23,
+        -2.5
+      ],
+      "to": [
+        -4.5,
+        27,
+        1.5
+      ],
+      "hideFaces": [
+        "east"
+      ],
+      "uvFrom": "curl_r_a",
+      "mirrorUv": true
+    },
+    {
+      "name": "curl_l_b",
+      "bone": "Head",
+      "from": [
+        -7.5,
+        19.5,
+        -1.5
+      ],
+      "to": [
+        -4.5,
+        22.5,
+        2.5
+      ],
+      "hideFaces": [
+        "east"
+      ],
+      "uvFrom": "curl_r_b",
+      "mirrorUv": true
+    },
+    {
+      "name": "sleeve_r",
+      "bone": "RightArm",
+      "from": [
+        3.5,
+        15,
+        -2
+      ],
+      "to": [
+        7.5,
+        18,
+        2
+      ]
+    },
+    {
+      "name": "arm_r",
+      "bone": "RightArm",
+      "from": [
+        4,
+        10.5,
+        -1.5
+      ],
+      "to": [
+        7,
+        15.5,
+        1.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "sleeve_l",
+      "bone": "LeftArm",
+      "from": [
+        -7.5,
+        15,
+        -2
+      ],
+      "to": [
+        -3.5,
+        18,
+        2
+      ],
+      "uvFrom": "sleeve_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "arm_l",
+      "bone": "LeftArm",
+      "from": [
+        -7,
+        10.5,
+        -1.5
+      ],
+      "to": [
+        -4,
+        15.5,
+        1.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "chain_1",
+      "bone": "Censer",
+      "from": [
+        4.5,
+        8.5,
+        -0.5
+      ],
+      "to": [
+        6.5,
+        11.5,
+        0.5
+      ]
+    },
+    {
+      "name": "chain_2",
+      "bone": "Censer",
+      "from": [
+        5,
+        6,
+        -1
+      ],
+      "to": [
+        6,
+        9,
+        1
+      ]
+    },
+    {
+      "name": "censer_lid",
+      "bone": "Censer",
+      "from": [
+        4.5,
+        5.5,
+        -0.5
+      ],
+      "to": [
+        6.5,
+        6.5,
+        0.5
+      ]
+    },
+    {
+      "name": "censer_dome",
+      "bone": "Censer",
+      "from": [
+        4,
+        4.5,
+        -1.5
+      ],
+      "to": [
+        7,
+        5.5,
+        1.5
+      ]
+    },
+    {
+      "name": "censer_globe",
+      "bone": "Censer",
+      "from": [
+        3.5,
+        1.5,
+        -2
+      ],
+      "to": [
+        7.5,
+        4.5,
+        2
+      ]
+    },
+    {
+      "name": "censer_base",
+      "bone": "Censer",
+      "from": [
+        4,
+        0.5,
+        -1.5
+      ],
+      "to": [
+        7,
+        1.5,
+        1.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "ember",
+      "bone": "Censer",
+      "from": [
+        5,
+        -0.5,
+        -0.5
+      ],
+      "to": [
+        6,
+        0.5,
+        0.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "leg_r",
+      "bone": "RightLeg",
+      "from": [
+        0.5,
+        8,
+        -1.5
+      ],
+      "to": [
+        3.5,
+        12,
+        1.5
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "foot_r",
+      "bone": "RightLeg",
+      "from": [
+        0.5,
+        6,
+        -2.5
+      ],
+      "to": [
+        3.5,
+        8,
+        1.5
+      ]
+    },
+    {
+      "name": "leg_l",
+      "bone": "LeftLeg",
+      "from": [
+        -3.5,
+        8,
+        -1.5
+      ],
+      "to": [
+        -0.5,
+        12,
+        1.5
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ],
+      "uvFrom": "leg_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "foot_l",
+      "bone": "LeftLeg",
+      "from": [
+        -3.5,
+        6,
+        -2.5
+      ],
+      "to": [
+        -0.5,
+        8,
+        1.5
+      ],
+      "uvFrom": "foot_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wbone1_r",
+      "bone": "RightWing",
+      "from": [
+        2,
+        15,
+        2.2
+      ],
+      "to": [
+        9,
+        17,
+        5.2
+      ],
+      "pivot": [
+        2,
+        16,
+        4.2
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ]
+    },
+    {
+      "name": "wbone2_r",
+      "bone": "RightWing",
+      "from": [
+        6.543,
+        17.296,
+        2.7
+      ],
+      "to": [
+        15.543,
+        19.296,
+        4.7
+      ],
+      "pivot": [
+        7.543,
+        18.296,
+        4.2
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "wbone3_r",
+      "bone": "RightWingTip",
+      "from": [
+        12.2,
+        22.953,
+        3.5
+      ],
+      "to": [
+        24.2,
+        24.953,
+        5.5
+      ],
+      "pivot": [
+        13.2,
+        23.953,
+        4.2
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ]
+    },
+    {
+      "name": "wing_r",
+      "bone": "RightWing",
+      "from": [
+        2,
+        6,
+        4.2
+      ],
+      "to": [
+        32,
+        26,
+        4.2
+      ],
+      "uvOnly": true
+    },
+    {
+      "name": "wing_in_r",
+      "bone": "RightWing",
+      "from": [
+        2,
+        6,
+        4.2
+      ],
+      "to": [
+        17,
+        26,
+        4.2
+      ],
+      "uvRegionOf": "wing_r"
+    },
+    {
+      "name": "wing_out_r",
+      "bone": "RightWingTip",
+      "from": [
+        10,
+        6,
+        4.3
+      ],
+      "to": [
+        32,
+        26,
+        4.3
+      ],
+      "uvRegionOf": "wing_r"
+    },
+    {
+      "name": "wbone1_l",
+      "bone": "LeftWing",
+      "from": [
+        -9,
+        15,
+        2.2
+      ],
+      "to": [
+        -2,
+        17,
+        5.2
+      ],
+      "pivot": [
+        -2,
+        16,
+        4.2
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "uvFrom": "wbone1_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wbone2_l",
+      "bone": "LeftWing",
+      "from": [
+        -15.543,
+        17.296,
+        2.7
+      ],
+      "to": [
+        -6.543,
+        19.296,
+        4.7
+      ],
+      "pivot": [
+        -7.543,
+        18.296,
+        4.2
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "uvFrom": "wbone2_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wbone3_l",
+      "bone": "LeftWingTip",
+      "from": [
+        -24.2,
+        22.953,
+        3.5
+      ],
+      "to": [
+        -12.2,
+        24.953,
+        5.5
+      ],
+      "pivot": [
+        -13.2,
+        23.953,
+        4.2
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "uvFrom": "wbone3_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wing_in_l",
+      "bone": "LeftWing",
+      "from": [
+        -17,
+        6,
+        4.2
+      ],
+      "to": [
+        -2,
+        26,
+        4.2
+      ],
+      "uvFrom": "wing_in_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wing_out_l",
+      "bone": "LeftWingTip",
+      "from": [
+        -32,
+        6,
+        4.3
+      ],
+      "to": [
+        -10,
+        26,
+        4.3
+      ],
+      "uvFrom": "wing_out_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wlb1_r",
+      "bone": "RightWingLow",
+      "from": [
+        2,
+        13.5,
+        3.1
+      ],
+      "to": [
+        11,
+        14.5,
+        5.1
+      ],
+      "pivot": [
+        2,
+        14,
+        4.1
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ]
+    },
+    {
+      "name": "wlb2_r",
+      "bone": "RightWingLow",
+      "from": [
+        8.391,
+        10.439,
+        3.6
+      ],
+      "to": [
+        16.391,
+        11.439,
+        5.6
+      ],
+      "pivot": [
+        9.391,
+        10.939,
+        4.1
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ]
+    },
+    {
+      "name": "wing_low_r",
+      "bone": "RightWingLow",
+      "from": [
+        2,
+        1,
+        4.1
+      ],
+      "to": [
+        24,
+        15,
+        4.1
+      ]
+    },
+    {
+      "name": "wlb1_l",
+      "bone": "LeftWingLow",
+      "from": [
+        -11,
+        13.5,
+        3.1
+      ],
+      "to": [
+        -2,
+        14.5,
+        5.1
+      ],
+      "pivot": [
+        -2,
+        14,
+        4.1
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "uvFrom": "wlb1_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wlb2_l",
+      "bone": "LeftWingLow",
+      "from": [
+        -16.391,
+        10.439,
+        3.6
+      ],
+      "to": [
+        -8.391,
+        11.439,
+        5.6
+      ],
+      "pivot": [
+        -9.391,
+        10.939,
+        4.1
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "uvFrom": "wlb2_r",
+      "mirrorUv": true
+    },
+    {
+      "name": "wing_low_l",
+      "bone": "LeftWingLow",
+      "from": [
+        -24,
+        1,
+        4.1
+      ],
+      "to": [
+        -2,
+        15,
+        4.1
+      ],
+      "uvFrom": "wing_low_r",
+      "mirrorUv": true
+    }
+  ]
+}

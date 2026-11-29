@@ -1,0 +1,68 @@
+# Skill del Fallen Angel. I delay (tick) seguono i fotogrammi delle animazioni.
+
+Fallen_Spawn:
+  Skills:
+  - state{mid=fallen_angel;s=spawn;li=0;lo=5} @self
+  - potion{type=SLOWNESS;duration=52;level=10;hasParticles=false} @self
+  - sound{s=entity.wither.spawn;v=0.8;p=1.6} @self
+  - delay 28
+  - sound{s=entity.phantom.flap;v=2;p=0.6} @self
+  - particle{p=smoke;a=60;hs=1.2;vs=1.5;s=0.03;y=1.2} @self
+
+# attacco 1 (animazione "attack", 1 s): il fendente colpisce a 0.40 s = 8 tick
+Fallen_Slash:
+  Cooldown: 1
+  Skills:
+  - state{mid=fallen_angel;s=attack;li=2;lo=4} @self
+  - sound{s=entity.player.attack.sweep;v=1;p=0.6} @self
+  - delay 8
+  - skill{s=Fallen_SlashHit} @target
+
+Fallen_SlashHit:
+  TargetConditions:
+  - distance{d=<4.5} true
+  Skills:
+  - damage{a=9}
+  - throw{velocity=3;velocityY=1.5}
+  - particle{p=lava;a=10;y=1}
+  - particle{p=crit;a=15;y=1}
+
+# attacco 2 (animazione "attack2", 1.5 s): colpo dall'alto, impatto a 0.78 s = 16 tick
+Fallen_Dive:
+  Cooldown: 10
+  Conditions:
+  - targetwithin{d=7} true
+  Skills:
+  - state{mid=fallen_angel;s=attack2;li=2;lo=5} @self
+  - potion{type=SLOWNESS;duration=30;level=10;hasParticles=false} @self
+  - sound{s=entity.phantom.flap;v=1.5;p=0.5} @self
+  - delay 16
+  - sound{s=entity.generic.explode;v=1.2;p=1.1} @self
+  - particle{p=explosion;a=3;hs=1;vs=0.2} @self
+  - particlering{particle=flame;radius=3.5;points=28;amount=1} @self
+  - skill{s=Fallen_DiveHit} @PlayersInRadius{r=4.5}
+
+Fallen_DiveHit:
+  Skills:
+  - damage{a=12}
+  - throw{velocity=7;velocityY=3.5}
+
+# volo (animazione "fly") quando il bersaglio e' lontano
+Fallen_Flight:
+  Cooldown: 18
+  Conditions:
+  - targetnotwithin{d=8} true
+  Skills:
+  - state{mid=fallen_angel;s=fly;li=4;lo=6} @self
+  - sound{s=entity.phantom.flap;v=2;p=0.7} @self
+  - particle{p=smoke;a=20;hs=1;vs=0.5} @self
+  - leap{velocity=150} @target
+  - potion{type=SLOW_FALLING;duration=24;level=1;hasParticles=false} @self
+  - delay 24
+  - state{mid=fallen_angel;s=fly;r=true} @self
+
+Fallen_Death:
+  Skills:
+  - sound{s=entity.wither.death;v=1.2;p=1.5} @self
+  - particle{p=smoke;a=100;hs=1.2;vs=1.5;s=0.08;y=1.2} @self
+  - particle{p=lava;a=20;hs=1;vs=1;y=1.2} @self

@@ -1,0 +1,57 @@
+# The Fallen Angel — mob normale (MythicMobs + ModelEngine)
+# Base VINDICATOR: nessuna bruciatura al sole. Mob normale: niente bossbar, despawn standard.
+# Spawn: /mm mobs spawn FallenAngel
+FallenAngel:
+  Type: VINDICATOR
+  Display: '&5&lAngelo Caduto'
+  Health: 120
+  Damage: 9
+  Armor: 8
+  Options:
+    MovementSpeed: 0.26
+    FollowRange: 40
+    KnockbackResistance: 1
+    PreventSunburn: true
+    PreventRandomEquipment: true
+    PreventItemPickup: true
+    PreventOtherDrops: true
+    Silent: true
+  # il mob salta e vola: niente danni dall'ambiente (annullati sotto), cosi' ModelEngine non lo colora di rosso
+  DamageModifiers:
+  - FALL 0
+  - FIRE 0
+  - FIRE_TICK 0
+  - LAVA 0
+  - HOT_FLOOR 0
+  - SUFFOCATION 0
+  - DROWNING 0
+  - CONTACT 0
+  AIGoalSelectors:
+  - clear
+  - meleeattack
+  - randomstroll
+  - lookatplayers
+  AITargetSelectors:
+  - clear
+  - attacker
+  - players
+  Skills:
+  - model{mid=fallen_angel} @self ~onSpawn
+  - skill{s=Fallen_Spawn} @self ~onSpawn
+  # attacco base: il danno vanilla viene annullato e applicato a tempo con il fendente
+  - cancelevent ~onAttack
+  - skill{s=Fallen_Slash} @target ~onAttack
+  - skill{s=Fallen_Dive} @target ~onTimer:40
+  - skill{s=Fallen_Flight} @target ~onTimer:60
+  # danni ambientali annullati del tutto (niente lampeggio rosso)
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FIRE}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FIRE_TICK}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=LAVA}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=HOT_FLOOR}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FALL}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=SUFFOCATION}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=DROWNING}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=CONTACT}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=FREEZE}
+  - cancelevent{sync=true} @self ~onDamaged ?damagecause{cause=CRAMMING}
+  - skill{s=Fallen_Death} @self ~onDeath

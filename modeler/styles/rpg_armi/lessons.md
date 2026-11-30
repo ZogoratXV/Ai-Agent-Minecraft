@@ -95,3 +95,4 @@ sono tecniche dell'artista che il cliente non ha ancora approvato esplicitamente
 ## Impugnatura in mano (cliente, spada bronzo team)
 - Il render "in mano" segue la catena reale di Minecraft (braccio alzato 18°, item +Y = in avanti; verificato sui valori della spada vanilla: punta in avanti, leggermente in alto). Con display rotazione [0,-90,0] una lama dritta punta in avanti ~18° in alto, NON verso l'alto.
 - Presa classica: rotazione destra [0,-90,-10] / sinistra [0,90,10] (lama ~28° in alto) e traslazione T = (0, 12.5·s·cos10°, 12.5·s·sin10°) con s = scala, così il centro dell'impugnatura (y≈-4.5) cade nella mano. Spada 0.57: T = (0, 7.02, 1.24); spadone 0.75: T = (0, 9.23, 1.63).
+- Scudo tenuto: rotazione [-108,180,180] (sinistra [-108,-180,-180]), traslazione (0, 2.96, -4.64) per uno scudo con maniglia a z=11.5..13 e scala 1: piatto verticale, faccia in avanti, maniglia nella mano. Con rotazione 0 lo scudo si tiene come un vassoio orizzontale.

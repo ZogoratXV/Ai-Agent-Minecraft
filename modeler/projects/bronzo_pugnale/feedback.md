@@ -1,0 +1,1 @@
+- 2026-11-30: Pugnale di bronzo per il set di bronzo (spada, spadone, scudo): stesse regole delle altre armi di bronzo.

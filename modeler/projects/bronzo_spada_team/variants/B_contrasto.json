@@ -1,5 +1,5 @@
 {
-  "note": "Luce radente e contrasto forte: lama a sezione romboidale senza scanalatura, metà in luce bz5/bz4 e metà in ombra bz1/bz0 con nervatura netta al centro e filo destro bz3 come controluce; 2 riflessi bz5 di 3 px. Guardia con bordo superiore dorato bz3 e ombre gb0, ghiere e pomolo più lucidi.",
+  "note": "Lama 10 px. Luce radente e contrasto forte: sezione romboidale senza scanalatura '5544311103' (metà in luce bz5/bz5/bz4/bz4/bz3, metà in ombra bz1x3 + bz0 su una sola colonna, filo destro bz3 come controluce), nervatura netta fra colonna 4 e 5 che prosegue al centro del rombo fino all'apice. 2 riflessi bz5 di 3 px. Guardia con bordo superiore dorato bz3 e ombre gb0, ghiere e pomolo più lucidi.",
   "paint": {
     "palette": {
       "bz0": "#4a1f30",
@@ -34,7 +34,7 @@
           ]
         },
         "rows": [
-          "554431103"
+          "5544311103"
         ],
         "key": {
           "0": "bz0",
@@ -59,9 +59,9 @@
           ]
         },
         "rows": [
-          "544321003",
-          "433210002",
-          "433210002"
+          "5443211003",
+          "4332110002",
+          "4332110002"
         ],
         "key": {
           "0": "bz0",
@@ -112,35 +112,6 @@
           ]
         ],
         "color": "bz5"
-      },
-      {
-        "op": "pixels",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "points": [
-          [
-            5,
-            22
-          ],
-          [
-            6,
-            21
-          ],
-          [
-            5,
-            41
-          ],
-          [
-            6,
-            40
-          ]
-        ],
-        "color": "bz2"
       },
       {
         "op": "fill",
@@ -863,35 +834,6 @@
         "y": 0,
         "tile": false,
         "anchor": "top-left"
-      },
-      {
-        "op": "pixels",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "points": [
-          [
-            5,
-            22
-          ],
-          [
-            6,
-            21
-          ],
-          [
-            5,
-            41
-          ],
-          [
-            6,
-            40
-          ]
-        ],
-        "color": "bz1"
       }
     ]
   }

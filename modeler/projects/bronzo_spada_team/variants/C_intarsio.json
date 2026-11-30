@@ -1,5 +1,5 @@
 {
-  "note": "Lama piu dorata e piatta (campo bz4/bz3) con cornice incisa a niello gb1 di 1px a 2px dal filo, chiusa ad arco sotto la punta e in basso da una traversa; pietra rossa a cabochon con anello a niello che richiama la gemma. Filetto dorato bz3 sulle ali, castone della gemma in bronzo chiaro, pomolo con pietrina rossa; impugnatura con piu cuoio scuro.",
+  "note": "Lama 10 px. Lama più dorata e piatta '54g4332g24': cornice incisa a niello gb1 di 1px a 2px da ENTRAMBI i fili (colonne 2 e 7, simmetrica), chiusa ad arco 4-6 righe sotto la spalla e in basso da una traversa; campo interno 4 px con pietra rossa a cabochon centrata e anello a niello. Rombo con fasce dorate 5/4 a sinistra e 4/2/3 a destra raccordate alla cima '5444333224'. Filetto dorato bz3 sulle ali, castone della gemma in bronzo chiaro, pomolo con pietrina rossa; impugnatura con più cuoio scuro.",
   "paint": {
     "palette": {
       "bz0": "#4a1f30",
@@ -34,7 +34,7 @@
           ]
         },
         "rows": [
-          "54g4332g4"
+          "54g4332g24"
         ],
         "key": {
           "2": "bz2",
@@ -58,12 +58,12 @@
           ]
         },
         "rows": [
-          "544433224",
-          "544433224",
-          "544433224",
-          "544433224",
-          "5444gg224",
-          "544g43g24"
+          "5444333224",
+          "5444333224",
+          "5444333224",
+          "5444333224",
+          "5444gg3224",
+          "544g43g224"
         ],
         "key": {
           "2": "bz2",
@@ -87,14 +87,14 @@
           ]
         },
         "rows": [
-          "54gggggg4",
-          "544433224",
-          "544433224",
-          "544433224",
-          "544433224",
-          "433222113",
-          "433222113",
-          "433222113"
+          "54gggggg24",
+          "5444333224",
+          "5444333224",
+          "5444333224",
+          "5444333224",
+          "4333222113",
+          "4333222113",
+          "4333222113"
         ],
         "key": {
           "1": "bz1",
@@ -119,19 +119,47 @@
           ]
         },
         "rows": [
-          ".ab.",
-          "abbc",
-          "bccd",
-          ".cd."
+          "4332",
+          "4332",
+          "4332",
+          "4332",
+          "4332"
         ],
         "key": {
+          "2": "bz2",
+          "3": "bz3",
+          "4": "bz4"
+        },
+        "x": 3,
+        "y": 36,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "north",
+            "south"
+          ]
+        },
+        "rows": [
+          ".gg.",
+          "gabg",
+          "gbcg",
+          "gcdg",
+          ".gg."
+        ],
+        "key": {
+          "g": "gb1",
           "a": "rd3",
           "b": "rd2",
           "c": "rd1",
           "d": "rd0"
         },
         "x": 3,
-        "y": 38,
+        "y": 36,
         "tile": false,
         "anchor": "top-left"
       },
@@ -735,16 +763,16 @@
         },
         "rows": [
           "544443",
-          "gggggg",
-          "322221"
+          "322221",
+          "111110"
         ],
         "key": {
+          "0": "bz0",
           "1": "bz1",
           "2": "bz2",
           "3": "bz3",
           "4": "bz4",
-          "5": "bz5",
-          "g": "gb1"
+          "5": "bz5"
         },
         "x": 0,
         "y": 0,
@@ -889,75 +917,17 @@
           ]
         },
         "rows": [
-          "4332",
-          "4332",
-          "4332",
-          "4332",
-          "4332",
-          "4332"
+          "544g33g224"
         ],
         "key": {
-          "2": "bz2",
-          "3": "bz3",
-          "4": "bz4"
-        },
-        "x": 3,
-        "y": 36,
-        "tile": false,
-        "anchor": "top-left"
-      },
-      {
-        "op": "pattern",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "rows": [
-          ".gg.",
-          "gabg",
-          "gbcg",
-          "gcdg",
-          ".gg."
-        ],
-        "key": {
-          "g": "gb1",
-          "a": "rd3",
-          "b": "rd2",
-          "c": "rd1",
-          "d": "rd0"
-        },
-        "x": 3,
-        "y": 36,
-        "tile": false,
-        "anchor": "top-left"
-      },
-      {
-        "op": "pattern",
-        "target": {
-          "cubes": [
-            "ferrule_top",
-            "ferrule_bot"
-          ],
-          "faces": "sides"
-        },
-        "rows": [
-          "544443",
-          "322221",
-          "111110"
-        ],
-        "key": {
-          "0": "bz0",
-          "1": "bz1",
           "2": "bz2",
           "3": "bz3",
           "4": "bz4",
-          "5": "bz5"
+          "5": "bz5",
+          "g": "gb1"
         },
         "x": 0,
-        "y": 0,
+        "y": 5,
         "tile": false,
         "anchor": "top-left"
       }

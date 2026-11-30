@@ -1,5 +1,5 @@
 {
-  "note": "Stessa mano della spada approvata: fasce '543203214' (scanalatura con anima bz0 su 1 colonna, chiusa a punta 4-5 righe sotto la spalla, in cima '543332214'), 2 riflessi diagonali corti, guardia gb3 con luce gb4/ombra gb1, gemma rossa con riflesso bz5, impugnatura 1/3 cuoio + cordino rosso a fasce orizzontali.",
+  "note": "Lama 10 px. Stessa mano della spada approvata: fasce '5433203214' (filo bz5, smusso bz4, piatto bz3 largo 2, scanalatura bz2|bz0|bz3 con anima bz0 su 1 colonna, ombra bz2|bz1, filo destro bz4), chiusa a punta 4-5 righe sotto la spalla (in cima '5433333214'). Rombo con le fasce che seguono i bordi (sx 5/4/3, dx 4/1/2/3), raccordato alla prima riga della lama. 2 riflessi diagonali corti, guardia gb3 luce gb4/ombra gb1, gemma rossa, impugnatura 1/3 cuoio + cordino rosso orizzontale.",
   "paint": {
     "palette": {
       "bz0": "#4a1f30",
@@ -34,7 +34,7 @@
           ]
         },
         "rows": [
-          "543213214"
+          "5433203214"
         ],
         "key": {
           "0": "bz0",
@@ -59,14 +59,14 @@
           ]
         },
         "rows": [
-          "543342214",
-          "543342214",
-          "543342214",
-          "543322214",
-          "543312214"
+          "5433333214",
+          "5433333214",
+          "5433333214",
+          "5433323214",
+          "5433313214",
+          "5433213214"
         ],
         "key": {
-          "0": "bz0",
           "1": "bz1",
           "2": "bz2",
           "3": "bz3",
@@ -88,9 +88,9 @@
           ]
         },
         "rows": [
-          "543212103",
-          "432102102",
-          "432102102"
+          "5433202103",
+          "4322102102",
+          "4322102102"
         ],
         "key": {
           "0": "bz0",
@@ -158,11 +158,11 @@
         },
         "points": [
           [
-            6,
+            7,
             12
           ],
           [
-            6,
+            7,
             29
           ]
         ],
@@ -179,11 +179,11 @@
         },
         "points": [
           [
-            7,
+            8,
             11
           ],
           [
-            7,
+            8,
             28
           ]
         ],
@@ -289,8 +289,8 @@
         "rows": [
           "5444444",
           "531111.",
-          "54222..",
-          "5432...",
+          "54322..",
+          "5433...",
           "543....",
           "54.....",
           "5......"
@@ -318,8 +318,8 @@
         "rows": [
           "5555555",
           ".444434",
-          "..33214",
-          "...2214",
+          "..33314",
+          "...3214",
           "....214",
           ".....14",
           "......4"
@@ -882,64 +882,6 @@
           "1": "rd1",
           "2": "rd2",
           "3": "rd3"
-        },
-        "x": 0,
-        "y": 0,
-        "tile": false,
-        "anchor": "top-left"
-      },
-      {
-        "op": "rect",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "x": 4,
-        "y": 6,
-        "w": 1,
-        "h": 44,
-        "color": "bz0"
-      },
-      {
-        "op": "pixels",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "points": [
-          [
-            4,
-            5
-          ]
-        ],
-        "color": "bz1"
-      },
-      {
-        "op": "pattern",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "rows": [
-          "543332214",
-          "543332214",
-          "543332214"
-        ],
-        "key": {
-          "1": "bz1",
-          "2": "bz2",
-          "3": "bz3",
-          "4": "bz4",
-          "5": "bz5"
         },
         "x": 0,
         "y": 0,

@@ -127,3 +127,12 @@ describe("controlli automatici del revisore", () => {
     expect(impactTime(a as never)).toBeCloseTo(0.43, 2);
   });
 });
+
+describe("prompt degli agenti", () => {
+  it("si caricano e non contengono errori di template", async () => {
+    const { systemPrompt } = await import("../src/agent/prompt");
+    const { REVIEW_PROMPT } = await import("../src/agent/review");
+    expect(systemPrompt()).toContain("auto_checks");
+    expect(REVIEW_PROMPT).toContain("feedback.md");
+  });
+});

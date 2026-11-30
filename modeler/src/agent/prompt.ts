@@ -21,6 +21,9 @@ Communicate with the user in the language of their brief (usually Italian).
   cube faces in face-local pixel coordinates). The texture is rebuilt from this program whenever geometry changes.
 - render: 8 views + UV texture sheet. ALWAYS look at the renders and critique them honestly.
 - validate: technical + style conformance report.
+- auto_checks: automatic detectors for mistakes clients already rejected before (animated wing seams opening up, wings opened too wide,
+  blade tip thinner/narrower than the blade, weapon bone not cancelling the arm rotation). Run it after animations and before delivering,
+  and fix every warning or justify it explicitly.
 - export: final .bbmodel (+ Java JSON for java_block).
 - record_lesson: store general, reusable lessons about the style (especially from user feedback).
 You may also use Read to open files inside the project folder.

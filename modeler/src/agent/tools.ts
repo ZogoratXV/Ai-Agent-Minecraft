@@ -7,6 +7,7 @@ import { checkAnimation } from "../anim/animate";
 import type { Animation, OutlineNode } from "../bbmodel/model";
 import { listStyles, loadReference, readIndex, readProfile, styleDir } from "../analyze/style";
 import { validate } from "../analyze/validate";
+import { reviewChecks } from "../analyze/checks";
 import { buildProject, describeModel, exportProject, loadAnimations, loadPaint, loadSpec, projectDir, saveAnimations, savePaint, saveSpec } from "../project";
 import { renderAnimation, renderCompare, renderInHand, renderOnHead, renderOnPlayer, renderTexture, renderViews, STANDARD_VIEWS } from "../render/render";
 
@@ -290,6 +291,22 @@ export function artistTools() {
       },
     ),
 
+    tool(
+      "auto_checks",
+      "Controlli automatici sugli errori che i clienti hanno già segnalato: vuoti che si aprono al gomito delle ali nelle animazioni, ali troppo aperte, punta della lama più stretta o più fine della lama, arma che non annulla la rotazione del braccio. Eseguilo dopo le animazioni e prima di consegnare.",
+      { project: z.string() },
+      async ({ project }) => {
+        try {
+          const st = buildProject(project);
+          const r = reviewChecks(st.model, loadSpec(project)?.output ?? "model");
+          if (!r.length) return text("Nessuna segnalazione dei controlli automatici (non sostituisce la revisione visiva).");
+          return text(r.map((f) => `[${f.severity}/${f.area}] ${f.message}`).join("\n"));
+        } catch (e) {
+          return fail(e);
+        }
+      },
+    ),
+
     tool("show_project", "Mostra spec.json e paint.json correnti del progetto.", { project: z.string() }, async ({ project }) =>
       text(`spec.json:\n${JSON.stringify(loadSpec(project))}\n\npaint.json:\n${JSON.stringify(loadPaint(project))}`),
     ),
@@ -321,6 +338,24 @@ export function artistTools() {
   ];
 }
 
-export const TOOL_NAMES = ["list_styles", "get_style", "list_references", "view_reference", "set_model", "paint", "render", "validate", "compare_with_references", "set_animations", "preview_animation", "show_project", "export", "record_lesson"];
+const reviewOnly = () => [
+  tool(
+    "save_review",
+    "Salva la revisione finale in projects/<progetto>/review.md (Markdown). Chiamalo UNA volta alla fine con il rapporto completo.",
+    { project: z.string(), markdown: z.string() },
+    async ({ project, markdown }) => {
+      const p = path.join(projectDir(project), "review.md");
+      fs.mkdirSync(path.dirname(p), { recursive: true });
+      fs.writeFileSync(p, markdown);
+      return text(`Revisione salvata in ${path.relative(path.join(projectDir(project), ".."), p)}`);
+    },
+  ),
+];
+
+export const REVIEW_TOOL_NAMES = ["get_style", "list_references", "view_reference", "render", "validate", "compare_with_references", "preview_animation", "show_project", "auto_checks", "save_review"];
+export const reviewTools = () => [...artistTools().filter((t) => REVIEW_TOOL_NAMES.includes(t.name)), ...reviewOnly()];
+export const createReviewServer = () => createSdkMcpServer({ name: "artist", version: "1.0.0", tools: reviewTools() });
+
+export const TOOL_NAMES = ["list_styles", "get_style", "list_references", "view_reference", "set_model", "paint", "render", "validate", "compare_with_references", "set_animations", "preview_animation", "show_project", "auto_checks", "export", "record_lesson"];
 
 export const createArtistServer = () => createSdkMcpServer({ name: "artist", version: "1.0.0", tools: artistTools() });

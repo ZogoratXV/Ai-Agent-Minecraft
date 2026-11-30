@@ -18,6 +18,13 @@ Uso: npm run artist -- <comando> [argomenti]
                                   [--budget usd] [--turns n] [--once]
                                   fa lavorare l'artista; alla fine chiede feedback (salvo --once)
 
+  review <progetto> [--style s] [--focus "testo"] [--model id] [--budget usd]
+                                  revisore QA (sola lettura): controlla il lavoro e scrive projects/<progetto>/review.md
+  check <progetto>                controlli automatici (vuoti alle ali, punta/lama, presa dell'arma, ampiezza ali)
+  pack <progetto> [--id Nome] [--name "Nome visibile"] [--type VINDICATOR] [--health n] [--damage n] [--armor n]
+                  [--speed n] [--boss] [--color "&5"]
+                                  pacchetto server ModelEngine + MythicMobs (+ zip) da un progetto con animazioni
+
   render <progetto>               renderizza projects/<progetto>/renders/*.png
   validate <progetto> [--style s] report tecnico e di stile
   export <progetto>               esporta .bbmodel / .png / .json
@@ -72,6 +79,29 @@ async function main() {
         maxTurns: turns ? +turns : undefined,
         interactive: !once && process.stdin.isTTY,
       });
+      break;
+    }
+    case "review": {
+      const style = flag(args, "style"), focus = flag(args, "focus"), model = flag(args, "model"), budget = flag(args, "budget");
+      if (!args[0]) throw new Error("Uso: review <progetto>");
+      const { runReview } = await import("./agent/review");
+      await runReview({ project: args[0], style, focus, model, maxBudgetUsd: budget ? +budget : undefined });
+      break;
+    }
+    case "check": {
+      const { reviewChecks } = await import("./analyze/checks");
+      const r = reviewChecks(buildProject(args[0]).model, loadSpec(args[0])?.output ?? "model");
+      console.log(r.length ? r.map((f) => `[${f.severity}/${f.area}] ${f.message}`).join("\n") : "Nessuna segnalazione.");
+      if (r.some((f) => f.severity === "error")) process.exitCode = 1;
+      break;
+    }
+    case "pack": {
+      const o = { id: flag(args, "id"), display: flag(args, "name"), type: flag(args, "type"), health: flag(args, "health"), damage: flag(args, "damage"), armor: flag(args, "armor"), speed: flag(args, "speed"), boss: flag(args, "boss"), color: flag(args, "color") };
+      if (!args[0]) throw new Error("Uso: pack <progetto>");
+      const { buildPack } = await import("./server/pack");
+      const r = buildPack(args[0], { id: o.id, display: o.display, type: o.type, health: o.health ? +o.health : undefined, damage: o.damage ? +o.damage : undefined, armor: o.armor ? +o.armor : undefined, speed: o.speed ? +o.speed : undefined, boss: !!o.boss, color: o.color });
+      console.log(`Pacchetto in ${path.relative(ROOT, r.dir)}/${r.zip ? `\nZip: ${path.relative(ROOT, r.zip)}` : ""}\n${r.files.map((f) => `  ${f}`).join("\n")}`);
+      for (const n of r.notes) console.log(`⚠ ${n}`);
       break;
     }
     case "render": {

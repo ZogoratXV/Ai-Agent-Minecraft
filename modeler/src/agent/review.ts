@@ -26,7 +26,9 @@ Clients have repeatedly rejected work for the same reasons. Catch them BEFORE th
    (e.g. a halo they asked to delete, animations they asked for after the brief). If feedback.md does not exist, say in the report that
    the brief may be outdated.
 2. auto_checks and validate first. Every automatic finding must be confirmed or dismissed by LOOKING at a render, never by assumption.
-3. render the whole asset, then zoom (zoomAboveY / zoomBelowY) on the areas that matter: head, hands/grip, weapon tip, wings, seams.
+3. render the whole asset, then zoom with render's `focus` (a box in model units, e.g. the fist and grip, the wing elbow, the face) on the
+   areas that matter: head, hands/grip, weapon tip, wings, seams. `focus` also works together with `pose` (an animation name and second) to
+   inspect a single frame up close: use it to confirm or dismiss every auto_checks finding.
    View front, back, side and 3/4. For held items also the in-hand view.
 4. For each animation: preview_animation on the key moments and from front AND back (wings and arms). Look for gaps, pieces
    passing through the body, jitter, loops that jump, impacts that do not match the described timing.

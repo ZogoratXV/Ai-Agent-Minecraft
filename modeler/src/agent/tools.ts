@@ -3,7 +3,7 @@ import path from "node:path";
 import { z } from "zod";
 import { tool, createSdkMcpServer } from "@anthropic-ai/claude-agent-sdk";
 import { AnimationSpec, ModelSpec, PaintOp, RampSpec } from "../bbmodel/spec";
-import { checkAnimation } from "../anim/animate";
+import { checkAnimation, poseModel } from "../anim/animate";
 import type { Animation, OutlineNode } from "../bbmodel/model";
 import { listStyles, loadReference, readIndex, readProfile, styleDir } from "../analyze/style";
 import { validate } from "../analyze/validate";
@@ -140,16 +140,45 @@ export function artistTools() {
 
     tool(
       "render",
-      "Renderizza il progetto: 8 viste (fronte=nord, lati, retro, 3/4, alto) con shading Minecraft, la texture con le isole UV e, per gli item java_block, una vista approssimata IN MANO a un giocatore 1:1 (alto 2 blocchi) con la scala/traslazione di display.thirdperson_righthand: usala per giudicare proporzioni e se la mano cade sull'impugnatura. GUARDA le immagini con occhio critico dopo ogni modifica importante. Con zoomAboveY/zoomBelowY ingrandisce una parte (punta, guardia, pomolo): controlla sempre la punta da vicino.",
+      "Renderizza il progetto: 8 viste (fronte=nord, lati, retro, 3/4, alto) con shading Minecraft, la texture con le isole UV e, per gli item java_block, una vista approssimata IN MANO a un giocatore 1:1 (alto 2 blocchi) con la scala/traslazione di display.thirdperson_righthand: usala per giudicare proporzioni e se la mano cade sull'impugnatura. GUARDA le immagini con occhio critico dopo ogni modifica importante. Con `focus` (scatola in unità modello) ingrandisce una zona precisa (pugno, punta, gomito dell'ala, viso); con `pose` mostra un fotogramma di un'animazione, anche insieme a focus. Controlla sempre la punta e la presa da vicino.",
       {
         project: z.string(),
         texture: z.boolean().default(true),
         zoomAboveY: z.number().optional().describe("ingrandimento: mostra solo i cubi che arrivano sopra questa quota (es. la punta della lama)"),
         zoomBelowY: z.number().optional().describe("ingrandimento: mostra solo i cubi che scendono sotto questa quota (es. impugnatura e pomolo)"),
+        focus: z
+          .object({ min: z.tuple([z.number(), z.number(), z.number()]), max: z.tuple([z.number(), z.number(), z.number()]) })
+          .optional()
+          .describe("ingrandimento su una scatola [x,y,z] (unità modello): inquadra solo quella zona (pugno e impugnatura, gomito dell'ala, viso...) con tutto il resto intorno. Più preciso di zoomAboveY/zoomBelowY"),
+        pose: z
+          .object({ animation: z.string(), time: z.number().min(0) })
+          .optional()
+          .describe("mostra il modello nella posa di un'animazione a quel secondo (per guardare da vicino un fotogramma, anche insieme a focus)"),
       },
-      async ({ project, texture, zoomAboveY, zoomBelowY }) => {
+      async ({ project, texture, zoomAboveY, zoomBelowY, focus, pose }) => {
         try {
           const st = buildProject(project);
+          if (focus || pose) {
+            let model = st.model;
+            if (pose) {
+              const a = model.animations?.find((x) => x.name === pose.animation);
+              if (!a) return fail(new Error(`Animazione '${pose.animation}' inesistente`));
+              model = poseModel(model, a, pose.time);
+            }
+            const buf = await renderViews(model, {
+              views: [
+                { label: "fronte", dir: [0, 0.05, -1] },
+                { label: "retro", dir: [0, 0.05, 1] },
+                { label: "lato", dir: [1, 0.05, 0] },
+                { label: "3/4", dir: [-1, 0.4, -1] },
+              ],
+              cols: 4,
+              cell: 380,
+              ...(focus ? { bounds: focus } : {}),
+              background: "#2b2f38",
+            });
+            return { content: [img(buf)] };
+          }
           if (zoomAboveY !== undefined || zoomBelowY !== undefined) {
             const keep = (c: { from: number[]; to: number[] }) =>
               (zoomAboveY === undefined || Math.max(c.from[1], c.to[1]) > zoomAboveY) && (zoomBelowY === undefined || Math.min(c.from[1], c.to[1]) < zoomBelowY);

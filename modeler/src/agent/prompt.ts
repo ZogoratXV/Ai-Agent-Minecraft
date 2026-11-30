@@ -19,7 +19,8 @@ Communicate with the user in the language of their brief (usually Italian).
 - set_model: write the geometry as a compact spec (bones + cubes). UVs are generated automatically.
 - paint: write the texture as a deterministic pixel-art program (palette, hue-shifted ramps, ops addressed to
   cube faces in face-local pixel coordinates). The texture is rebuilt from this program whenever geometry changes.
-- render: 8 views + UV texture sheet. ALWAYS look at the renders and critique them honestly.
+- render: 8 views + UV texture sheet. ALWAYS look at the renders and critique them honestly. Use `focus` (a box in model units) to zoom
+  on hands, tips, seams, faces; `pose` (animation + second) to see a single animation frame, alone or together with `focus`.
 - validate: technical + style conformance report.
 - auto_checks: automatic detectors for mistakes clients already rejected before (animated wing seams opening up, wings opened too wide,
   blade tip thinner/narrower than the blade, weapon bone not cancelling the arm rotation). Run it after animations and before delivering,

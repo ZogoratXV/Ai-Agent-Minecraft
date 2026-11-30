@@ -80,6 +80,34 @@ describe("controlli automatici del revisore", () => {
     expect(f.some((x) => x.message.includes("larga"))).toBe(true);
   });
 
+  it("segnala il rombo che ha il punto più largo sotto la spalla e sporge dai fianchi", () => {
+    const b = buildModel(
+      ModelSpec.parse({
+        name: "blade_poke",
+        format: "java_block",
+        cubes: [
+          { name: "blade", from: [5.75, 3, 7.5], to: [10.25, 29, 8.5] },
+          { name: "blade_tip", from: [6.25, 27.025, 7.5], to: [9.75, 30.525, 8.5], pivot: [8, 28.775, 8], rotation: [0, 0, 45] },
+        ],
+      }),
+    );
+    expect(bladeTips(b.model).some((x) => x.message.includes("sporge di"))).toBe(true);
+  });
+
+  it("accetta il rombo centrato sulla spalla con lama larga 5", () => {
+    const b = buildModel(
+      ModelSpec.parse({
+        name: "blade_centred",
+        format: "java_block",
+        cubes: [
+          { name: "blade", from: [5.5, 3, 7.5], to: [10.5, 29, 8.5] },
+          { name: "blade_tip", from: [6.25, 27.25, 7.5], to: [9.75, 30.75, 8.5], pivot: [8, 29, 8], rotation: [0, 0, 45] },
+        ],
+      }),
+    );
+    expect(bladeTips(b.model)).toEqual([]);
+  });
+
   it("accetta una punta coerente con la lama", () => {
     const b = buildModel(
       ModelSpec.parse({

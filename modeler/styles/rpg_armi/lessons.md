@@ -42,8 +42,10 @@ sono tecniche dell'artista che il cliente non ha ancora approvato esplicitamente
   2 → punta anima 2.5), centrati su z=8. Vale anche per la guardia (gola 3 e nucleo 2.5 più spessi dell'anima). Limite Java: from/to ≤ 32 e ≥ -16 anche per
   le punte ruotate e i pomoli a stella (abbassa il modello di 0.5 e compensa display.translation y).
 - **Lama a cubo unico + punta** [DA CONFERMARE]: lama 5×L×1 (10 px); punta = cubo di lato 3.5 ruotato 45° su z, spesso 1, centrato sulla spalla e spostato
-  di 0.125 in z; nascondi down e west; la metà inferiore del rombo si cancella con `erase`. Larghezza lama e lato del rombo vanno scelti insieme: larghezza 4.5
-  con lato 3.5 → centro a spalla − 0.225; larghezza 5 con lato 3.5 → spalla + 0.025; evita 5.5 e 4 con lato 3.
+  di 0.125 in z; nascondi down e west; la metà inferiore del rombo si cancella con `erase`. Larghezza lama e lato del rombo vanno scelti insieme: il rombo va CENTRATO
+  SULLA SPALLA e la lama deve essere larga almeno quanto la sua diagonale: lato 3.5 → diagonale 4.95 → lama larga 5 (verificato dal cliente sullo spadone e dall'approvata).
+  Con lama 4.5 e centro sotto la spalla (spalla − 0.225) il punto più largo del rombo cade dentro la lama e sporge dai fianchi di 0.225: errore commesso e
+  rilevato dal revisore il 2026-11-30, da non ripetere. Evita 5.5 e 4 con lato 3. `auto_checks` ora lo segnala.
 - **Lama facettata a strati** (tier acciaio): filo piano spessore 0 (largo 4), listello 3×1, anima 2×1.5; punte a rombi ruotati di lato 2 e 1.5 (non 2.83/2.12,
   danno mixel). Raccordo guardia-lama: due pezzi 1×4×2 ruotati ±22.5 che convergono verso l'alto (la "gola").
 - **Punte a strati a fasce di 1px** (adamantite, filo 5 / listello 4 / anima 3): rombi di lato 4, 3, 2.5 con centri 29.672 (spalla 30), 29.621 e 29.268 (spalla

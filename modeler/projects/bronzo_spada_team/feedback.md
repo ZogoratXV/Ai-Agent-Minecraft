@@ -1,1 +1,2 @@
 - 2026-11-30: Rifare la spada di bronzo a una mano con la squadra nuova (modellatore, texturer a varianti, revisore) e confrontarla con project:bronzo_spada, già approvata dal cliente. Il cliente vuole vedere se esce meglio.
+- 2026-11-30: Il revisore ha trovato la punta che sporge dai fianchi (lama 4.5 con rombo centrato sotto la spalla). Corretto nella geometria: lama larga 5 (10 px di texture invece di 9), rombo di lato 3.5 centrato sulla spalla (y=29). Le tre varianti di texture vanno riadattate alla nuova larghezza.

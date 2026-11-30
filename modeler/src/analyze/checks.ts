@@ -254,6 +254,12 @@ export function bladeTips(m: Model): Finding[] {
     const half = (ts[0] * Math.SQRT2) / 2;
     const cy = (tip.origin?.[1] ?? (tip.from[1] + tip.to[1]) / 2);
     const top = Math.max(blade.from[1], blade.to[1]);
+    // il punto più largo del rombo (2·half) sta al centro: se cade SOTTO la spalla, dentro l'altezza della lama, e supera la larghezza della lama
+    // sporge dai fianchi (lo nasconde solo il ritaglio della texture, ma la geometria spunta di profilo e dal retro)
+    // (solo per la lama più larga: negli strati interni di una lama a più strati il rombo è coperto dallo strato più largo)
+    const innerLayer = straight.some((c) => size(c)[0] > bs[0] + 0.01);
+    if (!innerLayer && cy < top - 0.01 && half * 2 > bs[0] + 0.1)
+      out.push({ severity: "warning", area: "lama", message: `Il punto più largo della punta '${tip.name}' (${(half * 2).toFixed(2)}) cade sotto la spalla, dentro la lama '${blade.name}' larga ${bs[0]}: sporge di ${((half * 2 - bs[0]) / 2).toFixed(2)} per lato. Centra il rombo sulla spalla e scegli larghezza della lama ≥ diagonale (es. lama 5 con lato 3.5 → 4.95).` });
     const w = 2 * Math.max(0, half - Math.abs(top - cy));
     if (w > bs[0] + 0.35) out.push({ severity: "warning", area: "lama", message: `La punta '${tip.name}' alla spalla della lama '${blade.name}' è larga ${w.toFixed(2)} contro ${bs[0]}: sporge dai fianchi. Riduci il lato del rombo o abbassalo.` });
     else if (w < bs[0] - 0.5) out.push({ severity: "warning", area: "lama", message: `La punta '${tip.name}' alla spalla della lama '${blade.name}' è larga ${w.toFixed(2)} contro ${bs[0]}: è più stretta della lama, la lama sporge ai lati della punta. Alza il rombo o aumenta il lato.` });

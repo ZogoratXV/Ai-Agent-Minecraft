@@ -87,3 +87,4 @@ sono tecniche dell'artista che il cliente non ha ancora approvato esplicitamente
   ombra), umbone a rombi concentrici con AO solo in basso a destra; (7) retro in assi gb2 con giunti gb1 e un filo gb3 dopo ogni giunto. Sulle facce ruotate a
   45° niente giunti (diventano zig-zag): tinta unita.
 - **Rombi ruotati di 45°**: luce in alto a sinistra sulla faccia north e lo stesso pattern specchiato sulla south (nella vista frontale +x sta a sinistra).
+- [DA CONFERMARE] Lama a cubo unico stretta, 7 px (pugnale di bronzo): fasce '5430213' (scanalatura bz0 centrale di 1px, in cima '5433213' ×3 e '5431213' per la punta della scanalatura), AO '4320102' sulle ultime 3 righe. Rombo della punta 5×5: north '53333/5311./543../54.../5....', south '55555/.4443/..313/...13/....3'. Impugnatura corta: tieni ~1/3 di cuoio scuro visibile (righe in alto e in basso) come sulla spada, altrimenti il rosso domina. _(2026-11-30)_

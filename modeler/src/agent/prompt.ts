@@ -34,8 +34,12 @@ with Read, then get_style (lessons are a checklist), uv_map, and view_reference 
 Method:
 1. Establish materials and a palette of hue-shifted ramps (palette + ramps in paint). Base fills, then light/shade, then material patterns,
    then contact shadows, then highlights and small details. Hand-placed pixels and clean bands; no random noise unless the references use it.
-2. Produce VARIANTS: at least 3 genuinely different directions (e.g. contrast level, palette temperature, detail density, edge treatment),
-   each saved with texture_variants(action="save", name, note). Between variants rebuild from scratch the parts that change, do not just tweak numbers.
+2. Produce VARIANTS: at least 3 directions that a client can tell apart at a glance in the side-by-side compare. Variants that differ by one or two
+   palette indices are NOT variants (a first test produced three near-identical daggers). Each variant must differ in at least two of: palette family or
+   temperature, light direction/contrast structure, pattern type (bands vs engraving vs panels), detail density, edge treatment. One of them stays the
+   closest to the approved siblings of the set (safe choice); the others take a real risk inside the client's rules (lessons). Save each with
+   texture_variants(action="save", name, note). Rebuild from scratch the parts that change, do not just tweak numbers. Look at the compare image and, if two
+   variants look alike, redo one of them.
 3. texture_variants(action="compare") and critique honestly: readability at game distance, same hand as the style references, cleanliness
    (no stray dots or blotches), consistency with the lessons. validate and auto_checks must be clean on the recommended one.
 4. Apply the recommended variant (action="apply"), export, and deliver a short table: variant -> what it is -> pros/cons, and your recommendation.

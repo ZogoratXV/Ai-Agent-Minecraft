@@ -183,10 +183,10 @@ const PLAYER_COLORS: [number, number, number, number][] = [
 function playerModel(): Model {
   const tex = new Img(4, 1);
   PLAYER_COLORS.forEach((c, i) => tex.set(i, 0, c));
-  const part = (name: string, from: Vec3, to: Vec3, color: number): OutlineNode => {
+  const part = (name: string, from: Vec3, to: Vec3, color: number, rot?: { origin: Vec3; rotation: Vec3 }): OutlineNode => {
     const faces: Cube["faces"] = {};
     for (const d of ["north", "east", "south", "west", "up", "down"] as FaceDir[]) faces[d] = { uv: [color + 0.25, 0.25, color + 0.75, 0.75], texture: 0 };
-    return { kind: "cube", cube: { name, uuid: uuid(), from, to, origin: [0, 0, 0], rotation: [0, 0, 0], inflate: 0, faces } };
+    return { kind: "cube", cube: { name, uuid: uuid(), from, to, origin: rot?.origin ?? [0, 0, 0], rotation: rot?.rotation ?? [0, 0, 0], inflate: 0, faces } };
   };
   return {
     name: "player",
@@ -197,7 +197,7 @@ function playerModel(): Model {
     outline: [
       part("head", [-4, 24, -4], [4, 32, 4], 0),
       part("body", [-4, 12, -2], [4, 24, 2], 1),
-      part("arm_r", [4, 12, -2], [8, 24, 2], 1),
+      part("arm_r", [4, 12, -2], [8, 24, 2], 1, { origin: [5, 22, 0], rotation: [-18, 0, 0] }),
       part("arm_l", [-8, 12, -2], [-4, 24, 2], 1),
       part("leg_r", [0, 0, -2], [4, 12, 2], 2),
       part("leg_l", [-4, 0, -2], [0, 12, 2], 2),
@@ -226,20 +226,32 @@ export const HAND_POINT: Vec3 = [6, 11, -3.5];
  */
 export async function renderInHand(m: Model): Promise<Buffer> {
   const d = m.display?.thirdperson_righthand ?? {};
-  // Approssimazione: oggetto tenuto dritto. La rotazione del braccio e quella di display non vengono applicate
-  // (dipendono dalla posa del giocatore); scala e traslazione sì, perché decidono grandezza e punto di presa.
-  const S = d.scale ?? [1, 1, 1], T = d.translation ?? [0, 0, 0], R = eulerXYZ([0, 0, 0]);
+  const S = d.scale ?? [1, 1, 1], T = d.translation ?? [0, 0, 0], DR = d.rotation ?? [0, 0, 0];
+  // Catena reale di Minecraft (ItemInHandLayer + display), in spazio entità (y verso il basso, il giocatore guarda +z):
+  // braccio alzato di 18° → X(-90°) → Y(180°) → traslazione della mano (1,2,-10 unità) → display (T, rotazione XYZ, scala) → centro blocco.
+  type M3 = number[][];
+  const mul = (A: M3, B: M3): M3 => A.map((r) => [0, 1, 2].map((j) => r[0] * B[0][j] + r[1] * B[1][j] + r[2] * B[2][j]));
+  const mv = (A: M3, v: Vec3): Vec3 => [A[0][0] * v[0] + A[0][1] * v[1] + A[0][2] * v[2], A[1][0] * v[0] + A[1][1] * v[1] + A[1][2] * v[2], A[2][0] * v[0] + A[2][1] * v[1] + A[2][2] * v[2]];
+  const RX = (a: number): M3 => [[1, 0, 0], [0, Math.cos(rad(a)), -Math.sin(rad(a))], [0, Math.sin(rad(a)), Math.cos(rad(a))]];
+  const RY = (a: number): M3 => [[Math.cos(rad(a)), 0, Math.sin(rad(a))], [0, 1, 0], [-Math.sin(rad(a)), 0, Math.cos(rad(a))]];
+  const RZ = (a: number): M3 => [[Math.cos(rad(a)), -Math.sin(rad(a)), 0], [Math.sin(rad(a)), Math.cos(rad(a)), 0], [0, 0, 1]];
+  const ARM = -18;
+  const layer = mul(RX(ARM), mul(RX(-90), RY(180)));
+  const disp = mul(RX(DR[0]), mul(RY(DR[1]), RZ(DR[2])));
+  const PIVOT: Vec3 = [5, 22, 0];
   const item = buildMeshes(m);
   for (const mesh of item.meshes) {
     for (let i = 0; i < mesh.positions.length; i += 3) {
-      const p: Vec3 = [(mesh.positions[i] - 8) * S[0], (mesh.positions[i + 1] - 8) * S[1], (mesh.positions[i + 2] - 8) * S[2]];
-      const q = apply(R, p);
-      mesh.positions[i] = q[0] + T[0] + HAND_POINT[0];
-      mesh.positions[i + 1] = q[1] + T[1] + HAND_POINT[1];
-      mesh.positions[i + 2] = q[2] + T[2] + HAND_POINT[2];
+      const c: Vec3 = [(mesh.positions[i] / 16 - 0.5) * S[0], (mesh.positions[i + 1] / 16 - 0.5) * S[1], (mesh.positions[i + 2] / 16 - 0.5) * S[2]];
+      const r = mv(disp, c);
+      const v: Vec3 = [r[0] + T[0] / 16 + 1 / 16, r[1] + T[1] / 16 + 0.125, r[2] + T[2] / 16 - 0.625];
+      const e = mv(layer, v);
+      mesh.positions[i] = PIVOT[0] - 16 * e[0];
+      mesh.positions[i + 1] = PIVOT[1] - 16 * e[1];
+      mesh.positions[i + 2] = -16 * e[2];
     }
   }
-  void applyDir;
+  void applyDir; void eulerXYZ;
   const player = buildMeshes(playerModel());
   const offset = m.textures.length;
   for (const mesh of player.meshes) mesh.texture += offset;

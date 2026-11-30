@@ -1,5 +1,5 @@
 {
-  "note": "Lama 10 px. Luce radente e contrasto forte: sezione romboidale senza scanalatura '5544311103' (metà in luce bz5/bz5/bz4/bz4/bz3, metà in ombra bz1x3 + bz0 su una sola colonna, filo destro bz3 come controluce), nervatura netta fra colonna 4 e 5 che prosegue al centro del rombo fino all'apice. 2 riflessi bz5 di 3 px. Guardia con bordo superiore dorato bz3 e ombre gb0, ghiere e pomolo più lucidi.",
+  "note": "Lama 10 px. Luce radente e contrasto forte: sezione romboidale senza scanalatura '5544311103' (metà in luce bz5/bz5/bz4/bz4/bz3, metà in ombra bz1x3 + bz0 su una sola colonna, filo destro bz3 come controluce), nervatura netta fra colonna 4 e 5 che prosegue al centro del rombo fino all'apice. 2 riflessi bz5 di 3 px. Guardia con bordo superiore dorato bz3 e ombre gb0, ghiere e pomolo più lucidi. (riflessi isolati rimossi su richiesta del cliente.)",
   "paint": {
     "palette": {
       "bz0": "#4a1f30",
@@ -75,43 +75,6 @@
         "y": 49,
         "tile": false,
         "anchor": "top-left"
-      },
-      {
-        "op": "pixels",
-        "target": {
-          "cubes": "blade",
-          "faces": [
-            "north",
-            "south"
-          ]
-        },
-        "points": [
-          [
-            2,
-            14
-          ],
-          [
-            3,
-            13
-          ],
-          [
-            4,
-            12
-          ],
-          [
-            2,
-            33
-          ],
-          [
-            3,
-            32
-          ],
-          [
-            4,
-            31
-          ]
-        ],
-        "color": "bz5"
       },
       {
         "op": "fill",

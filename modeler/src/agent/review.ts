@@ -20,8 +20,11 @@ Clients have repeatedly rejected work for the same reasons. Catch them BEFORE th
 - proportions or scale that do not match the style references or the in-hand/in-game size.
 
 # Method (always follow it)
-1. get_style for the project's style (lessons.md holds client feedback: treat every lesson as a checklist item) and read the brief
-   (projects/<name>/brief.md with Read, if it exists) plus show_project.
+1. get_style for the project's style (lessons.md holds client feedback: treat every lesson as a checklist item). Read
+   projects/<name>/brief.md AND projects/<name>/feedback.md with Read (if they exist) plus show_project. feedback.md is the log of the
+   client's later decisions and OVERRIDES the brief: never report as a defect something the client explicitly asked to remove or change
+   (e.g. a halo they asked to delete, animations they asked for after the brief). If feedback.md does not exist, say in the report that
+   the brief may be outdated.
 2. auto_checks and validate first. Every automatic finding must be confirmed or dismissed by LOOKING at a render, never by assumption.
 3. render the whole asset, then zoom (zoomAboveY / zoomBelowY) on the areas that matter: head, hands/grip, weapon tip, wings, seams.
    View front, back, side and 3/4. For held items also the in-hand view.

@@ -116,3 +116,11 @@ export function describeModel(m: Model, maxCubes = 150): string {
   if (total > maxCubes) lines.push(`… altri ${total - maxCubes} cubi`);
   return `Formato ${m.format}, ${total} cubi, profondità gerarchia ${outlineDepth(m.outline)}, texture ${m.textures.map((t) => `${t.img.width}x${t.img.height}`).join(", ") || "nessuna"}\n` + lines.join("\n");
 }
+
+/** Registro delle decisioni del cliente su un progetto (priorità sul brief originale). Lo legge il revisore. */
+export function addFeedback(project: string, text: string): string {
+  const f = path.join(projectDir(project), "feedback.md");
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  fs.appendFileSync(f, `- ${new Date().toISOString().slice(0, 10)}: ${text.trim().replace(/\n+/g, " ")}\n`);
+  return f;
+}

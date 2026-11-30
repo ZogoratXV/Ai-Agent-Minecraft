@@ -1,0 +1,4 @@
+- 2026-11-30: Mob normale, non boss: niente bossbar.
+- 2026-11-30: Ali: aperture contenute, nessun vuoto al gomito (feedback dopo la prima versione delle animazioni).
+- 2026-11-30: Lancia: presa corretta, l'asta passa nel pugno.
+- 2026-11-30: Ali pieghevoli con bone al gomito e secondo attacco richiesti dal cliente dopo il brief.

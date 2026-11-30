@@ -2,6 +2,7 @@ import readline from "node:readline/promises";
 import { query, type Options } from "@anthropic-ai/claude-agent-sdk";
 import { ROOT } from "../analyze/style";
 import { closeRenderer } from "../render/render";
+import { addFeedback } from "../project";
 import { systemPrompt } from "./prompt";
 import { createArtistServer, TOOL_NAMES } from "./tools";
 
@@ -68,6 +69,7 @@ export async function runArtist(o: RunOptions) {
       if (!rl) break;
       const fb = (await rl.question("\n💬 Feedback per l'artista (invio vuoto per terminare): ")).trim();
       if (!fb) break;
+      addFeedback(o.project, fb);
       prompt = `Feedback del cliente: ${fb}\nApplica le modifiche, ri-valida, ri-esporta. Se il feedback vale in generale per lo stile, salvalo con record_lesson.`;
     }
   } finally {

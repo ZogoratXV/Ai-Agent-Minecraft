@@ -1,0 +1,5 @@
+- 2026-11-30: Presa classica della spada (lama in avanti e verso l'alto, pomolo fuori dal polso).
+- 2026-11-30: Aureola NON voluta: rimossa del tutto (annulla la richiesta del brief).
+- 2026-11-30: Ali: concetto approvato (una quasi intera e rialzata, una cadente e bruciata), richiesta di rifinire le piume: fatta in v2.
+- 2026-11-30: Modello e texture v2 approvati dal cliente; poi richieste le 7 animazioni (idle, walk, fly, attack, attack2, spawn, death): fanno parte della consegna.
+- 2026-11-30: Server: mob normale (niente bossbar), base che non brucia al sole, danni ambientali annullati.

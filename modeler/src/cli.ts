@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { buildStyle, initStyle, listStyles, readProfile, styleDir, ROOT } from "./analyze/style";
 import { validate } from "./analyze/validate";
-import { buildProject, exportProject, loadSpec, projectDir } from "./project";
+import { addFeedback, buildProject, exportProject, loadSpec, projectDir } from "./project";
 import { closeRenderer, renderTexture, renderViews } from "./render/render";
 
 const HELP = `blockbench-artist — agente artista Blockbench
@@ -20,6 +20,7 @@ Uso: npm run artist -- <comando> [argomenti]
 
   review <progetto> [--style s] [--focus "testo"] [--model id] [--budget usd]
                                   revisore QA (sola lettura): controlla il lavoro e scrive projects/<progetto>/review.md
+  feedback <progetto> "<testo>"   registra una decisione del cliente (prevale sul brief; la legge il revisore)
   check <progetto>                controlli automatici (vuoti alle ali, punta/lama, presa dell'arma, ampiezza ali)
   pack <progetto> [--id Nome] [--name "Nome visibile"] [--type VINDICATOR] [--health n] [--damage n] [--armor n]
                   [--speed n] [--boss] [--color "&5"]
@@ -86,6 +87,12 @@ async function main() {
       if (!args[0]) throw new Error("Uso: review <progetto>");
       const { runReview } = await import("./agent/review");
       await runReview({ project: args[0], style, focus, model, maxBudgetUsd: budget ? +budget : undefined });
+      break;
+    }
+    case "feedback": {
+      const [project, ...t] = args;
+      if (!project || !t.length) throw new Error('Uso: feedback <progetto> "<testo>"');
+      console.log(`Registrato in ${path.relative(ROOT, addFeedback(project, t.join(" ")))}`);
       break;
     }
     case "check": {

@@ -197,7 +197,7 @@ function playerModel(): Model {
     outline: [
       part("head", [-4, 24, -4], [4, 32, 4], 0),
       part("body", [-4, 12, -2], [4, 24, 2], 1),
-      part("arm_r", [4, 12, -2], [8, 24, 2], 1, { origin: [5, 22, 0], rotation: [-18, 0, 0] }),
+      part("arm_r", [4, 12, -2], [8, 24, 2], 1, { origin: [5, 22, 0], rotation: [18, 0, 0] }),
       part("arm_l", [-8, 12, -2], [-4, 24, 2], 1),
       part("leg_r", [0, 0, -2], [4, 12, 2], 2),
       part("leg_l", [-4, 0, -2], [0, 12, 2], 2),
@@ -248,7 +248,7 @@ export async function renderInHand(m: Model): Promise<Buffer> {
       const e = mv(layer, v);
       mesh.positions[i] = PIVOT[0] - 16 * e[0];
       mesh.positions[i + 1] = PIVOT[1] - 16 * e[1];
-      mesh.positions[i + 2] = -16 * e[2];
+      mesh.positions[i + 2] = 16 * e[2];
     }
   }
   void applyDir; void eulerXYZ;

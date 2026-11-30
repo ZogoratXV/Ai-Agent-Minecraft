@@ -1,0 +1,1 @@
+- 2026-11-30: Rifare la spada di bronzo a una mano con la squadra nuova (modellatore, texturer a varianti, revisore) e confrontarla con project:bronzo_spada, già approvata dal cliente. Il cliente vuole vedere se esce meglio.

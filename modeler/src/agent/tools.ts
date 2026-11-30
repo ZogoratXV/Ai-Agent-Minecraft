@@ -8,7 +8,8 @@ import type { Animation, OutlineNode } from "../bbmodel/model";
 import { listStyles, loadReference, readIndex, readProfile, styleDir } from "../analyze/style";
 import { validate } from "../analyze/validate";
 import { reviewChecks } from "../analyze/checks";
-import { buildProject, describeModel, exportProject, loadAnimations, loadPaint, loadSpec, projectDir, saveAnimations, savePaint, saveSpec } from "../project";
+import { applyVariant, buildProject, describeModel, exportProject, listVariants, loadAnimations, loadPaint, loadSpec, loadVariant, projectDir, saveAnimations, savePaint, saveSpec, saveVariant } from "../project";
+import { faceRects } from "../bbmodel/build";
 import { renderAnimation, renderCompare, renderInHand, renderOnHead, renderOnPlayer, renderTexture, renderViews, STANDARD_VIEWS } from "../render/render";
 
 type Content = { type: "text"; text: string } | { type: "image"; data: string; mimeType: string };
@@ -336,6 +337,51 @@ export function artistTools() {
       },
     ),
 
+    tool(
+      "uv_map",
+      "Mappa delle UV del progetto: per ogni cubo e faccia il rettangolo in pixel sulla texture e la dimensione in unità, più le tele condivise (uvGroup: es. un'ala divisa in due pezzi dipinta una volta sola). Serve a chi dipinge per sapere dove cadono le facce, quali sono grandi e quali minuscole.",
+      { project: z.string(), cubes: z.string().optional().describe("filtra per nome/prefisso del cubo") },
+      async ({ project, cubes }) => {
+        try {
+          const st = buildProject(project);
+          const rows = faceRects(st.model).filter((r) => !cubes || r.cube.startsWith(cubes.replace(/\*$/, "")));
+          const tex = st.model.textures[0];
+          const head = `Texture ${tex.img.width}x${tex.img.height} px, ${rows.length} facce`;
+          const lines = rows.map((r) => `${r.cube}.${r.dir} rect[${+r.rect.x.toFixed(1)},${+r.rect.y.toFixed(1)} ${+r.rect.w.toFixed(1)}x${+r.rect.h.toFixed(1)}] size ${r.size.map((v) => +v.toFixed(2)).join("x")}${r.group ? ` tela:${r.group}` : ""}`);
+          return text([head, ...lines].join("\n").slice(0, 24000));
+        } catch (e) {
+          return fail(e);
+        }
+      },
+    ),
+
+    tool(
+      "texture_variants",
+      "Varianti della texture (stessa geometria): save = salva la pittura corrente come variante (con una nota sulla direzione scelta), list, apply = rende una variante quella attiva, compare = una colonna per variante (fronte, lato, 3/4) affiancate alla stessa scala per scegliere. Produci SEMPRE almeno 2-3 direzioni davvero diverse (contrasto, palette, densità del dettaglio) e consiglia la migliore.",
+      { project: z.string(), action: z.enum(["save", "list", "apply", "compare"]), name: z.string().optional(), note: z.string().optional(), names: z.array(z.string()).optional() },
+      async ({ project, action, name, note, names }) => {
+        try {
+          if (action === "list") return text(listVariants(project).map((v) => `- ${v.name}: ${v.note}`).join("\n") || "Nessuna variante.");
+          if (action === "save") {
+            if (!name) return fail(new Error("Serve name"));
+            saveVariant(project, name, note);
+            return text(`Variante '${name}' salvata.`);
+          }
+          if (action === "apply") {
+            if (!name) return fail(new Error("Serve name"));
+            applyVariant(project, name);
+            return text(`Variante '${name}' ora attiva (paint.json aggiornato).`);
+          }
+          const list = names?.length ? names : listVariants(project).map((v) => v.name);
+          if (list.length < 1) return fail(new Error("Nessuna variante da confrontare"));
+          const items = list.map((n) => ({ label: n, model: buildProject(project, { paint: loadVariant(project, n) }).model }));
+          return { content: [img(await renderCompare(items, 340)), { type: "text", text: `Varianti confrontate: ${list.join(", ")}` }] };
+        } catch (e) {
+          return fail(e);
+        }
+      },
+    ),
+
     tool("show_project", "Mostra spec.json e paint.json correnti del progetto.", { project: z.string() }, async ({ project }) =>
       text(`spec.json:\n${JSON.stringify(loadSpec(project))}\n\npaint.json:\n${JSON.stringify(loadPaint(project))}`),
     ),
@@ -367,6 +413,19 @@ export function artistTools() {
   ];
 }
 
+const notesTool = () =>
+  tool(
+    "save_notes",
+    "Salva una nota di passaggio fra i ruoli in projects/<progetto>/: texture_brief (dal modellatore al texturer: materiali, zone, tele condivise, palette suggerita, cosa è piccolo), model_notes (limiti e scelte di costruzione) o timing (dall'animatore: istanti degli impatti e uso delle animazioni).",
+    { project: z.string(), file: z.enum(["texture_brief", "model_notes", "timing"]), markdown: z.string() },
+    async ({ project, file, markdown }) => {
+      const p = path.join(projectDir(project), `${file}.md`);
+      fs.mkdirSync(path.dirname(p), { recursive: true });
+      fs.writeFileSync(p, markdown);
+      return text(`Nota salvata in projects/${project}/${file}.md`);
+    },
+  );
+
 const reviewOnly = () => [
   tool(
     "save_review",
@@ -381,10 +440,21 @@ const reviewOnly = () => [
   ),
 ];
 
-export const REVIEW_TOOL_NAMES = ["get_style", "list_references", "view_reference", "render", "validate", "compare_with_references", "preview_animation", "show_project", "auto_checks", "save_review"];
+/** Squadra: ogni ruolo ha solo gli strumenti del proprio mestiere (il texturer non può toccare la geometria, ecc.). */
+export type Role = "artist" | "modeler" | "texturer" | "animator";
+export const ROLE_TOOLS: Record<Role, string[]> = {
+  artist: ["list_styles", "get_style", "list_references", "view_reference", "set_model", "paint", "render", "validate", "compare_with_references", "set_animations", "preview_animation", "show_project", "auto_checks", "uv_map", "texture_variants", "export", "record_lesson"],
+  modeler: ["list_styles", "get_style", "list_references", "view_reference", "set_model", "paint", "render", "validate", "compare_with_references", "show_project", "auto_checks", "uv_map", "save_notes", "export", "record_lesson"],
+  texturer: ["get_style", "list_references", "view_reference", "paint", "render", "validate", "compare_with_references", "show_project", "auto_checks", "uv_map", "texture_variants", "export", "record_lesson"],
+  animator: ["get_style", "render", "validate", "show_project", "set_animations", "preview_animation", "auto_checks", "save_notes", "export", "record_lesson"],
+};
+export const roleTools = (role: Role) => [...artistTools(), notesTool()].filter((t) => ROLE_TOOLS[role].includes(t.name));
+export const createRoleServer = (role: Role) => createSdkMcpServer({ name: "artist", version: "1.0.0", tools: roleTools(role) });
+
+export const REVIEW_TOOL_NAMES = ["get_style", "list_references", "view_reference", "render", "validate", "compare_with_references", "preview_animation", "show_project", "auto_checks", "uv_map", "save_review"];
 export const reviewTools = () => [...artistTools().filter((t) => REVIEW_TOOL_NAMES.includes(t.name)), ...reviewOnly()];
 export const createReviewServer = () => createSdkMcpServer({ name: "artist", version: "1.0.0", tools: reviewTools() });
 
-export const TOOL_NAMES = ["list_styles", "get_style", "list_references", "view_reference", "set_model", "paint", "render", "validate", "compare_with_references", "set_animations", "preview_animation", "show_project", "auto_checks", "export", "record_lesson"];
+export const TOOL_NAMES = ROLE_TOOLS.artist;
 
-export const createArtistServer = () => createSdkMcpServer({ name: "artist", version: "1.0.0", tools: artistTools() });
+export const createArtistServer = () => createRoleServer("artist");

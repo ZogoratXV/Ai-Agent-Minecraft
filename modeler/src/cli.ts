@@ -18,6 +18,9 @@ Uso: npm run artist -- <comando> [argomenti]
                                   [--budget usd] [--turns n] [--once]
                                   fa lavorare l'artista; alla fine chiede feedback (salvo --once)
 
+  model <stile|-> <progetto> "<brief>"      ┐ ruoli della squadra (stesse opzioni di make):
+  texture <progetto> "<brief>" [--style s]  │ modellatore (solo geometria/UV/bone), texturer (solo pittura, con varianti),
+  animate <progetto> "<brief>" [--style s]  ┘ animatore (solo animazioni). make = artista unico (tutto)
   review <progetto> [--style s] [--focus "testo"] [--model id] [--budget usd]
                                   revisore QA (sola lettura): controlla il lavoro e scrive projects/<progetto>/review.md
   feedback <progetto> "<testo>"   registra una decisione del cliente (prevale sul brief; la legge il revisore)
@@ -80,6 +83,19 @@ async function main() {
         maxTurns: turns ? +turns : undefined,
         interactive: !once && process.stdin.isTTY,
       });
+      break;
+    }
+    case "model":
+    case "texture":
+    case "animate": {
+      const model = flag(args, "model"), effort = flag(args, "effort"), budget = flag(args, "budget"), turns = flag(args, "turns"), once = flag(args, "once"), styleFlag = flag(args, "style");
+      const role = cmd === "model" ? "modeler" : cmd === "texture" ? "texturer" : "animator";
+      const [first, ...rest] = args;
+      const style = cmd === "model" ? (first === "-" ? undefined : first) : styleFlag;
+      const [project, ...brief] = cmd === "model" ? rest : args;
+      if (!project || !brief.length) throw new Error(cmd === "model" ? 'Uso: model <stile|-> <progetto> "<brief>"' : `Uso: ${cmd} <progetto> "<brief>" [--style s]`);
+      const { runArtist } = await import("./agent/run");
+      await runArtist({ role, style, project, brief: brief.join(" "), model, effort: effort as never, maxBudgetUsd: budget ? +budget : undefined, maxTurns: turns ? +turns : undefined, interactive: !once && process.stdin.isTTY });
       break;
     }
     case "review": {

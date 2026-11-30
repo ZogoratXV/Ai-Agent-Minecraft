@@ -2,6 +2,7 @@ import { apply, applyDir, euler, identity, multiply, rotateAround, type Mat4, ty
 import { allGroups, walkCubes, type Animation, type Cube, type Group, type Model } from "../bbmodel/model";
 import { checkAnimation, poseModel } from "../anim/animate";
 import { groupMatrix } from "../render/geometry";
+import { sample } from "../anim/animate";
 
 /**
  * Controlli automatici per il revisore: errori ricorrenti che i clienti hanno segnalato a mano
@@ -241,14 +242,21 @@ export function bladeTips(m: Model): Finding[] {
   walkCubes(m.outline, (c) => cubes.push(c));
   const size = (c: Cube): Vec3 => [Math.abs(c.to[0] - c.from[0]), Math.abs(c.to[1] - c.from[1]), Math.abs(c.to[2] - c.from[2])];
   for (const tip of cubes.filter((c) => /tip/i.test(c.name) && /blade|lama|spear|spada/i.test(c.name) && Math.abs(c.rotation[2]) % 90 === 45)) {
-    const baseName = tip.name.replace(/_?tip.*$/i, "");
-    const blade = cubes.find((c) => c.name === baseName || c.name === `${baseName}_core`) ?? cubes.find((c) => c.name.startsWith(baseName) && c !== tip && !/tip/i.test(c.name));
+    // la lama di cui è la punta: stesso nome senza "_tip"; in mancanza, l'unica lama dritta del modello. Con più strati
+    // (filo/listello/anima) non si indovina: si salta, meglio nessun avviso che un falso allarme.
+    const straight = cubes.filter((c) => c !== tip && /blade|lama|edge/i.test(c.name) && !/tip/i.test(c.name) && Math.abs(c.rotation[2]) < 1);
+    const exact = cubes.find((c) => c.name === tip.name.replace(/_?tip.*$/i, "") && Math.abs(c.rotation[2]) < 1);
+    const blade = exact ?? (straight.length === 1 ? straight[0] : undefined);
     if (!blade) continue;
     const bs = size(blade), ts = size(tip);
     if (ts[2] < bs[2] * 0.95) out.push({ severity: "warning", area: "lama", message: `La punta '${tip.name}' è spessa ${ts[2]} contro ${bs[2]} della lama '${blade.name}': a lato sembra più fine.` });
-    // un rombo di lato s ruotato di 45° è largo s·√2: deve coincidere con la larghezza della lama
-    const diag = ts[0] * Math.SQRT2;
-    if (Math.abs(diag - bs[0]) > 0.35) out.push({ severity: "warning", area: "lama", message: `La punta '${tip.name}' (rombo di lato ${ts[0]}) è larga ${diag.toFixed(2)} contro ${bs[0]} della lama '${blade.name}': ${diag > bs[0] ? "sporge dai fianchi" : "è più stretta della lama"}. Il lato corretto è ${(bs[0] / Math.SQRT2).toFixed(2)}.` });
+    // larghezza del rombo all'altezza della spalla della lama: deve coincidere con la larghezza della lama (né sporgere né restringere)
+    const half = (ts[0] * Math.SQRT2) / 2;
+    const cy = (tip.origin?.[1] ?? (tip.from[1] + tip.to[1]) / 2);
+    const top = Math.max(blade.from[1], blade.to[1]);
+    const w = 2 * Math.max(0, half - Math.abs(top - cy));
+    if (w > bs[0] + 0.35) out.push({ severity: "warning", area: "lama", message: `La punta '${tip.name}' alla spalla della lama '${blade.name}' è larga ${w.toFixed(2)} contro ${bs[0]}: sporge dai fianchi. Riduci il lato del rombo o abbassalo.` });
+    else if (w < bs[0] - 0.5) out.push({ severity: "warning", area: "lama", message: `La punta '${tip.name}' alla spalla della lama '${blade.name}' è larga ${w.toFixed(2)} contro ${bs[0]}: è più stretta della lama, la lama sporge ai lati della punta. Alza il rombo o aumenta il lato.` });
   }
   return out;
 }
@@ -285,8 +293,46 @@ export function animationSanity(m: Model): Finding[] {
   return out;
 }
 
+/* ---------- ritmo e chiusura delle animazioni ---------- */
+
+export function animationFlow(m: Model): Finding[] {
+  const out: Finding[] = [];
+  for (const a of m.animations ?? []) {
+    for (const [bone, tr] of Object.entries(a.bones)) {
+      // scatti: rotazioni enormi in pochissimo tempo (a meno di un keyframe "step" voluto)
+      const k = [...(tr.rotation ?? [])].sort((x, y) => x.time - y.time);
+      for (let i = 1; i < k.length; i++) {
+        if (k[i].interp === "step") continue;
+        const dt = Math.max(0.001, k[i].time - k[i - 1].time);
+        const rate = Math.max(...[0, 1, 2].map((j) => Math.abs(k[i].value[j] - k[i - 1].value[j]))) / dt;
+        if (rate > 1800) out.push({ severity: "warning", area: "animazioni", message: `'${a.name}': ${bone} ruota di ${(rate * dt).toFixed(0)}° in ${dt.toFixed(2)}s (${rate.toFixed(0)}°/s): scatto troppo brusco, aggiungi un keyframe intermedio o allunga il tratto.` });
+      }
+      // le animazioni "once" devono finire sulla posa di riposo, altrimenti il mob "salta" quando torna all'idle (death escluso)
+      if (a.loop === "once") {
+        const end = (["rotation", "position"] as const).flatMap((ch) => sample(tr[ch], a.length, [0, 0, 0]).map((v) => (ch === "rotation" ? Math.abs(v) / 3 : Math.abs(v))));
+        if (Math.max(0, ...end) > 1.5) out.push({ severity: "warning", area: "animazioni", message: `'${a.name}' (once) finisce con ${bone} fuori dalla posa di riposo: al passaggio a idle il mob scatta. Riporta il bone a 0 prima della fine.` });
+      }
+    }
+  }
+  return out;
+}
+
+/* ---------- altezza dal suolo ---------- */
+
+export function groundContact(m: Model): Finding[] {
+  let minY = Infinity;
+  walkCubes(m.outline, (c, chain) => {
+    if (chain.some((g) => /wing|chain|halo|hitbox/i.test(g.name))) return;
+    for (const v of [c.from[1], c.to[1]]) minY = Math.min(minY, v);
+  });
+  if (!Number.isFinite(minY)) return [];
+  if (minY < -0.5) return [{ severity: minY < -1.5 ? "warning" : "info", area: "modello", message: `Il modello scende a y=${minY.toFixed(1)}, sotto il suolo: i piedi affondano nel terreno. Alzalo a y=0.` }];
+  if (minY > 1.5) return [{ severity: "info", area: "modello", message: `Il punto più basso (escluse ali e catene) è a y=${minY.toFixed(1)}: il mob galleggia. Va bene solo se è volutamente in volo; altrimenti abbassalo a y=0.` }];
+  return [];
+}
+
 /** Tutti i controlli automatici. */
 export function reviewChecks(m: Model, output: "model" | "sprite" | "armor_layer" = "model"): Finding[] {
   if (output !== "model") return [];
-  return [...bladeTips(m), ...weaponGrip(m), ...animationSanity(m), ...wingAmplitude(m), ...jointGaps(m)];
+  return [...bladeTips(m), ...weaponGrip(m), ...animationSanity(m), ...animationFlow(m), ...wingAmplitude(m), ...jointGaps(m), ...(m.format === "java_block" ? [] : groundContact(m))];
 }

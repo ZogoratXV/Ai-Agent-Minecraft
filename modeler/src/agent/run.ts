@@ -4,7 +4,7 @@ import { ROOT } from "../analyze/style";
 import { closeRenderer } from "../render/render";
 import { addFeedback } from "../project";
 import { systemPrompt } from "./prompt";
-import { createArtistServer, TOOL_NAMES } from "./tools";
+import { createRoleServer, ROLE_TOOLS, type Role } from "./tools";
 
 export interface RunOptions {
   style?: string;
@@ -15,6 +15,7 @@ export interface RunOptions {
   maxTurns?: number;
   maxBudgetUsd?: number;
   interactive?: boolean;
+  role?: Role;
 }
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -34,14 +35,15 @@ function logMessage(msg: any) {
 }
 
 export async function runArtist(o: RunOptions) {
-  const server = createArtistServer();
+  const role: Role = o.role ?? "artist";
+  const server = createRoleServer(role);
   const options: Options = {
     model: o.model ?? "claude-opus-5-5",
     effort: o.effort ?? "high",
-    systemPrompt: systemPrompt(),
+    systemPrompt: systemPrompt(role),
     mcpServers: { artist: server },
     tools: ["Read"],
-    allowedTools: ["Read", ...TOOL_NAMES.map((t) => `mcp__artist__${t}`)],
+    allowedTools: ["Read", ...ROLE_TOOLS[role].map((t) => `mcp__artist__${t}`)],
     permissionMode: "dontAsk",
     settingSources: [],
     cwd: ROOT,

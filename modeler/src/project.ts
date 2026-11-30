@@ -50,10 +50,10 @@ export interface ProjectState extends BuildResult {
 }
 
 /** Ricostruisce modello + texture da spec.json e paint.json (la texture è "procedurale" e sempre riproducibile). */
-export function buildProject(project: string): ProjectState {
+export function buildProject(project: string, opts: { paint?: PaintProgram } = {}): ProjectState {
   const spec = loadSpec(project);
   if (!spec) throw new Error(`Il progetto '${project}' non ha ancora un modello (usa set_model)`);
-  const program = loadPaint(project);
+  const program = opts.paint ?? loadPaint(project);
   const b = buildModel(spec);
   const report = paint(b.model.textures[0].img, b.layout, program);
   const anims = loadAnimations(project);
@@ -123,4 +123,32 @@ export function addFeedback(project: string, text: string): string {
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.appendFileSync(f, `- ${new Date().toISOString().slice(0, 10)}: ${text.trim().replace(/\n+/g, " ")}\n`);
   return f;
+}
+
+/* ---------- varianti di texture: stessa geometria, più direzioni di pittura fra cui scegliere ---------- */
+const variantsDir = (project: string) => path.join(projectDir(project), "variants");
+const variantName = (n: string) => {
+  if (!/^[a-z0-9_\-]+$/i.test(n)) throw new Error("Nome variante: solo lettere, numeri, _ e -");
+  return n;
+};
+
+export function saveVariant(project: string, name: string, note?: string) {
+  fs.mkdirSync(variantsDir(project), { recursive: true });
+  fs.writeFileSync(path.join(variantsDir(project), `${variantName(name)}.json`), JSON.stringify({ note: note ?? "", paint: loadPaint(project) }, null, 2));
+}
+
+export function listVariants(project: string): { name: string; note: string }[] {
+  const d = variantsDir(project);
+  if (!fs.existsSync(d)) return [];
+  return fs.readdirSync(d).filter((f) => f.endsWith(".json")).sort().map((f) => ({ name: f.replace(/\.json$/, ""), note: readJson(path.join(d, f))?.note ?? "" }));
+}
+
+export function loadVariant(project: string, name: string): PaintProgram {
+  const j = readJson(path.join(variantsDir(project), `${variantName(name)}.json`));
+  if (!j) throw new Error(`Variante '${name}' inesistente (varianti: ${listVariants(project).map((v) => v.name).join(", ") || "nessuna"})`);
+  return PaintProgram.parse(j.paint);
+}
+
+export function applyVariant(project: string, name: string) {
+  savePaint(project, loadVariant(project, name));
 }

@@ -136,3 +136,52 @@ describe("prompt degli agenti", () => {
     expect(REVIEW_PROMPT).toContain("feedback.md");
   });
 });
+
+describe("squadra: ruoli, varianti, ritmo delle animazioni", () => {
+  it("ogni ruolo ha solo gli strumenti del suo mestiere", async () => {
+    const { ROLE_TOOLS, roleTools } = await import("../src/agent/tools");
+    expect(ROLE_TOOLS.texturer).not.toContain("set_model");
+    expect(ROLE_TOOLS.texturer).not.toContain("set_animations");
+    expect(ROLE_TOOLS.texturer).toContain("texture_variants");
+    expect(ROLE_TOOLS.modeler).not.toContain("set_animations");
+    expect(ROLE_TOOLS.modeler).not.toContain("texture_variants");
+    expect(ROLE_TOOLS.animator).not.toContain("set_model");
+    expect(ROLE_TOOLS.animator).not.toContain("paint");
+    for (const r of ["artist", "modeler", "texturer", "animator"] as const) expect(roleTools(r).map((t) => t.name).sort()).toEqual([...ROLE_TOOLS[r]].sort());
+  });
+
+  it("salva, elenca e applica le varianti di texture senza toccare la geometria", async () => {
+    const { saveSpec, savePaint, loadPaint, saveVariant, listVariants, applyVariant, loadVariant, buildProject } = await import("../src/project");
+    const { PaintProgram } = await import("../src/bbmodel/spec");
+    saveSpec("var_test", ModelSpec.parse({ name: "var_test", format: "java_block", cubes: [{ name: "a", from: [4, 0, 4], to: [12, 8, 12] }] }));
+    savePaint("var_test", PaintProgram.parse({ palette: { c: "#ff0000" }, ops: [{ op: "fill", target: { cubes: "*" }, color: "c" }] }));
+    saveVariant("var_test", "rosso", "base rossa");
+    savePaint("var_test", PaintProgram.parse({ palette: { c: "#0000ff" }, ops: [{ op: "fill", target: { cubes: "*" }, color: "c" }] }));
+    saveVariant("var_test", "blu");
+    expect(listVariants("var_test").map((v) => v.name)).toEqual(["blu", "rosso"]);
+    const red = buildProject("var_test", { paint: loadVariant("var_test", "rosso") }).model.textures[0].img;
+    const blue = buildProject("var_test").model.textures[0].img;
+    const firstOpaque = (img: typeof red) => {
+      for (let y = 0; y < img.height; y++) for (let x = 0; x < img.width; x++) if (img.get(x, y)[3] > 0) return img.get(x, y);
+      throw new Error("texture vuota");
+    };
+    expect(firstOpaque(red)[0]).toBe(255);
+    expect(firstOpaque(blue)[2]).toBe(255);
+    applyVariant("var_test", "rosso");
+    expect(loadPaint("var_test").palette.c).toBe("#ff0000");
+    expect(() => loadVariant("var_test", "../x")).toThrow();
+  });
+
+  it("segnala scatti e animazioni 'once' che non tornano alla posa di riposo", async () => {
+    const { animationFlow, groundContact } = await import("../src/analyze/checks");
+    const m = buildModel(wing()).model;
+    m.animations = [
+      { name: "hit", loop: "once", length: 1, bones: { WingTip: { rotation: [{ time: 0, value: [0, 0, 0] }, { time: 0.05, value: [0, 0, 120] }, { time: 1, value: [0, 0, 40] }] } } },
+    ];
+    const f = animationFlow(m);
+    expect(f.some((x) => x.message.includes("scatto"))).toBe(true);
+    expect(f.some((x) => x.message.includes("posa di riposo"))).toBe(true);
+    const sunk = buildModel(ModelSpec.parse({ name: "s", format: "free", cubes: [{ name: "a", from: [-2, -4, -2], to: [2, 10, 2] }] })).model;
+    expect(groundContact(sunk)[0].severity).toBe("warning");
+  });
+});

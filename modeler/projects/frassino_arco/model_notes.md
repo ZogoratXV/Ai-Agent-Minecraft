@@ -1,5 +1,6 @@
-# Model notes — frassino_arco
-- 16 cubi, altezza da -12.56 a 28.56 (≈41 unità), arco nel piano XY, impugnatura centrata su (8,8,8) (grip y 4.5–11.5).
-- Flettenti simmetrici (y' = 16 − y): segmento 1 a ∓22.5° (L 7), segmento 2 a ∓45° (L 4 + 0.5 dentro il precedente, spostato di 0.125 in z contro lo z-fighting), segmento 3 verticale dentro il puntale. Piccolo "ginocchio" di ~0.13 sul lato esterno della giuntura 1–2: voluto, chiude il cuneo vuoto.
-- Corda 0.25x36x0.25 come da brief: è l'unico cubo con texel non interi (0.5 px), accettabile perché ha un solo colore. Se il cliente la vuole a pixel pieni: 0.5 di spessore (x 14.25–14.75 tocca il segmento 3 → spostare il puntale/segmento di 0.25).
-- Display provvisorio: thirdperson rot [0,-90,-72] transl [0,-1.5,0] scala 0.65 (arco verticale, impugnatura nel pugno, il flettente alto passa vicino al braccio); firstperson/gui/ground da rifinire a cura del coordinatore.
+## 2026-12-01 — correzione corda
+- `string`: da 0.25x0.25 a 0.5x0.5 (1 px per faccia, niente mixel), x 14.25–14.75, z 7.75–8.25, y -10..26.
+- Estremità dentro i puntali (tip_low y -11.5..-9, tip_up y 25..27.5); up/down nascoste.
+- Il lato interno x=14.25 è tangente ai flettenti dritti limb_*_3 (x fino a 14.25); i segmenti a 45° arrivano al massimo a x≈14.04: nessun attraversamento.
+- La metà esterna della corda (14.5–14.75) sporge di 0.25 oltre la faccia east dei puntali: le coordinate sono quelle del brief.
+- UV della corda: east/north/west/south 1x72 px a [0..3, 0]. Va ridipinta con il colore della corda (`str`), la regola di pittura c'è già. Il resto è invariato.

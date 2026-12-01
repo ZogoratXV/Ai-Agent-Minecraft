@@ -1,5 +1,5 @@
 {
-  "note": "Frassino grigio-argento invecchiato (ombre grigio-verdi/viola), colonna d'ombra più profonda e vena scura lunga; bronzo brunito scuro (rampa gb) con patina verderame nelle gole dei puntali; cordino cremisi spaziato con cuoio fra le spire; corda scura. Variante rischiosa: meno satura.",
+  "note": "Frassino grigio-argento invecchiato (ombre grigio-verdi/viola), colonna d'ombra più profonda e vena scura lunga; bronzo brunito scuro (rampa gb) con patina verderame nelle gole dei puntali; cordino cremisi spaziato con cuoio fra le spire; corda scura. Variante rischiosa: meno satura. Rev. 2026-12-01: corda 1px scura (east #54404a, n/s #3a2632, west #24161e, AO lt0 ai puntali); east/west dei flettenti a sole fasce (east w7|w6|w3, west w5|w4|w1), un nodo morbido per segmento, niente w8.",
   "paint": {
     "palette": {
       "w0": "#2e2634",
@@ -2028,6 +2028,455 @@
           "5": "k5",
           "v": "v1",
           "w": "v0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "string",
+          "faces": [
+            "north",
+            "south"
+          ]
+        },
+        "color": "#3a2632"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "string",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "#54404a"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "string",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "#24161e"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "string",
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 3,
+        "color": "lt0"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "string",
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        "x": 0,
+        "y": 69,
+        "w": 1,
+        "h": 3,
+        "color": "lt0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_up_1",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w7",
+          "B": "w6",
+          "H": "w5",
+          "S": "w3",
+          "D": "w2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_up_1",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w5",
+          "B": "w4",
+          "H": "w3",
+          "S": "w1",
+          "D": "w0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_up_2",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "LBS",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w7",
+          "B": "w6",
+          "H": "w5",
+          "S": "w3",
+          "D": "w2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_up_2",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "LBS",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w5",
+          "B": "w4",
+          "H": "w3",
+          "S": "w1",
+          "D": "w0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_up_3",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LBS",
+          "LHS",
+          "LHS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w7",
+          "B": "w6",
+          "H": "w5",
+          "S": "w3",
+          "D": "w2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_up_3",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LBS",
+          "LHS",
+          "LHS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w5",
+          "B": "w4",
+          "H": "w3",
+          "S": "w1",
+          "D": "w0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_low_1",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS"
+        ],
+        "key": {
+          "L": "w7",
+          "B": "w6",
+          "H": "w5",
+          "S": "w3",
+          "D": "w2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_low_1",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS",
+          "LBS"
+        ],
+        "key": {
+          "L": "w5",
+          "B": "w4",
+          "H": "w3",
+          "S": "w1",
+          "D": "w0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_low_2",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "LBS"
+        ],
+        "key": {
+          "L": "w7",
+          "B": "w6",
+          "H": "w5",
+          "S": "w3",
+          "D": "w2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_low_2",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LBS",
+          "LHS",
+          "BHD",
+          "LHS",
+          "LBS",
+          "LBS",
+          "LBS"
+        ],
+        "key": {
+          "L": "w5",
+          "B": "w4",
+          "H": "w3",
+          "S": "w1",
+          "D": "w0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_low_3",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LHS",
+          "LHS",
+          "LBS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w7",
+          "B": "w6",
+          "H": "w5",
+          "S": "w3",
+          "D": "w2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "limb_low_3",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "HSD",
+          "LBS",
+          "LHS",
+          "LHS",
+          "LBS",
+          "LBS",
+          "HSD"
+        ],
+        "key": {
+          "L": "w5",
+          "B": "w4",
+          "H": "w3",
+          "S": "w1",
+          "D": "w0"
         },
         "x": 0,
         "y": 0,

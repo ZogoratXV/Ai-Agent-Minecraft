@@ -1,27 +1,49 @@
 {
   "palette": {
-    "bz0": "#4a1f30",
-    "bz1": "#8c3a2c",
-    "bz2": "#c4612f",
-    "bz3": "#e8933c",
-    "bz4": "#f8c164",
-    "bz5": "#fff2c0",
-    "gb0": "#26142a",
-    "gb1": "#4a2534",
-    "gb2": "#6e3a38",
-    "gb3": "#9a5a40",
-    "gb4": "#c8844e",
-    "lt0": "#170f1c",
-    "lt1": "#2b1a26",
-    "lt2": "#43282e",
-    "lt3": "#5e3a36",
-    "rd0": "#5a1230",
-    "rd1": "#9a1e34",
-    "rd2": "#d6343c",
-    "rd3": "#ff6a55"
+    "d0": "#2b1120",
+    "d1": "#45182a",
+    "d2": "#622330",
+    "d3": "#823232",
+    "d4": "#a14530",
+    "d5": "#bd5c31",
+    "d6": "#d57636",
+    "d7": "#e69340",
+    "d8": "#f2b052",
+    "d9": "#fad07a",
+    "dA": "#fff0bc",
+    "h78": "#eca249",
+    "h67": "#de853b",
+    "h56": "#c96934",
+    "h45": "#af5130",
+    "h34": "#923c31",
+    "h23": "#722b31",
+    "g0": "#5a3214",
+    "g1": "#8a5a1c",
+    "g2": "#b8862a",
+    "g3": "#dcae3c",
+    "g4": "#f2d266",
+    "g5": "#fff2b0",
+    "r0": "#3d0a20",
+    "r1": "#6e1028",
+    "r2": "#a81c34",
+    "r3": "#e0383e",
+    "r4": "#ff7a62",
+    "rw": "#ffe2d0",
+    "l0": "#160b12",
+    "l1": "#28141c",
+    "l2": "#3e2026",
+    "l3": "#583030",
+    "l4": "#74443a"
   },
   "ramps": {},
   "ops": [
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "*"
+      },
+      "color": "g3"
+    },
     {
       "op": "pattern",
       "target": {
@@ -32,15 +54,65 @@
         ]
       },
       "rows": [
-        "5430213"
+        "A876546",
+        "A876546",
+        "A876546",
+        "A874546",
+        "A873546",
+        "A872546",
+        "A8p2546",
+        "A8p2546",
+        "A8p2546",
+        "A8p25s6",
+        "A8p25s6",
+        "A8p25s6",
+        "A8p25s6",
+        "A8p25s6",
+        "A8p25s6",
+        "A8725s6",
+        "A8725s6",
+        "A8725s6",
+        "A872546",
+        "97q1s35",
+        "86514t4",
+        "7540323"
       ],
       "key": {
-        "0": "bz0",
-        "1": "bz1",
-        "2": "bz2",
-        "3": "bz3",
-        "4": "bz4",
-        "5": "bz5"
+        "0": "d0",
+        "1": "d1",
+        "2": "d2",
+        "3": "d3",
+        "4": "d4",
+        "5": "d5",
+        "6": "d6",
+        "7": "d7",
+        "8": "d8",
+        "9": "d9",
+        "A": "dA",
+        "p": "h78",
+        "q": "h67",
+        "s": "h45",
+        "t": "h34"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "east"
+        ]
+      },
+      "rows": [
+        "98"
+      ],
+      "key": {
+        "8": "d8",
+        "9": "d9"
       },
       "x": 0,
       "y": 0,
@@ -52,26 +124,22 @@
       "target": {
         "cubes": "blade",
         "faces": [
-          "north",
-          "south"
+          "east"
         ]
       },
       "rows": [
-        "5433213",
-        "5433213",
-        "5433213",
-        "5431213"
+        "87",
+        "76",
+        "65"
       ],
       "key": {
-        "0": "bz0",
-        "1": "bz1",
-        "2": "bz2",
-        "3": "bz3",
-        "4": "bz4",
-        "5": "bz5"
+        "5": "d5",
+        "6": "d6",
+        "7": "d7",
+        "8": "d8"
       },
       "x": 0,
-      "y": 0,
+      "y": 19,
       "tile": false,
       "anchor": "top-left"
     },
@@ -80,143 +148,44 @@
       "target": {
         "cubes": "blade",
         "faces": [
-          "north",
-          "south"
+          "west"
         ]
       },
       "rows": [
-        "4320102",
-        "4320102",
-        "4320102"
+        "54"
       ],
       "key": {
-        "0": "bz0",
-        "1": "bz1",
-        "2": "bz2",
-        "3": "bz3",
-        "4": "bz4",
-        "5": "bz5"
+        "4": "d4",
+        "5": "d5"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": true,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "blade",
+        "faces": [
+          "west"
+        ]
+      },
+      "rows": [
+        "43",
+        "32",
+        "21"
+      ],
+      "key": {
+        "1": "d1",
+        "2": "d2",
+        "3": "d3",
+        "4": "d4"
       },
       "x": 0,
       "y": 19,
       "tile": false,
       "anchor": "top-left"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "points": [
-        [
-          1,
-          9
-        ]
-      ],
-      "color": "bz5"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "points": [
-        [
-          2,
-          8
-        ]
-      ],
-      "color": "bz4"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "points": [
-        [
-          4,
-          14
-        ]
-      ],
-      "color": "bz3"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "points": [
-        [
-          5,
-          13
-        ]
-      ],
-      "color": "bz2"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "east"
-        ]
-      },
-      "color": "bz4"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "west"
-        ]
-      },
-      "color": "bz2"
-    },
-    {
-      "op": "rect",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "east"
-        ]
-      },
-      "x": 0,
-      "y": 19,
-      "w": 2,
-      "h": 3,
-      "color": "bz3"
-    },
-    {
-      "op": "rect",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "west"
-        ]
-      },
-      "x": 0,
-      "y": 19,
-      "w": 2,
-      "h": 3,
-      "color": "bz1"
     },
     {
       "op": "fill",
@@ -226,14 +195,14 @@
           "up"
         ]
       },
-      "color": "bz3"
+      "color": "d8"
     },
     {
       "op": "fill",
       "target": {
         "cubes": "blade_tip"
       },
-      "color": "bz4"
+      "color": "d9"
     },
     {
       "op": "fill",
@@ -243,7 +212,7 @@
           "up"
         ]
       },
-      "color": "bz3"
+      "color": "d6"
     },
     {
       "op": "erase",
@@ -268,18 +237,19 @@
         ]
       },
       "rows": [
-        "53333",
-        "5311.",
-        "543..",
-        "54...",
-        "5...."
+        "A6666",
+        "A654.",
+        "A76..",
+        "A8...",
+        "A...."
       ],
       "key": {
-        "1": "bz1",
-        "2": "bz2",
-        "3": "bz3",
-        "4": "bz4",
-        "5": "bz5"
+        "4": "d4",
+        "5": "d5",
+        "6": "d6",
+        "7": "d7",
+        "8": "d8",
+        "A": "dA"
       },
       "x": 0,
       "y": 0,
@@ -295,18 +265,19 @@
         ]
       },
       "rows": [
-        "55555",
-        ".4443",
-        "..313",
-        "...13",
-        "....3"
+        "AAAAA",
+        ".8766",
+        "..656",
+        "...46",
+        "....6"
       ],
       "key": {
-        "1": "bz1",
-        "2": "bz2",
-        "3": "bz3",
-        "4": "bz4",
-        "5": "bz5"
+        "4": "d4",
+        "5": "d5",
+        "6": "d6",
+        "7": "d7",
+        "8": "d8",
+        "A": "dA"
       },
       "x": 0,
       "y": 0,
@@ -316,235 +287,236 @@
     {
       "op": "fill",
       "target": {
-        "cubes": "guard*"
-      },
-      "color": "gb2"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "guard*",
+        "cubes": "guard_core",
         "faces": [
+          "east",
           "up"
         ]
       },
-      "color": "gb3"
+      "color": "g4"
     },
     {
       "op": "fill",
       "target": {
-        "cubes": "guard*",
+        "cubes": "guard_core",
+        "faces": [
+          "west"
+        ]
+      },
+      "color": "g2"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": "guard_core",
         "faces": [
           "down"
         ]
       },
-      "color": "gb1"
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "guard_wing_l",
-          "guard_wing_r"
-        ],
-        "faces": "sides"
-      },
-      "color": "gb4",
-      "width": 1,
-      "sides": [
-        "top"
-      ]
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "guard_wing_l",
-          "guard_wing_r"
-        ],
-        "faces": "sides"
-      },
-      "color": "gb1",
-      "width": 1,
-      "sides": [
-        "bottom"
-      ]
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": [
-          "guard_wing_l",
-          "guard_wing_r"
-        ],
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "points": [
-        [
-          2,
-          0
-        ],
-        [
-          3,
-          0
-        ]
-      ],
-      "color": "gb3"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": [
-          "guard_wing_l",
-          "guard_wing_r"
-        ],
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "points": [
-        [
-          2,
-          1
-        ],
-        [
-          3,
-          1
-        ]
-      ],
-      "color": "gb0"
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "guard_core"
-        ],
-        "faces": "sides"
-      },
-      "color": "gb4",
-      "width": 1,
-      "sides": [
-        "top",
-        "left"
-      ]
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "guard_core"
-        ],
-        "faces": "sides"
-      },
-      "color": "gb1",
-      "width": 1,
-      "sides": [
-        "bottom",
-        "right"
-      ]
+      "color": "g1"
     },
     {
       "op": "pattern",
       "target": {
         "cubes": "guard_core",
         "faces": [
+          "north"
+        ]
+      },
+      "rows": [
+        "feed",
+        "exyc",
+        "eyvb",
+        "dcba"
+      ],
+      "key": {
+        "a": "g0",
+        "b": "g1",
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5",
+        "x": "r4",
+        "y": "r3",
+        "v": "r1"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": "guard_core",
+        "faces": [
+          "south"
+        ]
+      },
+      "rows": [
+        "deef",
+        "cyxe",
+        "bvye",
+        "abcd"
+      ],
+      "key": {
+        "a": "g0",
+        "b": "g1",
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5",
+        "x": "r4",
+        "y": "r3",
+        "v": "r1"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": [
+          "guard_wing_l",
+          "guard_wing_r"
+        ],
+        "faces": [
           "north",
           "south"
         ]
       },
       "rows": [
-        "ab",
-        "bc"
+        "deffed",
+        "bccccb"
       ],
       "key": {
-        "a": "bz4",
-        "b": "bz3",
-        "c": "bz1"
+        "b": "g1",
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5"
       },
-      "x": 1,
-      "y": 1,
+      "x": 0,
+      "y": 0,
       "tile": false,
       "anchor": "top-left"
     },
     {
-      "op": "pixels",
+      "op": "pattern",
+      "target": {
+        "cubes": [
+          "guard_wing_l",
+          "guard_wing_r"
+        ],
+        "faces": [
+          "up"
+        ]
+      },
+      "rows": [
+        "eeeeee",
+        "ffffff",
+        "eeeeee"
+      ],
+      "key": {
+        "e": "g4",
+        "f": "g5"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "guard_wing_l",
+          "guard_wing_r"
+        ],
+        "faces": [
+          "down"
+        ]
+      },
+      "color": "g1"
+    },
+    {
+      "op": "pattern",
+      "target": {
+        "cubes": [
+          "guard_wing_l",
+          "guard_wing_r"
+        ],
+        "faces": [
+          "east",
+          "west"
+        ]
+      },
+      "rows": [
+        "eee",
+        "ccc"
+      ],
+      "key": {
+        "c": "g2",
+        "e": "g4"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
+    },
+    {
+      "op": "pattern",
       "target": {
         "cubes": [
           "guard_tip_l",
           "guard_tip_r"
         ],
-        "faces": "sides"
-      },
-      "points": [
-        [
-          0,
-          0
+        "faces": [
+          "north"
         ]
+      },
+      "rows": [
+        "fe",
+        "dc"
       ],
-      "color": "gb4"
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "guard_throat_l",
-          "guard_throat_r"
-        ],
-        "faces": "sides"
+      "key": {
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5"
       },
-      "color": "gb4",
-      "width": 1,
-      "sides": [
-        "left"
-      ]
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
     },
     {
-      "op": "border",
+      "op": "pattern",
       "target": {
         "cubes": [
-          "guard_throat_l",
-          "guard_throat_r"
-        ],
-        "faces": "sides"
-      },
-      "color": "gb1",
-      "width": 1,
-      "sides": [
-        "right"
-      ]
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "guard_throat_l",
-          "guard_throat_r"
-        ],
-        "faces": "sides"
-      },
-      "color": "gb3",
-      "width": 1,
-      "sides": [
-        "top"
-      ]
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": [
-          "guard_throat_l",
-          "guard_throat_r"
+          "guard_tip_l",
+          "guard_tip_r"
         ],
         "faces": [
-          "up"
+          "south"
         ]
       },
-      "color": "gb4"
+      "rows": [
+        "ef",
+        "cd"
+      ],
+      "key": {
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
     },
     {
       "op": "pattern",
@@ -556,36 +528,22 @@
         "faces": "sides"
       },
       "rows": [
-        "44443",
-        "22221"
+        "A9987",
+        "55443"
       ],
       "key": {
-        "1": "bz1",
-        "2": "bz2",
-        "3": "bz3",
-        "4": "bz4"
+        "3": "d3",
+        "4": "d4",
+        "5": "d5",
+        "7": "d7",
+        "8": "d8",
+        "9": "d9",
+        "A": "dA"
       },
       "x": 0,
       "y": 0,
       "tile": false,
       "anchor": "top-left"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": [
-          "ferrule_top",
-          "ferrule_bot"
-        ],
-        "faces": "sides"
-      },
-      "points": [
-        [
-          0,
-          0
-        ]
-      ],
-      "color": "bz5"
     },
     {
       "op": "fill",
@@ -598,7 +556,7 @@
           "up"
         ]
       },
-      "color": "bz3"
+      "color": "d8"
     },
     {
       "op": "border",
@@ -611,7 +569,7 @@
           "up"
         ]
       },
-      "color": "bz4",
+      "color": "d9",
       "width": 1,
       "sides": [
         "top",
@@ -629,7 +587,7 @@
           "down"
         ]
       },
-      "color": "bz1"
+      "color": "d2"
     },
     {
       "op": "pattern",
@@ -637,107 +595,143 @@
         "cubes": "grip"
       },
       "rows": [
-        "322",
-        "211",
-        "113"
+        "KKK",
+        "NML",
+        "yyz",
+        "zvv",
+        "yyz",
+        "zvo",
+        "xyz",
+        "zvo",
+        "yyz",
+        "vvo",
+        "MLL",
+        "KKK"
       ],
       "key": {
-        "1": "lt1",
-        "2": "lt2",
-        "3": "lt3"
+        "K": "l0",
+        "L": "l1",
+        "M": "l2",
+        "N": "l3",
+        "x": "r4",
+        "y": "r3",
+        "z": "r2",
+        "v": "r1",
+        "o": "r0"
       },
       "x": 0,
       "y": 0,
-      "tile": true,
-      "anchor": "top-left"
-    },
-    {
-      "op": "pattern",
-      "target": {
-        "cubes": "grip"
-      },
-      "rows": [
-        "332",
-        "221",
-        "110",
-        "332",
-        "221",
-        "110",
-        "332",
-        "221"
-      ],
-      "key": {
-        "0": "rd0",
-        "1": "rd1",
-        "2": "rd2",
-        "3": "rd3"
-      },
-      "x": 0,
-      "y": 2,
       "tile": false,
       "anchor": "top-left"
     },
     {
-      "op": "rect",
+      "op": "pattern",
       "target": {
-        "cubes": "grip"
+        "cubes": [
+          "wrap_a",
+          "wrap_b"
+        ],
+        "faces": "sides"
+      },
+      "rows": [
+        "xyyz"
+      ],
+      "key": {
+        "x": "r4",
+        "y": "r3",
+        "z": "r2"
       },
       "x": 0,
       "y": 0,
-      "w": 3,
-      "h": 1,
-      "color": "lt0"
-    },
-    {
-      "op": "rect",
-      "target": {
-        "cubes": "grip"
-      },
-      "x": 0,
-      "y": 11,
-      "w": 3,
-      "h": 1,
-      "color": "lt1"
+      "tile": false,
+      "anchor": "top-left"
     },
     {
       "op": "fill",
       "target": {
-        "cubes": "wrap*"
-      },
-      "color": "rd2"
-    },
-    {
-      "op": "fill",
-      "target": {
-        "cubes": "wrap*",
+        "cubes": [
+          "wrap_a",
+          "wrap_b"
+        ],
         "faces": [
           "up"
         ]
       },
-      "color": "rd3"
+      "color": "r3"
     },
     {
       "op": "fill",
       "target": {
-        "cubes": "wrap*",
+        "cubes": [
+          "wrap_a",
+          "wrap_b"
+        ],
         "faces": [
           "down"
         ]
       },
-      "color": "rd0"
+      "color": "r0"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "pommel_a",
+          "pommel_spike"
+        ],
+        "faces": [
+          "east",
+          "up"
+        ]
+      },
+      "color": "g4"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "pommel_a",
+          "pommel_spike"
+        ],
+        "faces": [
+          "west"
+        ]
+      },
+      "color": "g2"
+    },
+    {
+      "op": "fill",
+      "target": {
+        "cubes": [
+          "pommel_a",
+          "pommel_spike"
+        ],
+        "faces": [
+          "down"
+        ]
+      },
+      "color": "g1"
     },
     {
       "op": "pattern",
       "target": {
-        "cubes": "wrap*",
-        "faces": "sides"
+        "cubes": "pommel_a",
+        "faces": [
+          "north"
+        ]
       },
       "rows": [
-        "3332"
+        "feed",
+        "eddc",
+        "edcb",
+        "dcbb"
       ],
       "key": {
-        "2": "rd2",
-        "3": "rd3"
+        "b": "g1",
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5"
       },
       "x": 0,
       "y": 0,
@@ -745,134 +739,72 @@
       "anchor": "top-left"
     },
     {
-      "op": "fill",
-      "target": {
-        "cubes": "pommel*"
-      },
-      "color": "gb2"
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "pommel_a",
-          "pommel_b"
-        ],
-        "faces": "all"
-      },
-      "color": "gb4",
-      "width": 1,
-      "sides": [
-        "top",
-        "left"
-      ]
-    },
-    {
-      "op": "border",
-      "target": {
-        "cubes": [
-          "pommel_a",
-          "pommel_b"
-        ],
-        "faces": "all"
-      },
-      "color": "gb1",
-      "width": 1,
-      "sides": [
-        "bottom",
-        "right"
-      ]
-    },
-    {
-      "op": "pixels",
+      "op": "pattern",
       "target": {
         "cubes": "pommel_a",
-        "faces": "sides"
-      },
-      "points": [
-        [
-          1,
-          1
+        "faces": [
+          "south"
         ]
-      ],
-      "color": "bz4"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": "pommel_a",
-        "faces": "sides"
       },
-      "points": [
-        [
-          2,
-          1
-        ],
-        [
-          1,
-          2
-        ]
+      "rows": [
+        "deef",
+        "cdde",
+        "bcde",
+        "bbcd"
       ],
-      "color": "bz2"
-    },
-    {
-      "op": "pixels",
-      "target": {
-        "cubes": "pommel_a",
-        "faces": "sides"
+      "key": {
+        "b": "g1",
+        "c": "g2",
+        "d": "g3",
+        "e": "g4",
+        "f": "g5"
       },
-      "points": [
-        [
-          2,
-          2
-        ]
-      ],
-      "color": "bz1"
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
     },
     {
-      "op": "fill",
-      "target": {
-        "cubes": "pommel_spike"
-      },
-      "color": "gb1"
-    },
-    {
-      "op": "pixels",
+      "op": "pattern",
       "target": {
         "cubes": "pommel_spike",
-        "faces": "sides"
-      },
-      "points": [
-        [
-          0,
-          0
+        "faces": [
+          "north"
         ]
+      },
+      "rows": [
+        "ed",
+        "db"
       ],
-      "color": "gb3"
+      "key": {
+        "b": "g1",
+        "d": "g3",
+        "e": "g4"
+      },
+      "x": 0,
+      "y": 0,
+      "tile": false,
+      "anchor": "top-left"
     },
     {
       "op": "pattern",
       "target": {
-        "cubes": "grip"
+        "cubes": "pommel_spike",
+        "faces": [
+          "south"
+        ]
       },
       "rows": [
-        "221",
-        "332",
-        "221",
-        "110",
-        "332",
-        "221",
-        "110",
-        "221"
+        "de",
+        "bd"
       ],
       "key": {
-        "0": "rd0",
-        "1": "rd1",
-        "2": "rd2",
-        "3": "rd3"
+        "b": "g1",
+        "d": "g3",
+        "e": "g4"
       },
       "x": 0,
-      "y": 2,
+      "y": 0,
       "tile": false,
       "anchor": "top-left"
     },
@@ -882,14 +814,32 @@
         "cubes": "grip"
       },
       "rows": [
-        "221"
+        "KKK",
+        "NML",
+        "LLK",
+        "yyz",
+        "zvo",
+        "KKK",
+        "xyz",
+        "zvo",
+        "KKK",
+        "LLK",
+        "MLK",
+        "KKK"
       ],
       "key": {
-        "1": "lt1",
-        "2": "lt2"
+        "K": "l0",
+        "L": "l1",
+        "M": "l2",
+        "N": "l3",
+        "x": "r4",
+        "y": "r3",
+        "z": "r2",
+        "v": "r1",
+        "o": "r0"
       },
       "x": 0,
-      "y": 2,
+      "y": 0,
       "tile": false,
       "anchor": "top-left"
     }

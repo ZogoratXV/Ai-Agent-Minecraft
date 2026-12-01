@@ -1,50 +1,33 @@
 # Revisione: bronzo_scudo
 
-**Verdetto:** DA CORREGGERE. La forma è a posto e non va toccata, ma la texture v3 rimette i rivetti a puntini già bocciati nella v1. Il campo cremisi domina l'insieme più di quanto faccia nella spada approvata.
+**Verdetto:** DA CORREGGERE — la forma è a posto, ma la texture frontale resta il punto debole: le "ali" dorate si leggono come strisce/tende e il campo è ancora poco ricco rispetto a quanto chiesto (Hooded Seraph). C'è anche una cucitura visibile fra piastra e punta.
 
-Nota: `brief.md` non esiste. Ho usato `feedback.md` (2026-12-01: rifare la texture mantenendo la forma, stessa famiglia della spada approvata bronzo/oro/rosso, niente puntini, macchie o riflessi diagonali staccati) e le lezioni dello stile. Non ci sono animazioni nel progetto, quindi non ce n'era nessuna da verificare.
+_Nota: `projects/bronzo_scudo/brief.md` non esiste, quindi la revisione si basa su `feedback.md` (2 voci del 2026-12-01), sulle lezioni dello stile e su spec/paint. Il brief potrebbe essere assente o superato. Forma e geometria non vanno toccate (feedback #1)._
 
 ## Bloccanti — il cliente li rifiuterebbe
-- **Rivetti a puntini sul bordo e sulla punta.**
-  - Dove: cubi `rivet_l1/l2/r1/r2/t1/t2/dl/dr` (8 cubi 1×1×0.5 sporgenti), vista fronte e 3/4.
-  - Evidenza: nello zoom fronte e 3/4 si leggono come 8 puntini bruno-scuri (gb2/gb1) staccati dal bordo bronzo. Nella 3/4 sembrano bitorzoli sporgenti. I due sulla diagonale in basso (`rivet_dl/dr`) sono rombetti scuri isolati sul bordo chiaro.
-  - Il feedback dice «evitare puntini» e la lezione [CLIENTE] sullo scudo boccia esplicitamente i «rivetti a puntini». Qui il problema si ripresenta con altra forma.
-  - Correzione: eliminare i cubi `rivet*`. In alternativa, dipingere i rivetti come tacche nel bordo, nello stesso tono del bordo (bz5 luce | bz3 | bz1 ombra), senza il corpo scuro gb. Le lezioni prevedono rivetti 2×2 con luce e ombra, ma restano sulla piastra e non sul bordo. Il rivetto scuro 1×1 non va bene. La soluzione più sicura è toglierli e lasciare il bordo a fasce pulite, come la lama.
+- **Ali dorate a barbe verticali = "tenda / canne d'organo / pettine"** — `plate.north`, pattern ali a x=2 e x=13 (sopra l'umbone) e a x=7/13, y=19 (sotto l'umbone) — evidenza: render frontale zoomato. Sopra l'umbone le barbe pendono in strisce giallo/ocra parallele a tutta altezza. Sotto sono due fasci a V di strisce con le punte irregolari che sembrano gocciolamenti. La lezione 2026-12-01 dice esplicitamente che penne verticali con punte staccate = pettine/canne d'organo e che le barbe vanno accorciate verso la punta. Il cliente ha già bocciato "strisce che sembrano una tenda". Correzione: ridisegnare le ali a mano con `pattern` come da lezione: bordo d'attacco curvo chiaro (g5/g4), una fila di copritrici, 3 remiganti separate da linee g1, barbe che si accorciano verso la punta. Togliere le penne sotto l'umbone (o ridurle a 1 piccolo ricamo di filetti) e lasciare 1 px di bronzo in ombra + 1 px AO fra ala e umbone.
+- **Campo ancora piatto rispetto alla richiesta del cliente** — `plate.north`, rect [8,2]–[20,32] e ops pattern a bande — evidenza: nel render zoomato il campo bronzo è fatto di 4 bande orizzontali nette arancio→marrone, con grana `flow` quasi invisibile (rumore 0.037 contro 0.05–0.1 dello stile). Fra l'umbone e il bordo non c'è nessun ricamo d'oro né giochi di luce: solo i fasci d'oro. Il feedback #2 chiede "ricchezza di toni, tratti direzionali a basso contrasto, ricami d'oro, profondità". Correzione: aggiungere mezzi toni opachi fra le bande (la lezione dice che con colori #rrggbbaa il flow non si fonde), un filetto d'oro di 1 px a 2–3 px dal bordo (colonne 4 e 19) continuo nella punta, e 1–2 ricami d'oro a basso contrasto nel campo. Così la grana si vede senza diventare puntinato.
 
 ## Importanti
-- **Il campo cremisi occupa ~65% della faccia frontale: lo scudo di «bronzo» legge come uno stendardo rosso.**
-  - Dove: `plate.north` e `plate_point.north`, rect rd1 / rd0 su 24×30, mezza piastra rd0 quasi nera.
-  - Evidenza: nel confronto con `project:bronzo_spada` il bronzo domina la lama e il rosso resta solo sull'impugnatura e sulla gemma. Qui la parte destra è bordeaux scuro (#5a1230), molto più cupa del resto della famiglia.
-  - Il feedback chiede «stessa famiglia, palette bronzo/oro/rosso». Il rischio è che il cliente dica che non sembra bronzo.
-  - Correzione: rendere il campo bronzo a fasce pulite, come da lezione «piastre e scudi» (sx bz4→bz3→bz2, dx bz3→bz2→bz1, nervatura centrale). Tenere il rosso solo per l'umbone/gemma e come intarsio di 1 px nelle scanalature. In alternativa, rialzare la metà destra da rd0 a rd1/rd2 per ridurre il contrasto scuro. Decide il cliente: segnalarglielo.
-- **Filetto diagonale della punta asimmetrico.**
-  - Dove: `plate_point.north`, riga 13 del pattern ('ggggggggggggg0000').
-  - Evidenza: nello zoom frontale a [3,-1,8]-[13,6,9.5] il filetto dorato continua sul bordo sinistro della punta ma sulla metà destra non c'è. La destra resta rd0 piatto, e la cornice appare aperta da un lato.
-  - Correzione: ripetere il filetto anche sulla metà destra della punta, in bz3 come la colonna destra della piastra, parallelo al bordo del rombo (riga o colonna locale).
-- **Il retro ha tacche scure irregolari.**
-  - Dove: `plate.south`, 4 `line` gb1 da 3-4 px (4,10-13; 10,16-19; 15,10-13; 20,17-20).
-  - Evidenza: nel render retro sono segni scuri sparsi, a quote diverse, senza logica. Si leggono come macchie, che il cliente rifiuta. Le assi gb2/gb3/gb1 e i giunti orizzontali sono invece puliti.
-  - Correzione: toglierle, oppure sostituirle con giunti regolari (un filo gb3 dopo ogni giunto, come da lezione §3.7).
+- **Cucitura orizzontale fra `plate` e `plate_point`** — y=4 (bordo inferiore di `plate`) — evidenza: nel fronte zoomato compare una linea orizzontale scura/chiara che taglia il campo in basso, con le bande della punta che non proseguono quelle della piastra. Correzione: allineare la rampa delle ultime righe di `plate` alle prime della punta (stesso tono sulla riga di giunzione) e continuare il filetto senza scalino. Non mettere confini di colore su diagonali locali (lezione 2026-12-01).
+- **Spessore incoerente del bordo** — `rim_diag_l/r` e `stud*` / `crest` hanno z 7.25–9.75 (2.5), `rim_side_*` e `rim_top` z 7.5–9.5 (2). Nella vista laterale il basso dello scudo è più spesso dei lati e a metà altezza c'è un gradino. Correzione: portare `rim_diag_*` a 7.5–9.5 oppure documentare che è voluto per evitare z-fighting; se serve per z-fighting, tenere 0.125 di scarto e non 0.25.
+- **Pioggia di ocra sul fronte della punta e dei lati**: il bordo sinistro e quello destro dei rim hanno toni diversi (sinistra molto chiara, destra scura) ma l'ultimo tratto del bordo basso passa da chiaro a scuro in modo brusco, visibile in 3/4 front-right low. Rifinire con una rampa più graduale.
 
 ## Minori
-- Il pezzo di nervatura (`rib`) sporge sotto l'apice della punta con un piccolo moncone bruno-arancio (zoom fronte, base della punta). Accorciarlo al bordo interno del rombo (from y ≈ 0.5).
-- All'incontro tra `rim_side_r` e `rim_diag_r` c'è una piccola tacca a scalino. Si vede a destra nello zoom 3/4, a quota y≈4.
-- La fascia sinistra bz5 (#fff2c0) è quasi bianco-crema su `rim_side_l`. Resta leggibile, ma rischia di tornare «bianco su bianco» in gioco. Può usare bz4 come filo.
-- Il validatore segnala che solo il 63% dei pixel è vicino alla palette di stile. Il warning è accettato dalle lezioni (colori saturi voluti dal cliente).
-- Il retro mostra la punta in gb2 uniforme: è coerente con la regola «tinta unita sulle facce ruotate», quindi va lasciato così.
-- Il volume dei cubi (29) è corretto per un oggetto semplice, ma i 3 pomelli in cima (`stud_l/r`, `crest`) con i rivetti T aggiungono rumore sul bordo alto. Dopo aver tolto i rivetti, controllare che la sommità resti leggibile.
+- 8 cubi `rivet_*` sono ancora nel modello ma cancellati con `erase`: non si vedono, però generano i 40 warning di trasparenza. Se non servono, rimuoverli dallo spec (meno cubi, validazione più pulita). Il cliente non li vuole (feedback #2), e infatti non compaiono nel render.
+- `paint.json` contiene ops duplicate/ridondanti (fill+flow ripetuti sui rect [8,2], [8,10], [20,2], [20,10] e pattern sovrascritti più avanti). Non incide sul risultato visibile, ma conviene pulirlo prima di future modifiche.
+- Retro: le righe in alto/in basso (w1 con w0 a trattini) formano un leggero effetto "pettine" in testa e in coda alle assi. Accettabile in gioco, ma si può uniformare.
+- 41 colori unici (stile: 12–19): accettato dalla lezione "piastre ricche" (9–11 toni di rampa), non lo conto come difetto. La palette non è del tutto vicina allo stile (71%): atteso.
 
 ## Cosa funziona (da non toccare)
-- **Forma a goccia.** Rettangolo + punta a rombo da 45° con bordi diagonali che si toccano senza vuoti. Nessun buco trasparente visibile da fronte, retro o 3/4.
-- **Gemma e umbone.** L'umbone a rombi concentrici con la gemma rossa è il punto focale e si legge bene, con luce in alto a sinistra e ombra in basso a destra.
-- **Bordo e nervatura.** Il bordo rialzato a fasce chiare/scure e la nervatura centrale sono puliti e coerenti con la lama della spada.
-- **Presa in mano.** La maniglia con anelli rossi e le fasce di cuoio sul retro sono coerenti con l'impugnatura della spada approvata. Nel render «in mano» il piatto sta verticale, con la faccia in avanti e la maniglia a ridosso del braccio. La mano stessa non si distingue bene nella vista laterale, quindi la presa è plausibile ma non verificabile al pixel.
-- **Scala.** Lo scudo, alto ~22 unità, arriva a spalla/testa nel render in mano ed è proporzionato.
+- Forma a goccia (rettangolo + rombo a 45°), cornice, tre fregi d'oro in cima e cresta: silhouette leggibile e coerente con la spada approvata.
+- Umbone a rombi concentrici con gemma rossa: è il punto focale, pulito e senza puntini; coerente con la spada (gemme/cordino rossi).
+- Retro in assi con giunti e maniglia con anelli rossi e staffe: ben leggibile, rampa scura vicina al cuoio della spada.
+- Palette bronzo/oro/rosso nella stessa famiglia di `bronzo_spada` (confronto affiancato): sembra dello stesso autore.
+- Display in mano: scudo verticale, faccia in avanti, maniglia nella mano (viste in mano frontale/laterale/3/4 controllate), scala da vanilla.
+- Niente rivetti a puntini e niente riflessi diagonali staccati: le due richieste del cliente sono rispettate.
 
 ## Controlli automatici
-- **auto_checks:** nessuna segnalazione. Non sono verificabili qui né ali né arma/punta della lama (non pertinenti a uno scudo), e non c'è un listello a rilievo sulla lama.
-- **validate:** 93/100, 0 errori, 1 warning.
-  - Il warning «palette 63%» è accettato dalle lezioni [CLIENTE].
-  - Metriche: 29 cubi, 2 px/u, 19 colori, saturazione 0.65, rumore 0.04, bordi scuriti 0.08.
-  - Copertura UV 35%: nessuna sovrapposizione né z-fighting rilevato dal validatore. Non ho visto z-fighting nei render.
-- **Confermato dopo il render:** i rivetti a puntini e il filetto asimmetrico. **Scartato:** nessun problema di bordo trasparente o di punta, né di geometria.
+- `auto_checks`: nessuna segnalazione (non sono presenti lame/ali; il progetto non ha animazioni, quindi non ho eseguito `preview_animation`).
+- `validate`: 79/100. Warning: 40 facce con pixel trasparenti → confermati e giustificati dai rivetti cancellati con `erase` (nessun buco visibile nei render, ma meglio rimuovere i cubi); 41 colori unici → accettato dalla lezione sulle piastre ricche; palette 71% → atteso. Densità 2 px/u, 29 cubi, contrasto 0.69, bordi scuriti 0: ok. Rumore 0.037 sotto la fascia dello stile: coerente con il campo troppo piatto segnalato sopra.
+- Confronto con `project:hooded_seraph`: l'asset è molto più piccolo e non confrontabile come scala; sulla ricchezza di toni il Seraph resta nettamente più ricco. Confronto con `project:bronzo_spada`: stessa famiglia cromatica, ok.

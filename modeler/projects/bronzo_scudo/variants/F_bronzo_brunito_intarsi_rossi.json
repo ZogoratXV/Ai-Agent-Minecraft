@@ -1,0 +1,3263 @@
+{
+  "note": "Bronzo antico brunito: campo scuro cioccolato-viola con grana flow, spigoli lucidati quasi crema (contrasto forte); decorazione INCISA (solco scuro + labbro chiaro): chevron-ali con smalto rosso sopra e sotto la gemma, penne incise, canale rosso sulla punta; orlo segmentato da fasce di smalto rosso al posto dei rivetti; retro in assi orizzontali scure.",
+  "paint": {
+    "palette": {
+      "f0": "#140a12",
+      "f1": "#24101c",
+      "f2": "#3a1a24",
+      "f3": "#522628",
+      "f4": "#6e352c",
+      "f5": "#8c4a30",
+      "f6": "#ad6436",
+      "f7": "#cc8442",
+      "f8": "#e8ad5c",
+      "f9": "#fcdc96",
+      "q56": "#9c5733",
+      "q45": "#7d402e",
+      "q34": "#60302a",
+      "q23": "#46202a",
+      "q12": "#2f1520",
+      "r0": "#3d0a20",
+      "r1": "#6e1028",
+      "r2": "#a81c34",
+      "r3": "#e0383e",
+      "r4": "#ff7a62",
+      "rw": "#ffe2d0",
+      "v0": "#1a0f16",
+      "v1": "#2c1820",
+      "v2": "#422428",
+      "v3": "#5c342e",
+      "v4": "#7a4834",
+      "vh12": "#371e24",
+      "vh23": "#4f2c2b",
+      "vh34": "#6b3e31",
+      "l0": "#160b12",
+      "l1": "#28141c",
+      "l2": "#3e2026",
+      "l3": "#583030",
+      "l4": "#74443a"
+    },
+    "ramps": {},
+    "ops": [
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "*"
+        },
+        "color": "f5"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            8,
+            2,
+            12,
+            16
+          ]
+        },
+        "color": "f5"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            8,
+            2,
+            12,
+            16
+          ]
+        },
+        "colors": [
+          "q56",
+          "q45"
+        ],
+        "direction": "vertical",
+        "spacing": 3,
+        "amplitude": 0.8,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 31
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            8,
+            18,
+            12,
+            8
+          ]
+        },
+        "color": "f4"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            8,
+            18,
+            12,
+            8
+          ]
+        },
+        "colors": [
+          "q45",
+          "q34"
+        ],
+        "direction": "vertical",
+        "spacing": 3,
+        "amplitude": 0.8,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 31
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            8,
+            26,
+            12,
+            6
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            8,
+            26,
+            12,
+            6
+          ]
+        },
+        "colors": [
+          "q34",
+          "q23"
+        ],
+        "direction": "vertical",
+        "spacing": 3,
+        "amplitude": 0.8,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 31
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            20,
+            2,
+            12,
+            16
+          ]
+        },
+        "color": "f4"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            20,
+            2,
+            12,
+            16
+          ]
+        },
+        "colors": [
+          "q45",
+          "q34"
+        ],
+        "direction": "vertical",
+        "spacing": 3,
+        "amplitude": 0.8,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 32
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            20,
+            18,
+            12,
+            8
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            20,
+            18,
+            12,
+            8
+          ]
+        },
+        "colors": [
+          "q34",
+          "q23"
+        ],
+        "direction": "vertical",
+        "spacing": 3,
+        "amplitude": 0.8,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 32
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            20,
+            26,
+            12,
+            6
+          ]
+        },
+        "color": "f2"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            20,
+            26,
+            12,
+            6
+          ]
+        },
+        "colors": [
+          "q23",
+          "q12"
+        ],
+        "direction": "vertical",
+        "spacing": 3,
+        "amplitude": 0.8,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 32
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12"
+        ],
+        "key": {
+          "1": "f1",
+          "2": "f2",
+          "3": "f3"
+        },
+        "x": 2,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "x": 21,
+        "y": 0,
+        "w": 1,
+        "h": 30,
+        "color": "f1"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "x": 2,
+        "y": 0,
+        "w": 20,
+        "h": 1,
+        "color": "f2"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "x": 4,
+        "y": 1,
+        "w": 8,
+        "h": 1,
+        "color": "f4"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "x": 12,
+        "y": 1,
+        "w": 9,
+        "h": 1,
+        "color": "f3"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            13,
+            21
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            14
+          ]
+        ],
+        "color": "f1"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            20,
+            15
+          ]
+        ],
+        "color": "f2"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "color": "f2"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            6
+          ]
+        ],
+        "color": "f3"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            12
+          ]
+        ],
+        "color": "f2"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            10,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            20,
+            6
+          ]
+        ],
+        "color": "f0"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            10,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "color": "r3"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
+          ]
+        ],
+        "color": "r2"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            10,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "color": "f8"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            13,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ]
+        ],
+        "color": "f6"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            20,
+            5
+          ]
+        ],
+        "color": "f1"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "color": "f7"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            15,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            21,
+            5
+          ]
+        ],
+        "color": "f6"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            13,
+            24
+          ]
+        ],
+        "color": "f0"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            10,
+            25
+          ]
+        ],
+        "color": "r3"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            20,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            13,
+            25
+          ]
+        ],
+        "color": "r2"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            3,
+            23
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            10,
+            26
+          ]
+        ],
+        "color": "f7"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            20,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            13,
+            26
+          ]
+        ],
+        "color": "f5"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            4,
+            24
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            13,
+            29
+          ]
+        ],
+        "color": "f1"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            5,
+            24
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            9,
+            29
+          ]
+        ],
+        "color": "f6"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            20,
+            24
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            14,
+            29
+          ]
+        ],
+        "color": "f5"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "plate_point",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "BBBBBBBBBBdrlCCCC",
+          "ABBBBBBBBBdrlCCCC",
+          "AABBBBBBBBdrlCCCC",
+          "AAABBBBBBBdrlCCCC",
+          "AAAABBBBBBdrlCCCC",
+          "AAAAABBBBBdrlCCCC",
+          "AAAAAABBBBdrlCCCC",
+          "AAAAAAABBBdrlCCCC",
+          "AAAAAAAABBdrlCCCC",
+          "AAAAAAAAABdrlCCCC",
+          "DDDDDDDDDDDrlCCCC",
+          "RRRRRRRRRRRRlCCCC",
+          "LLLLLLLLLLLLLCCCC",
+          "BBBBBBBBBBBBBBCCC",
+          "BBBBBBBBBBBBBBBCC",
+          "CCCCCCCCCCCCCCCCC",
+          "CCCCCCCCCCCCCCCCC"
+        ],
+        "key": {
+          "A": "f3",
+          "B": "f2",
+          "C": "f1",
+          "D": "f0",
+          "R": "r3",
+          "L": "f6",
+          "d": "f0",
+          "r": "r2",
+          "l": "f5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rib",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "53",
+          "96",
+          "96",
+          "96",
+          "96",
+          "64",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "42",
+          "42",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "85",
+          "74",
+          "74",
+          "74",
+          "74",
+          "63",
+          "63",
+          "63",
+          "63"
+        ],
+        "key": {
+          "2": "f2",
+          "3": "f3",
+          "4": "f4",
+          "5": "f5",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rib",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "6",
+          "8",
+          "8",
+          "8",
+          "8",
+          "6",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "4",
+          "4",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "6",
+          "6",
+          "6",
+          "6",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        "key": {
+          "4": "f4",
+          "5": "f5",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rib",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_r",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "986"
+        ],
+        "key": {
+          "6": "f6",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_r",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875",
+          "875"
+        ],
+        "key": {
+          "5": "f5",
+          "7": "f7",
+          "8": "f8"
+        },
+        "x": 0,
+        "y": 15,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_l",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "763"
+        ],
+        "key": {
+          "3": "f3",
+          "6": "f6",
+          "7": "f7"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_l",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652",
+          "652"
+        ],
+        "key": {
+          "2": "f2",
+          "5": "f5",
+          "6": "f6"
+        },
+        "x": 0,
+        "y": 15,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "rim_side_r",
+            "rim_side_l"
+          ],
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "000",
+          "334",
+          "223",
+          "777"
+        ],
+        "key": {
+          "0": "f1",
+          "2": "r2",
+          "3": "r3",
+          "4": "r4",
+          "7": "f7"
+        },
+        "x": 0,
+        "y": 6,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "rim_side_r",
+            "rim_side_l"
+          ],
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "000",
+          "334",
+          "223",
+          "666"
+        ],
+        "key": {
+          "0": "f1",
+          "2": "r2",
+          "3": "r3",
+          "4": "r4",
+          "6": "f6"
+        },
+        "x": 0,
+        "y": 20,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "9999999999999888888888888",
+          "8888888888888777777777777",
+          "5555555555555444444444444"
+        ],
+        "key": {
+          "4": "f4",
+          "5": "f5",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "0347",
+          "0237",
+          "0227"
+        ],
+        "key": {
+          "0": "f1",
+          "2": "r2",
+          "3": "r3",
+          "4": "r4",
+          "7": "f7"
+        },
+        "x": 5,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "0346",
+          "0236",
+          "0226"
+        ],
+        "key": {
+          "0": "f1",
+          "2": "r2",
+          "3": "r3",
+          "4": "r4",
+          "6": "f6"
+        },
+        "x": 17,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "up"
+          ]
+        },
+        "rows": [
+          "9",
+          "8",
+          "8",
+          "7"
+        ],
+        "key": {
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "f2"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "f7"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_top",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "7",
+          "6",
+          "4"
+        ],
+        "key": {
+          "4": "f4",
+          "6": "f6",
+          "7": "f7"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_r",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "6789"
+        ],
+        "key": {
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_side_r",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "f5"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_side_l",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "f6"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_l",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "5432"
+        ],
+        "key": {
+          "2": "f2",
+          "3": "f3",
+          "4": "f4",
+          "5": "f5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_l",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "764"
+        ],
+        "key": {
+          "4": "f4",
+          "6": "f6",
+          "7": "f7"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_side_r",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "653"
+        ],
+        "key": {
+          "3": "f3",
+          "5": "f5",
+          "6": "f6"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_diag_r",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "6",
+          "8",
+          "7"
+        ],
+        "key": {
+          "6": "f6",
+          "7": "f7",
+          "8": "f8"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "rim_diag_l",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "542"
+        ],
+        "key": {
+          "2": "f2",
+          "4": "f4",
+          "5": "f5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_diag_r",
+          "faces": [
+            "down",
+            "east"
+          ]
+        },
+        "color": "f6"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_diag_r",
+          "faces": [
+            "up",
+            "west",
+            "south"
+          ]
+        },
+        "color": "f4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_diag_l",
+          "faces": [
+            "west",
+            "down"
+          ]
+        },
+        "color": "f2"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "rim_diag_l",
+          "faces": [
+            "east",
+            "up",
+            "south"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "stud*",
+            "crest"
+          ],
+          "faces": [
+            "up",
+            "east"
+          ]
+        },
+        "color": "f8"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "stud*",
+            "crest"
+          ],
+          "faces": [
+            "down",
+            "west"
+          ]
+        },
+        "color": "f4"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "stud_l",
+            "stud_r"
+          ],
+          "faces": [
+            "north",
+            "south"
+          ]
+        },
+        "rows": [
+          "9886",
+          "8764",
+          "8642",
+          "6421"
+        ],
+        "key": {
+          "1": "f1",
+          "2": "f2",
+          "4": "f4",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "crest",
+          "faces": [
+            "north",
+            "south"
+          ]
+        },
+        "rows": [
+          "98886",
+          "8rrR4",
+          "8rRR3",
+          "7RRR2",
+          "64321"
+        ],
+        "key": {
+          "1": "f1",
+          "2": "f2",
+          "3": "f3",
+          "4": "f4",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9",
+          "r": "r3",
+          "R": "r2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "boss_base",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "988888888886",
+          "975555555542",
+          "954444444421",
+          "954444444421",
+          "954444444421",
+          "954444444421",
+          "954444444421",
+          "954444444421",
+          "954444444421",
+          "954444444421",
+          "854444444321",
+          "743333332210"
+        ],
+        "key": {
+          "0": "f0",
+          "1": "f1",
+          "2": "f2",
+          "3": "f3",
+          "4": "f4",
+          "5": "f5",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_base",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "f8"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_base",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "f6"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_base",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_base",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "f2"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "boss_mid",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "98888886",
+          "98777764",
+          "98777643",
+          "98777643",
+          "98777643",
+          "98777643",
+          "97666432",
+          "86444321"
+        ],
+        "key": {
+          "1": "f1",
+          "2": "f2",
+          "3": "f3",
+          "4": "f4",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_mid",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "f8"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_mid",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "f7"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_mid",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "f4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_mid",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "boss_gem",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "w432",
+          "4321",
+          "3212",
+          "2123"
+        ],
+        "key": {
+          "1": "r1",
+          "2": "r2",
+          "3": "r3",
+          "4": "r4",
+          "w": "rw"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_gem",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "r4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_gem",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "r3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_gem",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "r1"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "boss_gem",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "r0"
+      },
+      {
+        "op": "erase",
+        "target": {
+          "cubes": "rivet*"
+        }
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            34,
+            2,
+            24,
+            9
+          ]
+        },
+        "color": "v3"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            34,
+            2,
+            24,
+            9
+          ]
+        },
+        "colors": [
+          "vh34",
+          "vh23"
+        ],
+        "direction": "horizontal",
+        "spacing": 3,
+        "amplitude": 0.7,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 41
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            34,
+            11,
+            24,
+            10
+          ]
+        },
+        "color": "v2"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            34,
+            11,
+            24,
+            10
+          ]
+        },
+        "colors": [
+          "vh23",
+          "vh12"
+        ],
+        "direction": "horizontal",
+        "spacing": 3,
+        "amplitude": 0.7,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 42
+      },
+      {
+        "op": "fill",
+        "target": {
+          "rect": [
+            34,
+            21,
+            24,
+            11
+          ]
+        },
+        "color": "v2"
+      },
+      {
+        "op": "flow",
+        "target": {
+          "rect": [
+            34,
+            21,
+            24,
+            11
+          ]
+        },
+        "colors": [
+          "vh23",
+          "vh12"
+        ],
+        "direction": "horizontal",
+        "spacing": 3,
+        "amplitude": 0.7,
+        "wavelength": 30,
+        "margin": 0,
+        "seed": 43
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 9,
+        "w": 24,
+        "h": 1,
+        "color": "v0"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 10,
+        "w": 24,
+        "h": 1,
+        "color": "v4"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 19,
+        "w": 24,
+        "h": 1,
+        "color": "v0"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 20,
+        "w": 24,
+        "h": 1,
+        "color": "v3"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 1,
+        "color": "v1"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 7,
+        "w": 24,
+        "h": 1,
+        "color": "v1"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 27,
+        "w": 24,
+        "h": 1,
+        "color": "v0"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 28,
+        "w": 24,
+        "h": 2,
+        "color": "v1"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 10,
+        "y": 23,
+        "w": 4,
+        "h": 1,
+        "color": "v0"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "plate_point",
+          "faces": [
+            "south"
+          ]
+        },
+        "color": "v1"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate_point",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 12,
+        "w": 17,
+        "h": 5,
+        "color": "v0"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "plate_point",
+          "faces": [
+            "south"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 5,
+        "h": 17,
+        "color": "v0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "strap*",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "4",
+          "3",
+          "1"
+        ],
+        "key": {
+          "1": "l1",
+          "3": "l3",
+          "4": "l4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "strap*",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "987",
+          "765",
+          "542"
+        ],
+        "key": {
+          "2": "f2",
+          "4": "f4",
+          "5": "f5",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "strap*",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "987",
+          "765",
+          "542"
+        ],
+        "key": {
+          "2": "f2",
+          "4": "f4",
+          "5": "f5",
+          "6": "f6",
+          "7": "f7",
+          "8": "f8",
+          "9": "f9"
+        },
+        "x": 17,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "strap*",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "l4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "strap*",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "l0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "bracket*",
+          "faces": [
+            "east",
+            "west",
+            "south"
+          ]
+        },
+        "rows": [
+          "8",
+          "5"
+        ],
+        "key": {
+          "5": "f5",
+          "8": "f8"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "bracket*",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "f8"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "bracket*",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "f3"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip"
+        },
+        "rows": [
+          "433",
+          "322",
+          "110"
+        ],
+        "key": {
+          "0": "l0",
+          "1": "l1",
+          "2": "l2",
+          "3": "l3",
+          "4": "l4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": true,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip_ring*",
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        "rows": [
+          "4332"
+        ],
+        "key": {
+          "2": "r2",
+          "3": "r3",
+          "4": "r4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "grip_ring*",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "r3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "grip_ring*",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "r1"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "color": "f5"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            18,
+            2
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "color": "f4"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            6,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            10,
+            29
+          ]
+        ],
+        "color": "f3"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            14,
+            29
+          ]
+        ],
+        "color": "f2"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            7,
+            25
+          ]
+        ],
+        "color": "f7"
+      },
+      {
+        "op": "pixels",
+        "target": {
+          "cubes": "plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "points": [
+          [
+            18,
+            24
+          ]
+        ],
+        "color": "f5"
+      }
+    ]
+  }
+}

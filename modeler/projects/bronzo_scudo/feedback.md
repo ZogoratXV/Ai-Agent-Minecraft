@@ -1,0 +1,1 @@
+- 2026-12-01: Il cliente non è convinto della texture attuale (v2) dello scudo; la forma va bene e non va toccata. Chiede di rifarla. Vuole la stessa famiglia della spada approvata (palette bronzo/oro/rosso). Evitare puntini, macchie, riflessi diagonali staccati.

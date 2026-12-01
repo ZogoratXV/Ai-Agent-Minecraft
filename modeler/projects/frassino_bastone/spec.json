@@ -1,0 +1,475 @@
+{
+  "name": "frassino_bastone",
+  "output": "model",
+  "format": "java_block",
+  "pixelsPerUnit": 2,
+  "texture": {
+    "width": 64,
+    "height": 64
+  },
+  "bones": [],
+  "cubes": [
+    {
+      "name": "butt_spike",
+      "from": [
+        7.25,
+        -11.75,
+        7.25
+      ],
+      "to": [
+        8.75,
+        -10.25,
+        8.75
+      ],
+      "pivot": [
+        8,
+        -11,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "butt_ring",
+      "from": [
+        6.75,
+        -10.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -9.5,
+        9.25
+      ]
+    },
+    {
+      "name": "shaft_low",
+      "from": [
+        7.25,
+        -10,
+        7.25
+      ],
+      "to": [
+        8.75,
+        3.5,
+        8.75
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "ferrule_bot",
+      "from": [
+        6.5,
+        3,
+        6.5
+      ],
+      "to": [
+        9.5,
+        4,
+        9.5
+      ]
+    },
+    {
+      "name": "grip",
+      "from": [
+        7,
+        3.5,
+        7
+      ],
+      "to": [
+        9,
+        12.5,
+        9
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "wrap_a",
+      "from": [
+        6.75,
+        5.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        6,
+        9.25
+      ]
+    },
+    {
+      "name": "wrap_b",
+      "from": [
+        6.75,
+        10,
+        6.75
+      ],
+      "to": [
+        9.25,
+        10.5,
+        9.25
+      ]
+    },
+    {
+      "name": "ferrule_top",
+      "from": [
+        6.5,
+        12,
+        6.5
+      ],
+      "to": [
+        9.5,
+        13,
+        9.5
+      ]
+    },
+    {
+      "name": "shaft_up",
+      "from": [
+        7,
+        12.5,
+        7
+      ],
+      "to": [
+        9,
+        24,
+        9
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "crown_neck",
+      "from": [
+        6.75,
+        23.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        24.5,
+        9.25
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "crown_collar",
+      "from": [
+        6.5,
+        24.5,
+        6.5
+      ],
+      "to": [
+        9.5,
+        26,
+        9.5
+      ]
+    },
+    {
+      "name": "arm_low_r",
+      "from": [
+        8.525,
+        25.5,
+        7.25
+      ],
+      "to": [
+        9.525,
+        29,
+        8.75
+      ],
+      "pivot": [
+        9.025,
+        25.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "arm_low_l",
+      "from": [
+        6.475,
+        25.5,
+        7.25
+      ],
+      "to": [
+        7.475,
+        29,
+        8.75
+      ],
+      "pivot": [
+        6.975,
+        25.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "arm_mid_r",
+      "from": [
+        11,
+        27.5,
+        7.5
+      ],
+      "to": [
+        12,
+        30.5,
+        8.5
+      ]
+    },
+    {
+      "name": "arm_mid_l",
+      "from": [
+        4,
+        27.5,
+        7.5
+      ],
+      "to": [
+        5,
+        30.5,
+        8.5
+      ]
+    },
+    {
+      "name": "arm_tip_r",
+      "from": [
+        11,
+        29.5,
+        7.75
+      ],
+      "to": [
+        12,
+        31.5,
+        8.25
+      ],
+      "pivot": [
+        11.5,
+        29.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "arm_tip_l",
+      "from": [
+        4,
+        29.5,
+        7.75
+      ],
+      "to": [
+        5,
+        31.5,
+        8.25
+      ],
+      "pivot": [
+        4.5,
+        29.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "gem",
+      "from": [
+        6.5,
+        26.25,
+        7
+      ],
+      "to": [
+        9.5,
+        29.25,
+        9
+      ],
+      "pivot": [
+        8,
+        27.75,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        -72
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        72
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        10,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

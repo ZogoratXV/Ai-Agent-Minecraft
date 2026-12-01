@@ -1,5 +1,5 @@
 {
-  "note": "Scelta sicura, la più vicina a bronzo_spada_team: lama bronzo arancio a fasce '5430213' estese con la rampa a 11 toni dello scudo D (filo dA, smusso d8, piatto d7 con grana lunga h78, scanalatura d2, ombra d5/d4 con grana h45, filo dx d6), AO 3 righe. Guardia e pomolo oro g, gemma rossa sul nucleo, impugnatura cuoio quasi nero con fasce rosse e anelli rossi.",
+  "note": "Scelta sicura, la più vicina a bronzo_spada_team: lama bronzo arancio a fasce '5430213' estese con la rampa a 11 toni dello scudo D, AO 3 righe. Guardia oro g con gemma rossa. Impugnatura corta 3x7: cuoio quasi nero sopra e sotto (~1/3), cordino rosso fra i due anelli rossi, AO sotto ogni anello. Ghiere bronzo chiaro, ghiera bassa con riga scura di gola. Pomolo a DISCO oro: smusso chiaro in alto, fascia con riflesso a sinistra, smusso scuro in basso; east in luce, west in ombra; cappuccio oro piccolo.",
   "paint": {
     "palette": {
       "d0": "#2b1120",
@@ -839,6 +839,400 @@
           "z": "r2",
           "v": "r1",
           "o": "r0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip"
+        },
+        "rows": [
+          "LKK",
+          "NML",
+          "zvo",
+          "xyz",
+          "yzv",
+          "LKK",
+          "MLK"
+        ],
+        "key": {
+          "K": "l0",
+          "L": "l1",
+          "M": "l2",
+          "N": "l3",
+          "x": "r4",
+          "y": "r3",
+          "z": "r2",
+          "v": "r1",
+          "o": "r0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": "sides"
+        },
+        "rows": [
+          "xyyz"
+        ],
+        "key": {
+          "x": "r4",
+          "y": "r3",
+          "z": "r2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "r3"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "r4",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "r0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "dffed",
+          "efdcb",
+          "cbbaa"
+        ],
+        "key": {
+          "a": "g0",
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "deffd",
+          "bcdfe",
+          "aabbc"
+        ],
+        "key": {
+          "a": "g0",
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "effff",
+          "eeedd",
+          "ccbbb"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "eeddd",
+          "ccbbb",
+          "baaaa"
+        ],
+        "key": {
+          "a": "g0",
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g1"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g2",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g0",
+        "width": 1,
+        "sides": [
+          "bottom",
+          "right"
+        ]
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "ed",
+          "cb"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "de",
+          "bc"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "ee",
+          "dc"
+        ],
+        "key": {
+          "c": "g2",
+          "d": "g3",
+          "e": "g4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "cc",
+          "ba"
+        ],
+        "key": {
+          "a": "g0",
+          "b": "g1",
+          "c": "g2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "down"
+          ]
+        },
+        "rows": [
+          "dc",
+          "cb"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ferrule_bot",
+          "faces": "sides"
+        },
+        "rows": [
+          "A9987",
+          "44332"
+        ],
+        "key": {
+          "2": "d2",
+          "3": "d3",
+          "4": "d4",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9",
+          "A": "dA"
         },
         "x": 0,
         "y": 0,

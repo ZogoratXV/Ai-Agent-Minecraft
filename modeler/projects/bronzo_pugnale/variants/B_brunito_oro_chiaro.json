@@ -1,5 +1,5 @@
 {
-  "note": "Rischio sul contrasto: lama in bronzo brunito rosso-prugna (piatto d4, ombra h34/d2) con DOPPIO filo chiaro (dA a sinistra, d8 a destra, affilatura su entrambi i lati), scanalatura quasi nera d0; guardia, anelli e pomolo in oro pallido quasi bianco (g5/g4); ghiere bronzo scuro; impugnatura nera con due fasce rosse piatte. Meno toni, più contrasto.",
+  "note": "Rischio sul contrasto: lama in bronzo brunito rosso-prugna con DOPPIO filo chiaro (dA a sinistra, d8 a destra), scanalatura quasi nera d0; guardia, anelli e pomolo in oro pallido quasi bianco (g5/g4). Impugnatura corta nera con una fascia rossa piatta fra i due anelli oro pallido. Ghiere in bronzo scuro (riga bassa d2/d1). Pomolo a disco oro pallido: smusso g5 in alto, ombra g2/g1 in basso a destra; cappuccio oro pallido. Meno toni, più contrasto.",
   "paint": {
     "palette": {
       "d0": "#2b1120",
@@ -845,6 +845,443 @@
           "x": "r4",
           "y": "r3",
           "z": "r1"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip"
+        },
+        "rows": [
+          "KKK",
+          "MLK",
+          "zzz",
+          "yyz",
+          "zzz",
+          "KKK",
+          "MLK"
+        ],
+        "key": {
+          "K": "l0",
+          "L": "l1",
+          "M": "l2",
+          "y": "r3",
+          "z": "r2"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": "sides"
+        },
+        "rows": [
+          "ffee"
+        ],
+        "key": {
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g5"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "wrap_a",
+            "wrap_b"
+          ],
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g2"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ferrule_bot",
+          "faces": "sides"
+        },
+        "rows": [
+          "76655",
+          "22111"
+        ],
+        "key": {
+          "1": "d1",
+          "2": "d2",
+          "5": "d5",
+          "6": "d6",
+          "7": "d7"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "efffe",
+          "ffedd",
+          "dcccb"
+        ],
+        "key": {
+          "b": "g2",
+          "c": "g3",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "efffe",
+          "ddeff",
+          "bcccd"
+        ],
+        "key": {
+          "b": "g2",
+          "c": "g3",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "fffff",
+          "ffeee",
+          "dddcc"
+        ],
+        "key": {
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "eeeee",
+          "dddcc",
+          "ccbbb"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g5"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g2"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g3",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g1",
+        "width": 1,
+        "sides": [
+          "bottom",
+          "right"
+        ]
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "fe",
+          "dc"
+        ],
+        "key": {
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "ef",
+          "cd"
+        ],
+        "key": {
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "ff",
+          "ed"
+        ],
+        "key": {
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "dd",
+          "cc"
+        ],
+        "key": {
+          "c": "g2",
+          "d": "g3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "down"
+          ]
+        },
+        "rows": [
+          "dc",
+          "cc"
+        ],
+        "key": {
+          "c": "g2",
+          "d": "g3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel_spike",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g2"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "efffe",
+          "ffedd",
+          "cccbb"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "efffe",
+          "ddeff",
+          "bbccc"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "d": "g3",
+          "e": "g4",
+          "f": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel_a",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "fffff",
+          "ffeee",
+          "cccbb"
+        ],
+        "key": {
+          "b": "g1",
+          "c": "g2",
+          "e": "g4",
+          "f": "g5"
         },
         "x": 0,
         "y": 0,

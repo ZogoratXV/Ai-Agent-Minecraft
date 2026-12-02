@@ -1,0 +1,47 @@
+{
+  "namespace": "server",
+  "packName": "pacchetto_itemsadder",
+  "categories": [
+    {
+      "id": "spade",
+      "name": "Spade"
+    },
+    {
+      "id": "spadoni",
+      "name": "Spadoni a due mani"
+    },
+    {
+      "id": "pugnali",
+      "name": "Pugnali"
+    },
+    {
+      "id": "archi",
+      "name": "Archi"
+    },
+    {
+      "id": "bastoni",
+      "name": "Bastoni"
+    },
+    {
+      "id": "martelli",
+      "name": "Martelli"
+    },
+    {
+      "id": "scudi",
+      "name": "Scudi"
+    },
+    {
+      "id": "armature",
+      "name": "Armature"
+    },
+    {
+      "id": "mob",
+      "name": "Mob"
+    },
+    {
+      "id": "varie",
+      "name": "Varie"
+    }
+  ],
+  "items": {}
+}

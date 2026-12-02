@@ -29,6 +29,9 @@ Uso: npm run artist -- <comando> [argomenti]
                   [--speed n] [--boss] [--color "&5"]
                                   pacchetto server ModelEngine + MythicMobs (+ zip) da un progetto con animazioni
 
+  app [--port 4173]               app locale per impacchettare i modelli per ItemsAdder (categorie, nomi, materiali, zip)
+  itemsadder                      come l'app ma da terminale: genera dist/itemsadder/<pacchetto>.zip con le scelte salvate
+
   render <progetto>               renderizza projects/<progetto>/renders/*.png
   validate <progetto> [--style s] report tecnico e di stile
   export <progetto>               esporta .bbmodel / .png / .json
@@ -125,6 +128,20 @@ async function main() {
       const r = buildPack(args[0], { id: o.id, display: o.display, type: o.type, health: o.health ? +o.health : undefined, damage: o.damage ? +o.damage : undefined, armor: o.armor ? +o.armor : undefined, speed: o.speed ? +o.speed : undefined, boss: !!o.boss, color: o.color });
       console.log(`Pacchetto in ${path.relative(ROOT, r.dir)}/${r.zip ? `\nZip: ${path.relative(ROOT, r.zip)}` : ""}\n${r.files.map((f) => `  ${f}`).join("\n")}`);
       for (const n of r.notes) console.log(`⚠ ${n}`);
+      break;
+    }
+    case "app": {
+      const { startApp } = await import("./app/server");
+      const port = +(flag(args, "port") ?? 4173);
+      startApp(port);
+      console.log(`App ItemsAdder: http://localhost:${port}  (Ctrl+C per chiudere)`);
+      return;
+    }
+    case "itemsadder": {
+      const { buildItemsAdderPack, loadConfig } = await import("./itemsadder/pack");
+      const r = buildItemsAdderPack(loadConfig());
+      console.log(`Pacchetto in ${path.relative(ROOT, r.dir)}/ — ${r.items} oggetti, ${r.armorSets} set armatura, ${r.mobs} mob${r.zip ? `\nZip: ${path.relative(ROOT, r.zip)}` : ""}`);
+      for (const n of r.report) console.log(n);
       break;
     }
     case "render": {

@@ -4,6 +4,7 @@
   "description": "Agente AI artista Blockbench: modelling, texturing, stile appreso da modelli di riferimento",
   "scripts": {
     "artist": "tsx src/cli.ts",
+    "app": "tsx src/cli.ts app",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },

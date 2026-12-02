@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impacchettatore ItemsAdder</title>
+<style>
+  :root {
+    --bg: #14161b; --panel: #1c2027; --panel2: #232833; --line: #2f3542; --text: #e8eaf0; --muted: #98a0b3;
+    --accent: #e0a458; --accent2: #3fb68b; --danger: #e5665c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  h1 { font-size: 17px; margin: 0 8px 0 0; letter-spacing: .2px; }
+  label.f { display: flex; flex-direction: column; font-size: 11px; color: var(--muted); gap: 3px; }
+  input[type=text], select { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font: inherit; min-width: 0; }
+  input[type=text]:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  button { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; font: inherit; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); color: #1b1408; border-color: var(--accent); font-weight: 600; }
+  button.primary:hover { filter: brightness(1.08); }
+  button:disabled { opacity: .55; cursor: progress; }
+  .spacer { flex: 1; }
+  main { display: grid; grid-template-columns: 230px 1fr; gap: 20px; padding: 20px; max-width: 1500px; margin: 0 auto; }
+  aside { position: sticky; top: 86px; align-self: start; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+  aside h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
+  .cat { display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+  .cat:hover { background: var(--panel2); }
+  .cat.active { background: var(--panel2); outline: 1px solid var(--accent); }
+  .cat .n { margin-left: auto; color: var(--muted); font-size: 12px; }
+  .cat .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .catTools { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+  .catTools button { padding: 4px 8px; font-size: 12px; }
+  .toolbar { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+  .toolbar input[type=text] { width: 240px; }
+  .toolbar label.chk { display: flex; gap: 6px; align-items: center; color: var(--muted); cursor: pointer; }
+  section.group { margin-bottom: 26px; }
+  section.group h3 { margin: 0 0 10px; font-size: 15px; display: flex; gap: 8px; align-items: baseline; }
+  section.group h3 small { color: var(--muted); font-weight: 400; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; display: grid; grid-template-columns: 96px 1fr; gap: 10px; }
+  .card.off { opacity: .5; }
+  .card .pic { width: 96px; height: 96px; background: #2b303b; border-radius: 8px; display: grid; place-items: center; overflow: hidden; }
+  .card .pic img { width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+  .card .pic .ph { color: var(--muted); font-size: 11px; text-align: center; padding: 4px; }
+  .card .body { display: grid; gap: 6px; min-width: 0; }
+  .card .row { display: flex; gap: 6px; align-items: center; min-width: 0; }
+  .card input[type=text], .card select { width: 100%; font-size: 13px; padding: 4px 6px; }
+  .card .proj { font-size: 11px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .badge { font-size: 10px; padding: 1px 6px; border-radius: 10px; border: 1px solid var(--line); color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
+  .badge.armor { color: #7fb3ff; border-color: #35527a; } .badge.mob { color: #c58cff; border-color: #5a3a7c; } .badge.item { color: var(--accent2); border-color: #2c6b55; }
+  .card label.chk { display: flex; gap: 6px; align-items: center; font-size: 12px; cursor: pointer; }
+  .note { color: var(--muted); font-size: 12px; }
+  #status { color: var(--muted); font-size: 12px; min-width: 90px; }
+  #result { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent2); border-radius: 10px; padding: 14px 16px; margin-bottom: 18px; }
+  #result.err { border-left-color: var(--danger); }
+  #result { scroll-margin-top: 90px; }
+  #result h2 { margin: 0 0 6px; font-size: 15px; }
+  #result ul { margin: 6px 0 0 18px; padding: 0; color: var(--muted); }
+  #result a.dl { display: inline-block; margin-top: 8px; padding: 8px 14px; background: var(--accent2); color: #08150f; border-radius: 6px; font-weight: 600; text-decoration: none; }
+  .hidden { display: none !important; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; } aside { position: static; } header { position: static; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Impacchettatore ItemsAdder</h1>
+  <label class="f">Namespace<input type="text" id="ns" size="14" spellcheck="false"></label>
+  <label class="f">Nome del pacchetto<input type="text" id="pack" size="22" spellcheck="false"></label>
+  <span class="spacer"></span>
+  <span id="status"></span>
+  <button class="primary" id="build">Genera pacchetto</button>
+</header>
+<main>
+  <aside>
+    <h2>Categorie</h2>
+    <div id="cats"></div>
+    <div class="catTools">
+      <button id="catAdd">+ Nuova</button>
+      <button id="catRename">Rinomina</button>
+      <button id="catDel">Elimina</button>
+    </div>
+  </aside>
+  <div>
+    <div id="result" class="hidden"></div>
+    <div class="toolbar">
+      <input type="text" id="search" placeholder="Cerca per nome o progetto…">
+      <label class="chk"><input type="checkbox" id="showOff"> mostra anche gli esclusi</label>
+      <span class="note" id="count"></span>
+    </div>
+    <div id="groups"></div>
+  </div>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const H = { "content-type": "application/json", "x-requested-with": "itemsadder-app" };
+let state = null, filterCat = "*", saveTimer = null;
+const KIND = { item: "oggetto", armor: "layer armatura", mob: "mob", skip: "non esportabile" };
+
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v === true) e.setAttribute(k, "");
+    else if (v !== false && v != null) e.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) e.append(c instanceof Node ? c : document.createTextNode(c ?? ""));
+  return e;
+};
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+async function load() {
+  state = await api("/api/state");
+  render();
+}
+
+function setStatus(t) { $("#status").textContent = t; }
+
+function scheduleSave() {
+  setStatus("modifiche…");
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async () => {
+    try {
+      const keep = state.materials;
+      state = await api("/api/state", { method: "PUT", headers: H, body: JSON.stringify(state.config) });
+      state.materials = keep;
+      setStatus("salvato ✓");
+      renderCats();
+      renderCount();
+    } catch (e) { setStatus("errore: " + e.message); }
+  }, 450);
+}
+
+/** Memorizza la scelta dell'utente per un progetto. */
+function choose(project, patch) {
+  state.config.items[project] = { ...(state.config.items[project] || {}), ...patch };
+  const e = state.entries.find((x) => x.project === project);
+  Object.assign(e, patch);
+  scheduleSave();
+}
+
+function renderCats() {
+  const box = $("#cats");
+  box.textContent = "";
+  const counts = {};
+  for (const e of state.entries) if (e.include) counts[e.category] = (counts[e.category] || 0) + 1;
+  const total = state.entries.filter((e) => e.include).length;
+  const mk = (id, name, n) =>
+    el("div", { class: "cat" + (filterCat === id ? " active" : ""), onclick: () => { filterCat = id; renderCats(); renderGroups(); } },
+      el("span", { class: "name" }, name), el("span", { class: "n" }, String(n)));
+  box.append(mk("*", "Tutte", total));
+  for (const c of state.config.categories) box.append(mk(c.id, c.name, counts[c.id] || 0));
+}
+
+function matches(e) {
+  const q = $("#search").value.trim().toLowerCase();
+  if (q && !(e.display + " " + e.project + " " + e.id).toLowerCase().includes(q)) return false;
+  if (!$("#showOff").checked && !e.include) return false;
+  return filterCat === "*" || e.category === filterCat;
+}
+
+function card(e) {
+  const catSel = el("select", { onchange: (ev) => { choose(e.project, { category: ev.target.value }); renderGroups(); } },
+    state.config.categories.map((c) => el("option", { value: c.id, selected: c.id === e.category }, c.name)));
+  const pic = el("div", { class: "pic" });
+  if (e.kind !== "skip") {
+    const img = el("img", { loading: "lazy", alt: e.display, src: `/thumb/${e.project}.png` });
+    img.onerror = () => { pic.textContent = ""; pic.append(el("div", { class: "ph" }, "nessuna anteprima")); };
+    pic.append(img);
+  } else pic.append(el("div", { class: "ph" }, e.note || "non esportabile"));
+  const mat = el("select", { onchange: (ev) => choose(e.project, { material: ev.target.value }) },
+    state.materials.map((m) => el("option", { value: m, selected: m === e.material }, m)));
+  const isItem = e.kind === "item";
+  return el("div", { class: "card" + (e.include ? "" : " off") },
+    pic,
+    el("div", { class: "body" },
+      el("div", { class: "row" },
+        el("input", { type: "text", value: e.display, "aria-label": "Nome visibile", onchange: (ev) => choose(e.project, { display: ev.target.value }) })),
+      el("div", { class: "row" },
+        el("input", { type: "text", value: e.id, spellcheck: "false", "aria-label": "ID oggetto", onchange: (ev) => { choose(e.project, { id: ev.target.value }); load(); } })),
+      el("div", { class: "row" }, catSel),
+      isItem ? el("div", { class: "row" }, mat) : null,
+      el("div", { class: "row" },
+        el("label", { class: "chk" },
+          el("input", { type: "checkbox", checked: e.include, disabled: e.kind === "skip", onchange: (ev) => { choose(e.project, { include: ev.target.checked }); renderCats(); renderGroups(); } }),
+          "includi"),
+        el("span", { class: "badge " + e.kind }, KIND[e.kind])),
+      el("div", { class: "proj", title: e.project }, "progetto: " + e.project)));
+}
+
+function renderGroups() {
+  const box = $("#groups");
+  box.textContent = "";
+  let shown = 0;
+  for (const c of state.config.categories) {
+    const list = state.entries.filter((e) => e.category === c.id && matches(e));
+    if (!list.length) continue;
+    shown += list.length;
+    box.append(el("section", { class: "group" },
+      el("h3", {}, c.name, el("small", {}, `${list.length} elementi`)),
+      el("div", { class: "grid" }, list.map(card))));
+  }
+  // esclusi non esportabili hanno comunque una categoria: coperti sopra
+  if (!shown) box.append(el("p", { class: "note" }, "Nessun elemento: cambia filtro o spunta «mostra anche gli esclusi»."));
+  renderCount();
+}
+
+function renderCount() {
+  const inc = state.entries.filter((e) => e.include).length;
+  $("#count").textContent = `${inc} inclusi su ${state.entries.length} progetti`;
+}
+
+function render() {
+  $("#ns").value = state.config.namespace;
+  $("#pack").value = state.config.packName;
+  renderCats();
+  renderGroups();
+}
+
+$("#ns").addEventListener("change", (e) => { state.config.namespace = e.target.value; scheduleSave(); });
+$("#pack").addEventListener("change", (e) => { state.config.packName = e.target.value; scheduleSave(); });
+$("#search").addEventListener("input", renderGroups);
+$("#showOff").addEventListener("change", renderGroups);
+
+$("#catAdd").addEventListener("click", () => {
+  const name = prompt("Nome della nuova categoria:");
+  if (!name || !name.trim()) return;
+  state.config.categories.push({ id: name, name: name.trim() });
+  scheduleSave();
+  setTimeout(load, 700);
+});
+$("#catRename").addEventListener("click", () => {
+  const c = state.config.categories.find((x) => x.id === filterCat);
+  if (!c) return alert("Seleziona prima una categoria nella lista.");
+  const name = prompt("Nuovo nome:", c.name);
+  if (!name || !name.trim()) return;
+  c.name = name.trim();
+  scheduleSave();
+  render();
+});
+$("#catDel").addEventListener("click", () => {
+  const c = state.config.categories.find((x) => x.id === filterCat);
+  if (!c) return alert("Seleziona prima una categoria nella lista.");
+  if (c.id === "varie") return alert("«Varie» non si può eliminare.");
+  if (!confirm(`Eliminare «${c.name}»? Gli elementi passano in «Varie».`)) return;
+  for (const [p, ch] of Object.entries(state.config.items)) if (ch.category === c.id) ch.category = "varie";
+  state.config.categories = state.config.categories.filter((x) => x.id !== c.id);
+  state.entries.forEach((e) => { if (e.category === c.id) e.category = "varie"; });
+  filterCat = "*";
+  scheduleSave();
+  render();
+});
+
+$("#build").addEventListener("click", async () => {
+  const btn = $("#build"), box = $("#result");
+  btn.disabled = true;
+  setStatus("salvataggio…");
+  try {
+    clearTimeout(saveTimer);
+    const keep = state.materials;
+    state = await api("/api/state", { method: "PUT", headers: H, body: JSON.stringify(state.config) });
+    state.materials = keep;
+    setStatus("generazione…");
+    const r = await api("/api/build", { method: "POST", headers: H });
+    box.className = "";
+    box.textContent = "";
+    box.append(...[el("h2", {}, `Pacchetto pronto: ${r.items} oggetti · ${r.armorSets} set armatura · ${r.mobs} mob`),
+      el("div", { class: "note" }, `Cartella: ${r.dir}`),
+      r.zip ? el("a", { class: "dl", href: "/download" }, `Scarica ${r.zip}`) : null,
+      r.report.length ? el("ul", {}, r.report.map((x) => el("li", {}, x))) : null].filter(Boolean));
+    box.scrollIntoView({ behavior: "smooth", block: "start" });
+    setStatus("");
+    render();
+  } catch (e) {
+    box.className = "err";
+    box.textContent = "";
+    box.append(el("h2", {}, "Errore"), el("div", {}, e.message));
+    setStatus("");
+  } finally { btn.disabled = false; }
+});
+
+load().catch((e) => { document.body.prepend(el("p", { style: "padding:20px;color:#e5665c" }, "Impossibile caricare: " + e.message)); });
+</script>
+</body>
+</html>

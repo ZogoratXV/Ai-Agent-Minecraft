@@ -60,6 +60,15 @@ Opzioni di `make`: `--model` (default `claude-opus-5-5`), `--effort low|medium|h
 Il risultato è in `projects/<progetto>/export/`. Il `.bbmodel` si apre direttamente in Blockbench (texture
 incorporata) per eventuali ritocchi a mano. Esempio già pronto: `projects/demo_crate/`.
 
+## App per ItemsAdder
+
+`npm run app` apre un'app locale (http://localhost:4173) che raccoglie tutti i progetti esportati e prepara il pacchetto per ItemsAdder:
+anteprime 3D, categorie modificabili (Spade, Spadoni, Pugnali, Archi, Bastoni, Scudi, Armature, Mob…), nome visibile, id, materiale vanilla
+e spunta «includi» per ogni oggetto. Le scelte si salvano in `itemsadder.json`. «Genera pacchetto» crea `dist/itemsadder/<nome>.zip` con
+`plugins/ItemsAdder/contents/<namespace>/…` (configs per categoria, modelli, texture, armature con layer 1/2, menu per categoria) e, per i mob
+che hanno già il pacchetto `pack`, anche ModelEngine + MythicMobs. Da terminale: `npm run artist -- itemsadder`.
+Le sintassi di `categories`, `equipments` e `specific_properties.armor` vanno verificate con la versione di ItemsAdder in uso.
+
 ## Riferimenti supportati
 
 | File | Cosa ne ricava |

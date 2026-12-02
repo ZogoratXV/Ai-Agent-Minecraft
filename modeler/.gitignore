@@ -5,3 +5,7 @@ styles/*/previews/
 styles/*/references/
 styles/*/index.json
 projects/*/mood/
+
+# anteprime e pacchetti generati
+.cache/
+dist/

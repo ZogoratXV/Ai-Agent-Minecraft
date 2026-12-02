@@ -1,0 +1,405 @@
+{
+  "name": "bronzo_spada_t1",
+  "output": "model",
+  "format": "java_block",
+  "pixelsPerUnit": 2,
+  "texture": {
+    "width": 64,
+    "height": 64
+  },
+  "bones": [],
+  "cubes": [
+    {
+      "name": "blade",
+      "from": [
+        6.25,
+        3,
+        7.5
+      ],
+      "to": [
+        9.75,
+        27,
+        8.5
+      ],
+      "hideFaces": [
+        "down",
+        "up"
+      ]
+    },
+    {
+      "name": "blade_tip",
+      "from": [
+        6.75,
+        25.75,
+        7.375
+      ],
+      "to": [
+        9.25,
+        28.25,
+        8.375
+      ],
+      "pivot": [
+        8,
+        27,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "down",
+        "west"
+      ]
+    },
+    {
+      "name": "guard_core",
+      "from": [
+        6.25,
+        0.75,
+        6.75
+      ],
+      "to": [
+        9.75,
+        4.25,
+        9.25
+      ],
+      "pivot": [
+        8,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "wing_in_l",
+      "from": [
+        3.5,
+        2.25,
+        7.25
+      ],
+      "to": [
+        7.5,
+        3.75,
+        8.75
+      ],
+      "pivot": [
+        7,
+        3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "east"
+      ]
+    },
+    {
+      "name": "wing_in_r",
+      "from": [
+        8.5,
+        2.25,
+        7.25
+      ],
+      "to": [
+        12.5,
+        3.75,
+        8.75
+      ],
+      "pivot": [
+        9,
+        3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "west"
+      ],
+      "uvFrom": "wing_in_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "wing_out_l",
+      "from": [
+        1.766,
+        3.59,
+        7.5
+      ],
+      "to": [
+        4.266,
+        5.09,
+        8.5
+      ],
+      "pivot": [
+        3.766,
+        4.34,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "hideFaces": [
+        "east"
+      ]
+    },
+    {
+      "name": "wing_out_r",
+      "from": [
+        11.734,
+        3.59,
+        7.5
+      ],
+      "to": [
+        14.234,
+        5.09,
+        8.5
+      ],
+      "pivot": [
+        12.234,
+        4.34,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "west"
+      ],
+      "uvFrom": "wing_out_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "ferrule",
+      "from": [
+        6.5,
+        -0.5,
+        6.5
+      ],
+      "to": [
+        9.5,
+        1,
+        9.5
+      ]
+    },
+    {
+      "name": "grip",
+      "from": [
+        7,
+        -8.5,
+        7
+      ],
+      "to": [
+        9,
+        -0.5,
+        9
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "ring_a",
+      "from": [
+        6.75,
+        -3,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -2.5,
+        9.25
+      ]
+    },
+    {
+      "name": "ring_b",
+      "from": [
+        6.75,
+        -6.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -6,
+        9.25
+      ],
+      "uvFrom": "ring_a"
+    },
+    {
+      "name": "pommel",
+      "from": [
+        6.75,
+        -11,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -8.5,
+        9.25
+      ],
+      "pivot": [
+        8,
+        -9.75,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        -10
+      ],
+      "translation": [
+        0,
+        7.02,
+        1.24
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        10
+      ],
+      "translation": [
+        0,
+        7.02,
+        1.24
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        7.51,
+        0.69
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        7.51,
+        0.69
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.38,
+        0.38
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        12,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

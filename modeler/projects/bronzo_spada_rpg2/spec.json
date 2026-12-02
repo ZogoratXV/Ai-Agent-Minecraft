@@ -1,0 +1,1202 @@
+{
+  "name": "bronzo_spada_rpg2",
+  "output": "model",
+  "format": "java_block",
+  "pixelsPerUnit": 2,
+  "texture": {
+    "width": 64,
+    "height": 64
+  },
+  "bones": [],
+  "cubes": [
+    {
+      "name": "blade",
+      "from": [
+        6.25,
+        3,
+        7.5
+      ],
+      "to": [
+        9.75,
+        29,
+        8.5
+      ],
+      "hideFaces": [
+        "down",
+        "up"
+      ]
+    },
+    {
+      "name": "blade_tip",
+      "from": [
+        6.75,
+        27.75,
+        7.375
+      ],
+      "to": [
+        9.25,
+        30.25,
+        8.375
+      ],
+      "pivot": [
+        8,
+        29,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "down",
+        "west"
+      ]
+    },
+    {
+      "name": "guard_frame",
+      "from": [
+        5.75,
+        0.25,
+        7
+      ],
+      "to": [
+        10.25,
+        4.75,
+        9
+      ],
+      "pivot": [
+        8,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "guard_core",
+      "from": [
+        6.25,
+        0.75,
+        6.75
+      ],
+      "to": [
+        9.75,
+        4.25,
+        9.25
+      ],
+      "pivot": [
+        8,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "gem",
+      "from": [
+        7,
+        1.5,
+        6.5
+      ],
+      "to": [
+        9,
+        3.5,
+        9.5
+      ],
+      "pivot": [
+        8,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "throat_l",
+      "from": [
+        5.25,
+        4,
+        6.875
+      ],
+      "to": [
+        6.25,
+        8,
+        8.875
+      ],
+      "pivot": [
+        5.75,
+        4,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "throat_r",
+      "from": [
+        9.75,
+        4,
+        6.875
+      ],
+      "to": [
+        10.75,
+        8,
+        8.875
+      ],
+      "pivot": [
+        10.25,
+        4,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "down"
+      ],
+      "uvFrom": "throat_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "stud_l",
+      "from": [
+        4.5,
+        2,
+        6.5
+      ],
+      "to": [
+        5.5,
+        3,
+        9.5
+      ],
+      "pivot": [
+        5,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "stud_r",
+      "from": [
+        10.5,
+        2,
+        6.5
+      ],
+      "to": [
+        11.5,
+        3,
+        9.5
+      ],
+      "pivot": [
+        11,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "uvFrom": "stud_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "arm_in_l",
+      "from": [
+        2.5,
+        2.5,
+        7.25
+      ],
+      "to": [
+        6.5,
+        4,
+        8.75
+      ],
+      "pivot": [
+        6,
+        3.25,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ]
+    },
+    {
+      "name": "arm_in_r",
+      "from": [
+        9.5,
+        2.5,
+        7.25
+      ],
+      "to": [
+        13.5,
+        4,
+        8.75
+      ],
+      "pivot": [
+        10,
+        3.25,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "uvFrom": "arm_in_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "arm_out_l",
+      "from": [
+        0.27,
+        3.84,
+        7.125
+      ],
+      "to": [
+        3.27,
+        5.34,
+        8.625
+      ],
+      "pivot": [
+        2.77,
+        4.59,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ]
+    },
+    {
+      "name": "arm_out_r",
+      "from": [
+        12.73,
+        3.84,
+        7.125
+      ],
+      "to": [
+        15.73,
+        5.34,
+        8.625
+      ],
+      "pivot": [
+        13.23,
+        4.59,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "uvFrom": "arm_out_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "arm_tip_l",
+      "from": [
+        0.5,
+        5.86,
+        7.25
+      ],
+      "to": [
+        1.5,
+        6.86,
+        8.75
+      ]
+    },
+    {
+      "name": "arm_tip_r",
+      "from": [
+        14.5,
+        5.86,
+        7.25
+      ],
+      "to": [
+        15.5,
+        6.86,
+        8.75
+      ],
+      "uvFrom": "arm_tip_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "horn_l",
+      "from": [
+        3.7,
+        3.995,
+        7.375
+      ],
+      "to": [
+        4.7,
+        6.495,
+        8.375
+      ],
+      "pivot": [
+        4.2,
+        3.995,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "horn_r",
+      "from": [
+        11.3,
+        3.995,
+        7.375
+      ],
+      "to": [
+        12.3,
+        6.495,
+        8.375
+      ],
+      "pivot": [
+        11.8,
+        3.995,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "down"
+      ],
+      "uvFrom": "horn_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "horn_tip_l",
+      "from": [
+        2.74,
+        5.8,
+        7.5
+      ],
+      "to": [
+        3.74,
+        6.8,
+        8.5
+      ],
+      "pivot": [
+        3.24,
+        6.3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ]
+    },
+    {
+      "name": "horn_tip_r",
+      "from": [
+        12.26,
+        5.8,
+        7.5
+      ],
+      "to": [
+        13.26,
+        6.8,
+        8.5
+      ],
+      "pivot": [
+        12.76,
+        6.3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "uvFrom": "horn_tip_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "featherA_l",
+      "from": [
+        1.17,
+        0.94,
+        7.5
+      ],
+      "to": [
+        2.67,
+        5.44,
+        8.5
+      ],
+      "pivot": [
+        1.92,
+        5.44,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "featherA_r",
+      "from": [
+        13.33,
+        0.94,
+        7.5
+      ],
+      "to": [
+        14.83,
+        5.44,
+        8.5
+      ],
+      "pivot": [
+        14.08,
+        5.44,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "up"
+      ],
+      "uvFrom": "featherA_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "featherB_l",
+      "from": [
+        2.02,
+        0.59,
+        7.75
+      ],
+      "to": [
+        3.52,
+        4.59,
+        8.25
+      ],
+      "pivot": [
+        2.77,
+        4.59,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "featherB_r",
+      "from": [
+        12.48,
+        0.59,
+        7.75
+      ],
+      "to": [
+        13.98,
+        4.59,
+        8.25
+      ],
+      "pivot": [
+        13.23,
+        4.59,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "up"
+      ],
+      "uvFrom": "featherB_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "featherC_l",
+      "from": [
+        3.35,
+        0.537,
+        7.5
+      ],
+      "to": [
+        4.85,
+        4.037,
+        8.5
+      ],
+      "pivot": [
+        4.1,
+        4.037,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "featherC_r",
+      "from": [
+        11.15,
+        0.537,
+        7.5
+      ],
+      "to": [
+        12.65,
+        4.037,
+        8.5
+      ],
+      "pivot": [
+        11.9,
+        4.037,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "up"
+      ],
+      "uvFrom": "featherC_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "featherD_l",
+      "from": [
+        4.55,
+        1.04,
+        7.75
+      ],
+      "to": [
+        6.05,
+        3.54,
+        8.25
+      ],
+      "pivot": [
+        5.3,
+        3.54,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "featherD_r",
+      "from": [
+        9.95,
+        1.04,
+        7.75
+      ],
+      "to": [
+        11.45,
+        3.54,
+        8.25
+      ],
+      "pivot": [
+        10.7,
+        3.54,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "up"
+      ],
+      "uvFrom": "featherD_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "spur_l",
+      "from": [
+        5.75,
+        -1.43,
+        7.25
+      ],
+      "to": [
+        6.75,
+        1.07,
+        8.75
+      ],
+      "pivot": [
+        6.25,
+        1.07,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "spur_r",
+      "from": [
+        9.25,
+        -1.43,
+        7.25
+      ],
+      "to": [
+        10.25,
+        1.07,
+        8.75
+      ],
+      "pivot": [
+        9.75,
+        1.07,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "hideFaces": [
+        "up"
+      ],
+      "uvFrom": "spur_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "ferrule_top",
+      "from": [
+        6.5,
+        -1,
+        6.5
+      ],
+      "to": [
+        9.5,
+        0.5,
+        9.5
+      ]
+    },
+    {
+      "name": "ferrule_top_stud",
+      "from": [
+        7.5,
+        -0.75,
+        6.25
+      ],
+      "to": [
+        8.5,
+        0.25,
+        9.75
+      ],
+      "pivot": [
+        8,
+        -0.25,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "ferrule_top_lip",
+      "from": [
+        6.75,
+        -1.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -1,
+        9.25
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "grip",
+      "from": [
+        7,
+        -8.5,
+        7
+      ],
+      "to": [
+        9,
+        -1.5,
+        9
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "ring_a",
+      "from": [
+        6.75,
+        -4,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -3.5,
+        9.25
+      ]
+    },
+    {
+      "name": "ring_b",
+      "from": [
+        6.75,
+        -6.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -6,
+        9.25
+      ],
+      "uvFrom": "ring_a"
+    },
+    {
+      "name": "ferrule_bot_lip",
+      "from": [
+        6.75,
+        -9,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -8.5,
+        9.25
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "ferrule_bot",
+      "from": [
+        6.5,
+        -10.5,
+        6.5
+      ],
+      "to": [
+        9.5,
+        -9,
+        9.5
+      ],
+      "uvFrom": "ferrule_top"
+    },
+    {
+      "name": "ferrule_bot_stud",
+      "from": [
+        7.5,
+        -10.25,
+        6.25
+      ],
+      "to": [
+        8.5,
+        -9.25,
+        9.75
+      ],
+      "pivot": [
+        8,
+        -9.75,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "uvFrom": "ferrule_top_stud"
+    },
+    {
+      "name": "pommel_neck",
+      "from": [
+        7.25,
+        -11,
+        7.25
+      ],
+      "to": [
+        8.75,
+        -10.5,
+        8.75
+      ],
+      "hideFaces": [
+        "up"
+      ]
+    },
+    {
+      "name": "pommel_frame",
+      "from": [
+        6.5,
+        -14,
+        7
+      ],
+      "to": [
+        9.5,
+        -11,
+        9
+      ],
+      "pivot": [
+        8,
+        -12.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "pommel_core",
+      "from": [
+        6.75,
+        -13.75,
+        6.75
+      ],
+      "to": [
+        9.25,
+        -11.25,
+        9.25
+      ],
+      "pivot": [
+        8,
+        -12.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "pommel_gem",
+      "from": [
+        7.25,
+        -13.25,
+        6.5
+      ],
+      "to": [
+        8.75,
+        -11.75,
+        9.5
+      ],
+      "pivot": [
+        8,
+        -12.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "name": "pommel_prong_l",
+      "from": [
+        6,
+        -12.5,
+        7.25
+      ],
+      "to": [
+        7,
+        -10,
+        8.75
+      ],
+      "pivot": [
+        6.5,
+        -12.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "pommel_prong_r",
+      "from": [
+        9,
+        -12.5,
+        7.25
+      ],
+      "to": [
+        10,
+        -10,
+        8.75
+      ],
+      "pivot": [
+        9.5,
+        -12.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "hideFaces": [
+        "down"
+      ],
+      "uvFrom": "pommel_prong_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "pommel_prong_tip_l",
+      "from": [
+        4.232,
+        -11.232,
+        7.125
+      ],
+      "to": [
+        5.232,
+        -10.232,
+        8.625
+      ]
+    },
+    {
+      "name": "pommel_prong_tip_r",
+      "from": [
+        10.768,
+        -11.232,
+        7.125
+      ],
+      "to": [
+        11.768,
+        -10.232,
+        8.625
+      ],
+      "uvFrom": "pommel_prong_tip_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "pommel_spike",
+      "from": [
+        7.25,
+        -15.5,
+        7.25
+      ],
+      "to": [
+        8.75,
+        -14,
+        8.75
+      ],
+      "pivot": [
+        8,
+        -14.75,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ]
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        -10
+      ],
+      "translation": [
+        0,
+        7.3,
+        1.29
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        10
+      ],
+      "translation": [
+        0,
+        7.3,
+        1.29
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        7.75,
+        0.8
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        7.75,
+        0.8
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.38,
+        0.38
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        12,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

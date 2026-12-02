@@ -1,0 +1,1292 @@
+{
+  "note": "Frassino scortecciato color miele: legno liscio e lucido con riflesso al centro (luce a cilindro, non sul bordo), poco dettaglio, corteccia scura rimasta solo ad anello sulle giunture, sul nodo e alla base dei rami. Cuoio cioccolato con fasce quasi nere. Bronzo abbassato di 1-2 toni con gola d0 per staccarsi dal miele.",
+  "paint": {
+    "palette": {
+      "m0": "#361c26",
+      "m1": "#5e3230",
+      "m2": "#93583a",
+      "m3": "#c08048",
+      "m4": "#dba45c",
+      "m5": "#efc679",
+      "m6": "#fae0a5",
+      "k0": "#1c1016",
+      "k1": "#301a20",
+      "k2": "#4a2a28",
+      "k3": "#683c30",
+      "k4": "#84503a",
+      "d0": "#2b1120",
+      "d1": "#45182a",
+      "d2": "#622330",
+      "d3": "#823232",
+      "d4": "#a14530",
+      "d5": "#bd5c31",
+      "d6": "#d57636",
+      "d7": "#e69340",
+      "d8": "#f2b052",
+      "d9": "#fad07a"
+    },
+    "ramps": {},
+    "ops": [
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "*"
+        },
+        "color": "m4"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_c"
+          ],
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "JKKK",
+          "SJJK",
+          "BLBS",
+          "BLBS",
+          "BLMS",
+          "BLMS",
+          "BLMS",
+          "BLBS",
+          "BLBS",
+          "MLBS",
+          "MLBS",
+          "BLBS",
+          "BLBS",
+          "BLBS"
+        ],
+        "key": {
+          "L": "m5",
+          "B": "m4",
+          "M": "m3",
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_c"
+          ],
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "KKKJ",
+          "KJJS",
+          "SBLB",
+          "SBLB",
+          "SMLB",
+          "SMLB",
+          "SMLB",
+          "SBLB",
+          "SBLB",
+          "SBLM",
+          "SBLM",
+          "SBLB",
+          "SBLB",
+          "SBLB"
+        ],
+        "key": {
+          "L": "m5",
+          "B": "m4",
+          "M": "m3",
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_c"
+          ],
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "KKKJ",
+          "KJJS",
+          "SBLB",
+          "SBLB",
+          "SMLB",
+          "SMLB",
+          "SMLB",
+          "SBLB",
+          "SBLB",
+          "SBLM",
+          "SBLM",
+          "SBLB",
+          "SBLB",
+          "SBLB"
+        ],
+        "key": {
+          "L": "m4",
+          "B": "m3",
+          "M": "m2",
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "JKKK",
+          "SJJK",
+          "BLBS",
+          "BLBS",
+          "BLMS",
+          "BLMS",
+          "BLMS",
+          "BLBS",
+          "BLBS",
+          "MLBS",
+          "MLBS",
+          "BLBS",
+          "BLBS",
+          "BLBS"
+        ],
+        "key": {
+          "L": "m6",
+          "B": "m5",
+          "M": "m4",
+          "S": "m3",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "KKKJ",
+          "KJJS",
+          "SBLB",
+          "SBLB",
+          "SMLB",
+          "SMLB",
+          "SMLB",
+          "SBLB",
+          "SBLB",
+          "SBLM",
+          "SBLM",
+          "SBLB",
+          "SBLB",
+          "SBLB"
+        ],
+        "key": {
+          "L": "m6",
+          "B": "m5",
+          "M": "m4",
+          "S": "m3",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "KKKJ",
+          "KJJS",
+          "SBLB",
+          "SBLB",
+          "SMLB",
+          "SMLB",
+          "SMLB",
+          "SBLB",
+          "SBLB",
+          "SBLM",
+          "SBLM",
+          "SBLB",
+          "SBLB",
+          "SBLB"
+        ],
+        "key": {
+          "L": "m5",
+          "B": "m4",
+          "M": "m3",
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_c",
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "SJJK",
+          "JKKK"
+        ],
+        "key": {
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "bottom-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "low_c",
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "KJJS",
+          "KKKJ"
+        ],
+        "key": {
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "bottom-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "up_a",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "JKKK",
+          "SJJK"
+        ],
+        "key": {
+          "S": "m2",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 6,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "low_c",
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "m5"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "low_c",
+            "low_b",
+            "up_a",
+            "up_b"
+          ],
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "m0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left",
+            "br_right",
+            "br_right_2"
+          ],
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "BLS",
+          "BLS",
+          "BLS",
+          "BMS",
+          "BLS",
+          "BLS",
+          "BLS",
+          "BLS"
+        ],
+        "key": {
+          "L": "m6",
+          "B": "m5",
+          "M": "m4",
+          "S": "m4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left",
+            "br_right",
+            "br_right_2"
+          ],
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "SLB",
+          "SLB",
+          "SLB",
+          "SMB",
+          "SLB",
+          "SLB",
+          "SLB",
+          "SLB"
+        ],
+        "key": {
+          "L": "m5",
+          "B": "m4",
+          "M": "m3",
+          "S": "m3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left",
+            "br_right",
+            "br_right_2"
+          ],
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "SJK",
+          "JKK"
+        ],
+        "key": {
+          "S": "m3",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "bottom-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left",
+            "br_right",
+            "br_right_2"
+          ],
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "KJS",
+          "KKJ"
+        ],
+        "key": {
+          "S": "m3",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "bottom-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left",
+            "br_right",
+            "br_right_2"
+          ],
+          "faces": [
+            "up"
+          ]
+        },
+        "rows": [
+          "LLL",
+          "LJL",
+          "LLL"
+        ],
+        "key": {
+          "L": "m6",
+          "J": "m3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "br_left",
+            "br_right",
+            "br_right_2"
+          ],
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "m1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left_tip",
+            "br_right_tip",
+            "twig_mid"
+          ],
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "LB",
+          "LB",
+          "LB",
+          "LB",
+          "JK"
+        ],
+        "key": {
+          "L": "m6",
+          "B": "m5",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left_tip",
+            "br_right_tip",
+            "twig_mid"
+          ],
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "BL",
+          "BL",
+          "BL",
+          "BL",
+          "KJ"
+        ],
+        "key": {
+          "L": "m5",
+          "B": "m4",
+          "J": "m1",
+          "K": "m0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": [
+            "br_left_tip",
+            "br_right_tip",
+            "twig_mid"
+          ],
+          "faces": [
+            "up"
+          ]
+        },
+        "rows": [
+          "LL",
+          "LM"
+        ],
+        "key": {
+          "L": "m6",
+          "M": "m4"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": [
+            "br_left_tip",
+            "br_right_tip",
+            "twig_mid"
+          ],
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "m1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "knot_low",
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "KJJJK",
+          "JLLBK",
+          "JLKBK",
+          "JBBSK",
+          "KKKKK"
+        ],
+        "key": {
+          "K": "m0",
+          "J": "m2",
+          "L": "m5",
+          "B": "m4",
+          "S": "m3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "knot_low",
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "KJJJK",
+          "KBLLJ",
+          "KBKLJ",
+          "KSBBJ",
+          "KKKKK"
+        ],
+        "key": {
+          "K": "m0",
+          "J": "m2",
+          "L": "m5",
+          "B": "m4",
+          "S": "m3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "knot_low",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "m2"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "knot_low",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "m3",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "knot_low",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "m0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip",
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "KKKK",
+          "XXXY",
+          "YYZZ",
+          "DDKK",
+          "HHBD",
+          "BBBD",
+          "DKKK",
+          "HHBD",
+          "BBBD",
+          "DDKK",
+          "HHBD",
+          "BBDD",
+          "DDKK",
+          "DDKK",
+          "BBDK",
+          "BBBD",
+          "XXXY",
+          "YZZZ"
+        ],
+        "key": {
+          "K": "k1",
+          "D": "k2",
+          "B": "k3",
+          "H": "k4",
+          "X": "k1",
+          "Y": "k0",
+          "Z": "k0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip",
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "KKKK",
+          "YXXX",
+          "ZZYY",
+          "KKDD",
+          "DBHH",
+          "DBBB",
+          "KKKD",
+          "DBHH",
+          "DBBB",
+          "KKDD",
+          "DBHH",
+          "DDBB",
+          "KKDD",
+          "KKDD",
+          "KDBB",
+          "DBBB",
+          "YXXX",
+          "ZZZY"
+        ],
+        "key": {
+          "K": "k1",
+          "D": "k2",
+          "B": "k3",
+          "H": "k4",
+          "X": "k1",
+          "Y": "k0",
+          "Z": "k0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "wrap_a",
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "XXXYY",
+          "YYZZZ"
+        ],
+        "key": {
+          "X": "k2",
+          "Y": "k1",
+          "Z": "k0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "wrap_a",
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "YYXXX",
+          "ZZZYY"
+        ],
+        "key": {
+          "X": "k2",
+          "Y": "k1",
+          "Z": "k0"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "wrap_a",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "k1"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "wrap_a",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "k2",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "wrap_a",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "k0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "899876",
+          "321100"
+        ],
+        "key": {
+          "0": "d0",
+          "1": "d1",
+          "2": "d2",
+          "3": "d3",
+          "6": "d6",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "south",
+            "west"
+          ]
+        },
+        "rows": [
+          "678998",
+          "001123"
+        ],
+        "key": {
+          "0": "d0",
+          "1": "d1",
+          "2": "d2",
+          "3": "d3",
+          "6": "d6",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d6"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d8",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d3",
+        "width": 1,
+        "sides": [
+          "bottom",
+          "right"
+        ]
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "up"
+          ]
+        },
+        "x": 1,
+        "y": 1,
+        "w": 4,
+        "h": 4,
+        "color": "d0"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "ferrule_top",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "d1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "89876",
+          "32110"
+        ],
+        "key": {
+          "0": "d0",
+          "1": "d1",
+          "2": "d2",
+          "3": "d3",
+          "6": "d6",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "8987",
+          "3210"
+        ],
+        "key": {
+          "0": "d0",
+          "1": "d1",
+          "2": "d2",
+          "3": "d3",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "67898",
+          "01123"
+        ],
+        "key": {
+          "0": "d0",
+          "1": "d1",
+          "2": "d2",
+          "3": "d3",
+          "6": "d6",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "7898",
+          "0123"
+        ],
+        "key": {
+          "0": "d0",
+          "1": "d1",
+          "2": "d2",
+          "3": "d3",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d6"
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d8",
+        "width": 1,
+        "sides": [
+          "top",
+          "left"
+        ]
+      },
+      {
+        "op": "border",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d3",
+        "width": 1,
+        "sides": [
+          "bottom",
+          "right"
+        ]
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "up"
+          ]
+        },
+        "x": 1,
+        "y": 1,
+        "w": 3,
+        "h": 2,
+        "color": "d0"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "ring",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "d1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "butt_spike",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "987",
+          "863",
+          "631"
+        ],
+        "key": {
+          "1": "d1",
+          "3": "d3",
+          "6": "d6",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "butt_spike",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "986",
+          "863",
+          "731"
+        ],
+        "key": {
+          "1": "d1",
+          "3": "d3",
+          "6": "d6",
+          "7": "d7",
+          "8": "d8",
+          "9": "d9"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "butt_spike",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "d6"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "butt_spike",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "d3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "butt_spike",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "d3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "butt_spike",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "d1"
+      }
+    ]
+  }
+}

@@ -1,36 +1,53 @@
 # Revisione: frassino_bastone
 
-**Verdetto:** DA CORREGGERE. Modello e presa in mano sono puliti, ma il legno è beige-crema pallido, in contrasto con la lezione [CLIENTE] sul legno caldo e saturo. L'unico altro intervento serio è sulla palette, ridotta solo in parte.
+**Verdetto:** DA CORREGGERE. La struttura è pulita e senza errori tecnici, ma il fusto è un tubo uniforme a segmenti e non legge come "legno naturale e nodoso". Il nodo sembra un bullone e la metà bassa è molto più scura e sporca di quella alta.
 
-**Nota sui documenti:** `projects/frassino_bastone/brief.md` e `feedback.md` NON esistono. Ho giudicato solo con lessons.md/notes.md dello stile e con spec/paint. Il brief potrebbe essere superato o mancante. Se il cliente ha chiesto esplicitamente un frassino chiaro, il punto 1 qui sotto decade.
+Contesto: ho letto feedback.md (4 voci del 2026-12-02, l'ultima prevale). Il brief.md non esiste, quindi la fonte è solo il feedback. La richiesta attuale è legno proprio naturale e nodoso, bronzo solo su ferrule_top, ring e butt_spike, niente cristalli né rosso vivo, impugnatura dritta e centrale. Non segnalo come difetti shaft_bend, corona, gemma e collare, che il cliente ha fatto togliere. Non ci sono animazioni da controllare.
 
 ## Bloccanti — il cliente li rifiuterebbe
-1. **Legno pallido e quasi monocromatico** — cubi `shaft_up`, `shaft_low` (paint.json rampa `W0..W7`: #c0aa80, #dcc79a, #ecd9ab, #f7e9c2, #fff6da). Evidenza: in tutti i render l'asta, che è la parte più estesa, è beige-crema chiaro con contrasto interno bassissimo. Sembra un "bianco su bianco" con poca definizione. È una lezione [CLIENTE] vincolante: "Colori vivaci e saturi, mai spenti. Legno caldo arancio-dorato (#6a2c26 #9a5230 #cd8745 #e8b366 #f5d48a)". Nello stesso file di lezioni i colori pallidi/smorti sono già stati bocciati sull'oricalco. Il bastone è identico per tonalità al `frassino_arco` (stesso grigio-crema), quindi sembra una scelta di set. Ma la lezione non prevede eccezioni per il frassino. Correzione: ridefinire a mano la rampa del legno (5 toni della lezione, o un frassino dorato caldo che stia dentro quella rampa), mantenendo filo chiaro a sinistra, ombra a destra e le vene `flow` a bassissimo contrasto. Chiedere al cliente se il frassino chiaro è voluto, e allineare arco e bastone.
+- **Il fusto non legge come legno organico e nodoso.**
+  - Dove: low_b, low_c, up_a, up_b, rami della cima. Render front, back, side e 3/4, più il confronto con rif_bastoni_organici_cliente.png.
+  - Evidenza: tutti i segmenti sono tubi 2×6/7×2 della stessa sezione, senza rastremazione. Il risultato è un braccio o un flettente a zig-zag, simile al frassino_arco. Nel riferimento il tronco si ingrossa, ha radici e rami irregolari, e la cima è asimmetrica e ricca (riccioli, rami corti). Qui la cima è una "Y" quasi simmetrica a due rametti sottili (1 unità di larghezza) che si legge debole.
+  - Correzione: variare lo spessore. Per esempio il fusto basso a 2.5–3 e quello alto a 1.5–2, con un rigonfiamento in cima sotto i rami e una base più larga o con 1–2 radici corte ruotate a 22.5°/45° attorno al puntale. Aggiungere un ramo laterale più lungo e un ricciolo o uncino sulla cima, in modo che non sia una Y.
+- **Il nodo (knot_low) sembra un bullone.**
+  - Dove: knot_low, y ≈ -1..1.5. Zoom [5,-6,5]-[14,5,11], viste front, back e 3/4.
+  - Evidenza: è un cubo 2.5³ quasi quadrato, con un pixel scuro centrale (a1) circondato da un anello chiaro (a5). La lezione 2026-12-02 dice espressamente che un anello quadrato chiaro sembra un bullone. In 3/4 è un cubo incollato al fusto. Il validatore lo segnala come non a contatto con altri cubi, e sembra incollato a un lato.
+  - Correzione: ridipingerlo come anello a rombo con angoli di mezzo tono e cuore scuro, oppure sostituirlo con un cubo ruotato a 45° su z, più piccolo (2×2), che sporge dal tratto. Poi sovrapporlo di 0.25–0.5 al segmento.
 
 ## Importanti
-1. **Palette fuori misura** — validate: 36 colori unici (tipico 16), solo 44% dei pixel vicino alla palette dello stile. La rampa B ha 11 toni, quella W 10, e si aggiungono G, L e R. La saturazione dei rossi accettata dal cliente copre solo in parte il warning. Correzione: ridurre B a ~7 toni e fondere G (foglie oro) con B/oro della rampa; eliminare i toni inutilizzati (W0, W7 se non si usano).
-2. **Chiome `leaf_l` / `leaf_r`** — due rombi oro (G) ai lati del collare, 1.5×1.5×0.5 a 45°. Nel render frontale e 3/4 sembrano gemme o borchie appese al collare, non fanno parte dell'artiglio. Il nome "leaf" e la lezione "bastoni PULITI, niente foglie" li rendono a rischio. Sono sulla testa e non sono rametti, quindi non sono vietati. Correzione: o diventano radici/artigli che partono dal collare (cubi ruotati allungati verso l'esterno, nello stesso bronzo dei bracci), oppure si tolgono. In ogni caso rinominarli.
-3. **Testa sottile di profilo** — da est/ovest la testa è una lama di 0.5–1 unità con in mezzo il cristallo (`arm_tip` 0.5, `arm_mid` 1). Il vano tra gli artigli sparisce, e da lato il bastone ha un "ago" in cima. Non è un errore grave. Se il cliente vuole una testa leggibile a 360°, aggiungere due artigli in profondità (z) o ruotare di 90° una coppia.
+- **La metà bassa (low_c) è molto più scura e sporca di quella alta.**
+  - Dove: low_c, texture a0..a2. Render front e 3/4.
+  - Evidenza: le fessure sono quasi nere (a0 #2b1f2d), lunghe 4–5 righe, su un corpo viola-grigio con la colonna d'ombra larga. Sembra legno bruciato o un altro materiale accanto al frassino chiaro di low_b. Nella vista laterale le fessure si allineano in colonna (curtain-look).
+  - Correzione: schiarire un tono (fessure a1/a2, non a0, e ombra a2). Accorciare le fessure a 3 righe e spostarle in altezza tra north ed east.
+- **Il legno è grigio-rosato e spento.**
+  - Dove: rampa a0..a6. Validatore: hue shift -6.7° (lo stile usa +10°) e palette al 47%.
+  - Evidenza: la lezione [CLIENTE] chiede colori vivaci e saturi e legno caldo. Qui le ombre sono prugna-grigie e le luci beige polvere. È accettabile come "frassino chiaro" (feedback n.3), ma le luci non sono calde e le ombre sono sporche.
+  - Correzione: ridefinire a mano i toni. Luci calde (#f0d8a8), mezzi toni miele (#c9a572), ombre più fredde ma più sature (viola-bruno #5a3a4a). Non applicare rampe automatiche.
+- **Presa non perfettamente sulla fascia.**
+  - Dove: display.thirdperson con translation [0,0,0]. La mano cade a y=8 (centro del grip), mentre wrap_a è a y=5.5–6.5, 2 unità più in basso.
+  - Evidenza: la lezione [CLIENTE] dice che la mano stringe il centro della fascia. Nel render "in mano" la mano è sopra la fascia e l'impugnatura sporge in modo regolare, ma la fascia è sotto il pugno. Il render in mano è piccolo e non ho potuto zoomarlo.
+  - Correzione: o spostare wrap_a al centro del grip (y≈8), o aggiungere una translation y di circa +1.3 (2 × 0.65) nella presa.
 
 ## Minori
-- **Spessore dell'asta** — `shaft_low` 1.5×1.5, grip e `shaft_up` 2×2: la parte sotto l'impugnatura è più sottile della parte alta. Si vede come scalino alle ghiere. Sembra una rastremazione voluta, ma il motivo va confermato.
-- **Cubi staccati** — validate segnala `arm_mid_r/l` come non a contatto: falso allarme, nei render zoomati (fronte, retro e 3/4) si agganciano al braccio diagonale senza fessura.
-- **paint.json** — contiene ripetizioni delle patterns della gemma (north/south riscritte 4–5 volte, alcune scambiate). Lo stato finale è corretto: highlight in alto a sinistra sulla north e specchiato sulla south, come da lezione. Va comunque ripulito per evitare regressioni quando si rimette mano.
-- **Vene del legno** — nella vista 3/4 si vedono alcune macchie irregolari di toni Wv/Wu e il "nodo" dipinto di 2×4 px sul north di `shaft_up`. Non è puntinato, ma un frassino pulito (lezione sui bastoni) starebbe meglio con vene più lunghe e continue.
-- **Display** — `head` ha translation y=10, scala 0.6 non verificata. La mano sinistra riusa gli stessi valori mirrorati e va bene.
-- **Gemma** — rubino rosso. La lezione cliente cita "cristalli ciano/viola luminosi" mentre notes.md ammette ciano, verde acqua o rosso. Basta confermare col cliente.
+- **butt_spike incoerente tra viste.** In front/back è un rombo arancio con luce (bronzo vivo), mentre in side è un blocco rosso scuro piatto (east d7, west d4, ma la faccia visibile è d2/d3). Uniformare le facce laterali con lo stesso rombo, o ridurre la saturazione del puntale ("bronzo sobrio").
+- **Ferrule_top e ring molto luminosi e saturi** (d9/dA quasi bianchi, d2 rosso). Il feedback chiede niente rosso vivo e richiami sobri. Scurire dA e togliere il bordo rosso sul fondo.
+- **twig_mid** (1×2.5, tonalità più chiara di up_a) sembra un moncone appiccicato. Dargli lo stesso tono del fusto, o allungarlo e incurvarlo.
+- **Scalino chiaro tra low_b e low_c** (faccia up a5 che emerge sul lato, vista laterale a y≈-3). Dipingere la faccia up come il corpo (a3/a4) o abbassare il cubo di 0.125.
+- **Cunei vuoti piccoli** alle giunture grip/low_b e grip/up_a, dove il segmento ruotato incontra il grip dritto. Visibili solo in zoom e riempiti dal render. Non toccare se il cliente non li nota, ma tenerli presenti.
+- **br_left_tip e br_right_tip** sono cubi da 1 unità, più sottili dei rami (1.5), e il validatore li segnala come non a contatto. Nel render sembrano attaccati. Sovrapporli di 0.25.
 
 ## Cosa funziona (da non toccare)
-- Sagoma e proporzioni: asta di ~43 unità, tre parti leggibili (puntale, impugnatura a fasce, testa con cristallo), testa più ornata e più larga del resto.
-- Presa: la fascia rossa dell'impugnatura è centrata a y=8, quindi display translation [0,0,0] va bene. Nei render "in mano" la mano cade sulla fascia, con anelli oro sopra e sotto.
-- Scala in mano: ~1.7 blocchi, la punta arriva sopra la testa, nel range cliente 1.6–1.9. thirdperson 0.65, firstperson 0.6, gui 0.48 con rot -45° su z, ground 0.4 sono coerenti con la lezione.
-- Impugnatura: fasce rosse con intreccio, cuoio scuro sopra e sotto (~1/3), ghiere e anelli oro con smusso chiaro/scuro. Come richiesto dalle regole dello stile.
-- Gemma a rombo 6×6 con luce in alto a sinistra, ben definita, unico colore saturo come da notes.
-- Artigli bronzo a due segmenti + punta a 22.5° (multipli di 22.5° rispettati), gomito senza fessure.
-- Pomolo/puntale a rombo ruotato con base a disco: non è un cubo semplice.
-- Nessuna animazione nello spec, quindi non c'erano alette/ali da controllare.
+- Impugnatura (grip): fasciatura a fasce di cuoio brune alternate a righe scure. Con la ghiera e la fascia chiara è leggibile e pulita.
+- Proporzioni e scala: ~40.5 unità × 0.65, cioè circa 1.7 blocchi in mano, a spalla/testa come richiesto. Il modello sta dentro -16..32.
+- Nessun z-fighting e nessun mixel. Le facce ruotate sono state spostate di 0.125 in z.
+- Geometria rispetta il feedback: niente cristalli, bronzo solo su ferrule_top, ring e butt_spike.
+- Le fessure sul fusto alto (up_a/up_b) sono ben dosate e leggibili.
 
 ## Controlli automatici
-- **auto_checks:** nessuna segnalazione. Non ci sono lame né ali, quindi le verifiche su punte/lame e ali non erano applicabili.
-- **validate:** 86/100, 0 errori. Warning "36 colori unici" e "solo 44% vicino alla palette" **confermati** e riportati come Importante 1; il warning palette sul rosso è accettato dalle lezioni, ma 36 colori sono troppi anche per quel margine. INFO "arm_mid_r/l non toccano": **scartato** dopo aver guardato i render zoomati della testa. Copertura UV 55%. Nessun z-fighting, nessun overlap UV né fori trasparenti visibili.
-- **Compare con frassino_arco:** stessa mano (stessa rampa legno, grip rosso e oro, ghiere uguali): il set è coerente. È proprio per questo che il difetto del legno pallido va corretto su entrambi.
+- **auto_checks:** nessuna segnalazione. È coerente con quanto ho visto: non ci sono lame, ali né armi in rotazione.
+- **validate:** 93/100, 16 cubi.
+  - WARNING palette al 47%: confermato come legno spento (vedi Importanti), non un errore tecnico.
+  - INFO cubi flottanti (knot_low, br_left_tip, br_right_tip): confermato visivamente solo per il nodo, che sembra incollato (vedi Bloccanti); le punte dei rami sembrano attaccate (vedi Minori).
+  - INFO hue shift negativo: confermato.
+  - INFO copertura UV al 54%: non rilevante.
+- **compare_with_references:** il confronto con project:frassino_arco mostra stessa rampa e stessi bronzi. Il bastone è più grigio e scuro dell'arco, che ha luci miele calde: la stessa mano, ma la rampa è peggiorata. Con il riferimento organico del cliente c'è una forte distanza di forma (vedi primo Bloccante). list_references per lo stile non ha restituito riferimenti.

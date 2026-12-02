@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { Img } from "../core/image";
 import { median, quantile, round } from "../core/math";
 import { toHex, type RGBA } from "../core/color";
@@ -9,7 +10,7 @@ import { medianCut, modelMetrics, type ModelMetrics } from "./metrics";
 import { renderTexture, renderViews } from "../render/render";
 
 /** cartella del codice (knowledge/) */
-export const CODE_ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
+export const CODE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 /** cartella dati (styles/, projects/): sovrascrivibile con ARTIST_HOME */
 export const ROOT = process.env.ARTIST_HOME ? path.resolve(process.env.ARTIST_HOME) : CODE_ROOT;
 export const STYLES_DIR = path.join(ROOT, "styles");

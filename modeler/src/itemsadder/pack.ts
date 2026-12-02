@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import { makeZip } from "../util/zip";
 import { ROOT } from "../analyze/style";
 import { PROJECTS_DIR } from "../project";
 
@@ -371,10 +371,10 @@ export function buildItemsAdderPack(config: Config, outRoot = path.join(ROOT, "d
   try {
     const zp = path.join(outRoot, `${config.packName}.zip`);
     fs.rmSync(zp, { force: true });
-    execFileSync("zip", ["-r", "-q", zp, "plugins", "LEGGIMI.md"], { cwd: dir });
+    makeZip(zp, dir, ["plugins", "LEGGIMI.md"]);
     zip = zp;
   } catch {
-    report.push("⚠ zip non disponibile: usa la cartella generata");
+    report.push("⚠ impossibile creare lo zip: usa la cartella generata");
   }
   return { dir, zip, items: itemCount, armorSets: sets.size, mobs: mobCount, report };
 }

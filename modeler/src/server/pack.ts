@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import { makeZip } from "../util/zip";
 import { allGroups, type Animation, type Model } from "../bbmodel/model";
 import { buildProject, exportProject, projectDir } from "../project";
 
@@ -218,7 +218,7 @@ export function buildPack(project: string, o: PackOptions = {}): PackResult {
   try {
     zip = path.join(projectDir(project), `${mid}_server_pack.zip`);
     fs.rmSync(zip, { force: true });
-    execFileSync("zip", ["-qr", zip, "plugins", "LEGGIMI.md"], { cwd: dir });
+    makeZip(zip, dir, ["plugins", "LEGGIMI.md"]);
   } catch {
     zip = undefined;
     notes.push("Comando `zip` non disponibile: archivia a mano la cartella server_pack/.");

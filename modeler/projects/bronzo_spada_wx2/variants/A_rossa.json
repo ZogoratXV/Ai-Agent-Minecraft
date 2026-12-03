@@ -1,0 +1,1007 @@
+{
+  "note": "Bronzo arancio-rosso, pannello bordeaux a blocchetti squadrati 3 toni + centro chiaro 2px; guardia in metallo malva come la spada rossa di riferimento, gemma arancio con cornice scura, ghiera oro.",
+  "paint": {
+    "palette": {
+      "bA": "#ffd679",
+      "bB": "#f99a3c",
+      "bC": "#e0603a",
+      "bD": "#8e2a3a",
+      "bE": "#561a3a",
+      "bF": "#33102c",
+      "p5": "#f39a52",
+      "p4": "#ef7b45",
+      "p3": "#d2503a",
+      "p2": "#a8323e",
+      "p1": "#86233e",
+      "p0": "#5f1838",
+      "g5": "#ecb79c",
+      "g4": "#c98b80",
+      "g3": "#a0646e",
+      "g2": "#7c4860",
+      "g1": "#58314e",
+      "g0": "#3a1f3a",
+      "y5": "#fff0a8",
+      "y4": "#f5c95a",
+      "y3": "#d8963a",
+      "y2": "#a8602e",
+      "y1": "#6e3428",
+      "e0": "#3a1028",
+      "e1": "#c2401e",
+      "e2": "#f47a1e",
+      "e3": "#ffb340",
+      "eW": "#ffffff",
+      "l0": "#1c1422",
+      "l1": "#2c2234",
+      "l2": "#44384e",
+      "l3": "#5c4e68"
+    },
+    "ramps": {},
+    "ops": [
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "AB3334422BBBA",
+          "AB333442221BB",
+          "AB3334422210C",
+          "AB3334422210C",
+          "AB3334422210C",
+          "AB4434422210C",
+          "AB4434422210C",
+          "AB3334422210C",
+          "AB3334422210C",
+          "AB3334421110C",
+          "AB2234421110C",
+          "AB2234421110C",
+          "AB3334422210C",
+          "AB3334423310C",
+          "AB3334423310C",
+          "AB4434422210C",
+          "AB4434422210C",
+          "AB4434422210C",
+          "AB3334422210C",
+          "AB3334421110C",
+          "AB3334421110C",
+          "AB2234422210C",
+          "AB2234422210C",
+          "AB3334422210C",
+          "AB3334423310C",
+          "AB3334423310C",
+          "AB4434422210C",
+          "AB4434422210C",
+          "AB3334421110C",
+          "AB3334421110C",
+          "AB3334421110C",
+          "AB3334422210C",
+          "AB3334422210C",
+          "AB2233322110C",
+          "AB1122211000C",
+          "ABBBBBBBBBBBC",
+          "BCDDDDDDDDDDE",
+          "CDDEEEEEEEEEE",
+          "EEEEEEEEEEEEE",
+          "EEEEEEEEEEEEE"
+        ],
+        "key": {
+          "0": "p0",
+          "1": "p1",
+          "2": "p2",
+          "3": "p3",
+          "4": "p4",
+          "5": "p5",
+          "A": "bA",
+          "B": "bB",
+          "C": "bC",
+          "D": "bD",
+          "E": "bE",
+          "F": "bF"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "ABBB2244333BA",
+          "BB122244333BA",
+          "C0122244333BA",
+          "C0122244333BA",
+          "C0122244333BA",
+          "C0122244344BA",
+          "C0122244344BA",
+          "C0122244333BA",
+          "C0122244333BA",
+          "C0111244333BA",
+          "C0111244322BA",
+          "C0111244322BA",
+          "C0122244333BA",
+          "C0133244333BA",
+          "C0133244333BA",
+          "C0122244344BA",
+          "C0122244344BA",
+          "C0122244344BA",
+          "C0122244333BA",
+          "C0111244333BA",
+          "C0111244333BA",
+          "C0122244322BA",
+          "C0122244322BA",
+          "C0122244333BA",
+          "C0133244333BA",
+          "C0133244333BA",
+          "C0122244344BA",
+          "C0122244344BA",
+          "C0111244333BA",
+          "C0111244333BA",
+          "C0111244333BA",
+          "C0122244333BA",
+          "C0122244333BA",
+          "C0112233322BA",
+          "C0001122211BA",
+          "CBBBBBBBBBBBA",
+          "EDDDDDDDDDDCB",
+          "EEEEEEEEEEDDC",
+          "EEEEEEEEEEEEE",
+          "EEEEEEEEEEEEE"
+        ],
+        "key": {
+          "0": "p0",
+          "1": "p1",
+          "2": "p2",
+          "3": "p3",
+          "4": "p4",
+          "5": "p5",
+          "A": "bA",
+          "B": "bB",
+          "C": "bC",
+          "D": "bD",
+          "E": "bE",
+          "F": "bF"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "bB"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "east"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 2,
+        "h": 1,
+        "color": "bA"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "east"
+          ]
+        },
+        "x": 0,
+        "y": 36,
+        "w": 2,
+        "h": 4,
+        "color": "bD"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "bE"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "west"
+          ]
+        },
+        "x": 0,
+        "y": 36,
+        "w": 2,
+        "h": 4,
+        "color": "bF"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "blade",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "bA"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "blade_tip",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "AAAAAAAAAAAA",
+          "ABBBBBBBBBBB",
+          "AB3344BBBBBB",
+          "AB333BBBBBBB",
+          "AB3BBBBBBBBB"
+        ],
+        "key": {
+          "0": "p0",
+          "1": "p1",
+          "2": "p2",
+          "3": "p3",
+          "4": "p4",
+          "A": "bA",
+          "B": "bB",
+          "C": "bC"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "blade_tip",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "AAAAAAAAAAAA",
+          "BBBBBBBBBBBA",
+          "C012224433BA",
+          "0122224433BA",
+          "0122244333BA"
+        ],
+        "key": {
+          "0": "p0",
+          "1": "p1",
+          "2": "p2",
+          "3": "p3",
+          "4": "p4",
+          "A": "bA",
+          "B": "bB",
+          "C": "bC"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "blade_tip",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "bA"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "blade_tip",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "bB"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "555555555555555555555553",
+          "544444444444444444444421",
+          "544443333333333133333321",
+          "544443333333333133333321",
+          "543333333333333133333321",
+          "543333333333333133322221",
+          "543333333333333133322221",
+          "542222222222222122222221",
+          "411111111111111111111110"
+        ],
+        "key": {
+          "0": "g0",
+          "1": "g1",
+          "2": "g2",
+          "3": "g3",
+          "4": "g4",
+          "5": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "355555555555555555555555",
+          "124444444444444444444445",
+          "123333331333333333344445",
+          "123333331333333333344445",
+          "123333331333333333333345",
+          "122223331333333333333345",
+          "122223331333333333333345",
+          "122222221222222222222245",
+          "011111111111111111111114"
+        ],
+        "key": {
+          "0": "g0",
+          "1": "g1",
+          "2": "g2",
+          "3": "g3",
+          "4": "g4",
+          "5": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g4"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "up"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 1,
+        "color": "g5"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g1"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "g4"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "east"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 1,
+        "color": "g5"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "east"
+          ]
+        },
+        "x": 0,
+        "y": 8,
+        "w": 4,
+        "h": 1,
+        "color": "g2"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "g2"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "west"
+          ]
+        },
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 1,
+        "color": "g3"
+      },
+      {
+        "op": "rect",
+        "target": {
+          "cubes": "guard_plate",
+          "faces": [
+            "west"
+          ]
+        },
+        "x": 0,
+        "y": 8,
+        "w": 4,
+        "h": 1,
+        "color": "g0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "guard_point",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "222222223321",
+          "222222223321",
+          "222222223321",
+          "222222223321",
+          "222222223321",
+          "222222223321",
+          "222222223321",
+          "222222223321",
+          "333333333321",
+          "333333333321",
+          "444444444431",
+          "555555555553"
+        ],
+        "key": {
+          "0": "g0",
+          "1": "g1",
+          "2": "g2",
+          "3": "g3",
+          "4": "g4",
+          "5": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "guard_point",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "123322222222",
+          "123322222222",
+          "123322222222",
+          "123322222222",
+          "123322222222",
+          "123322222222",
+          "123322222222",
+          "123322222222",
+          "123333333333",
+          "123333333333",
+          "134444444444",
+          "355555555555"
+        ],
+        "key": {
+          "0": "g0",
+          "1": "g1",
+          "2": "g2",
+          "3": "g3",
+          "4": "g4",
+          "5": "g5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_point",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "g4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_point",
+          "faces": [
+            "west"
+          ]
+        },
+        "color": "g1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "guard_gem",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "oooooo",
+          "owccbo",
+          "occbbo",
+          "ocbbao",
+          "obbaao",
+          "oooooo"
+        ],
+        "key": {
+          "o": "e0",
+          "a": "e1",
+          "b": "e2",
+          "c": "e3",
+          "w": "eW"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "guard_gem",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "oooooo",
+          "obccwo",
+          "obbcco",
+          "oabbco",
+          "oaabbo",
+          "oooooo"
+        ],
+        "key": {
+          "o": "e0",
+          "a": "e1",
+          "b": "e2",
+          "c": "e3",
+          "w": "eW"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_gem",
+          "faces": [
+            "up",
+            "east"
+          ]
+        },
+        "color": "e1"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "guard_gem",
+          "faces": [
+            "down",
+            "west"
+          ]
+        },
+        "color": "e0"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip",
+          "faces": [
+            "north",
+            "east"
+          ]
+        },
+        "rows": [
+          "qppp",
+          "srrq",
+          "srrq",
+          "qqqp",
+          "srrq",
+          "srrq",
+          "qqqp",
+          "srrq",
+          "srrq",
+          "qqpp"
+        ],
+        "key": {
+          "p": "l0",
+          "q": "l1",
+          "r": "l2",
+          "s": "l3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "pppq",
+          "qrrs",
+          "qrrs",
+          "pqqq",
+          "qrrs",
+          "qrrs",
+          "pqqq",
+          "qrrs",
+          "qrrs",
+          "ppqq"
+        ],
+        "key": {
+          "p": "l0",
+          "q": "l1",
+          "r": "l2",
+          "s": "l3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "grip",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "pppp",
+          "rqqp",
+          "rqqp",
+          "pppp",
+          "rqqp",
+          "rqqp",
+          "pppp",
+          "rqqp",
+          "rqqp",
+          "pppp"
+        ],
+        "key": {
+          "p": "l0",
+          "q": "l1",
+          "r": "l2",
+          "s": "l3"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ghiera",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "55554",
+          "33221"
+        ],
+        "key": {
+          "1": "y1",
+          "2": "y2",
+          "3": "y3",
+          "4": "y4",
+          "5": "y5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ghiera",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "45555",
+          "12233"
+        ],
+        "key": {
+          "1": "y1",
+          "2": "y2",
+          "3": "y3",
+          "4": "y4",
+          "5": "y5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ghiera",
+          "faces": [
+            "east"
+          ]
+        },
+        "rows": [
+          "55555",
+          "33333"
+        ],
+        "key": {
+          "1": "y1",
+          "2": "y2",
+          "3": "y3",
+          "4": "y4",
+          "5": "y5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "ghiera",
+          "faces": [
+            "west"
+          ]
+        },
+        "rows": [
+          "33333",
+          "11111"
+        ],
+        "key": {
+          "1": "y1",
+          "2": "y2",
+          "3": "y3",
+          "4": "y4",
+          "5": "y5"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "ghiera",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "y4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "ghiera",
+          "faces": [
+            "down"
+          ]
+        },
+        "color": "y1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel",
+          "faces": [
+            "north"
+          ]
+        },
+        "rows": [
+          "544442",
+          "533321",
+          "53wb21",
+          "53ba21",
+          "432221",
+          "422210"
+        ],
+        "key": {
+          "0": "g0",
+          "1": "g1",
+          "2": "g2",
+          "3": "g3",
+          "4": "g4",
+          "5": "g5",
+          "w": "eW",
+          "b": "e2",
+          "a": "e1"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "pommel",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "244445",
+          "123335",
+          "12bw35",
+          "12ab35",
+          "122234",
+          "012224"
+        ],
+        "key": {
+          "0": "g0",
+          "1": "g1",
+          "2": "g2",
+          "3": "g3",
+          "4": "g4",
+          "5": "g5",
+          "w": "eW",
+          "b": "e2",
+          "a": "e1"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel",
+          "faces": [
+            "east"
+          ]
+        },
+        "color": "g4"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel",
+          "faces": [
+            "up"
+          ]
+        },
+        "color": "g3"
+      },
+      {
+        "op": "fill",
+        "target": {
+          "cubes": "pommel",
+          "faces": [
+            "down",
+            "west"
+          ]
+        },
+        "color": "g1"
+      },
+      {
+        "op": "pattern",
+        "target": {
+          "cubes": "blade_tip",
+          "faces": [
+            "south"
+          ]
+        },
+        "rows": [
+          "AAAAAAAAAAAA",
+          "BBBBBBBBBBBA",
+          "C222224433BA",
+          "C222224433BA",
+          "C222244333BA"
+        ],
+        "key": {
+          "2": "p2",
+          "3": "p3",
+          "4": "p4",
+          "A": "bA",
+          "B": "bB",
+          "C": "bC"
+        },
+        "x": 0,
+        "y": 0,
+        "tile": false,
+        "anchor": "top-left"
+      }
+    ]
+  }
+}

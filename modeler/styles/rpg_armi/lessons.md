@@ -136,3 +136,10 @@ Cinque immagini inviate dal cliente (salvate solo in locale: `styles/rpg_armi/re
   - **Tre archi (pixel art)**: sagoma simmetrica a «V» con segmenti DRITTI e angolari (niente curve morbide), impugnatura centrale fatta di anelli concentrici a rombo (luce al centro, scuro fuori), puntali quadrati con gemma e piccole penne/schegge a diagonale, corda come linea luminosa a segmenti; una rampa per arco (verde-grigio, blu-navy-bianco, viola-arancio-rosa) + particelle esagonali fluttuanti.
   - **Lama curva (3D)**: lama a gradini (scalinata di cubi) con bordo chiaro e corpo scuro in 2-3 bande, guardia dorata fatta di tubi angolari piegati, impugnatura a righe grigio/marrone con due cappucci dorati.
   Linea comune: sagome grafiche e leggibili, pochi toni per materiale, forme geometriche (rombi, V, mezzelune) ripetute come motivo, accenti luminosi.
+- **Sei modelli 3D in più dello stesso riferimento (2026-12-03, `wangxi/`)** [DA CONFERMARE]:
+  - **Spada semplice d'acciaio** (la più vicina a un T1): lama piatta a bande (filo bianco, centro grigio-azzurro chiaro, lato in ombra blu-grigio), punta spezzata a gradino, guardia a traversa dritta in oro con rombo/gemma centrale piccola, impugnatura scura corta con due ghiere dorate. Pochissimi cubi, colori piatti, nessun dettaglio dipinto.
+  - **Spada di fuoco e spada di ghiaccio**: lama con centro luminoso + fianchi scuri, una sola scanalatura a «gradini» luminosa (cyan o arancio), guardia in oro con tubi piegati ad angolo (L, Z) e gemma a rombo; impugnatura viola-grigia a quadrettoni.
+  - **Spada oro ornata**: lama dorata con fasce chiare/scure e guardia a volute fatte di piccoli cubi a L; resta leggibile perché i toni sono pochi (4-5) e la sagoma è netta.
+  - **Spada con ali**: guardia a piume grigio-scuro in 3 toni, lama a fiamma color crema-arancio; pomolo a rombo.
+  - **Arco 3D viola**: asta centrale sottile con fasce dorate, due teste uguali a rombo con gemma, flettenti dritti con schegge a spina: simmetria totale.
+  Linea comune ai T1: lama = 3-4 bande piatte; guardia = 3-6 cubi a L/rombo in oro; impugnatura corta scura con 1-2 ghiere; massimo 3-4 colori.

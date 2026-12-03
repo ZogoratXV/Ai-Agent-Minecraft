@@ -143,3 +143,11 @@ Cinque immagini inviate dal cliente (salvate solo in locale: `styles/rpg_armi/re
   - **Spada con ali**: guardia a piume grigio-scuro in 3 toni, lama a fiamma color crema-arancio; pomolo a rombo.
   - **Arco 3D viola**: asta centrale sottile con fasce dorate, due teste uguali a rombo con gemma, flettenti dritti con schegge a spina: simmetria totale.
   Linea comune ai T1: lama = 3-4 bande piatte; guardia = 3-6 cubi a L/rombo in oro; impugnatura corta scura con 1-2 ghiere; massimo 3-4 colori.
+- **Otto armi 3D in più dello stesso riferimento (2026-12-03, `wangxi/`)** [DA CONFERMARE]: qui il TEXTURING è dipinto, non piatto, ma con regole molto precise:
+  - **Bordo chiaro di 1 px** (rim light) lungo tutto il contorno di ogni forma (lama, guardia, volute), poi riempimento interno a 2-3 toni a macchie squadrate e «a gradini» (mai puntini isolati: blocchetti di 2-4 px allineati alla direzione della forma). Il bordo è del colore più chiaro della rampa del materiale; l'ombra interna vira verso viola/bordeaux.
+  - **Scanalatura centrale** con motivo ripetuto (trattini a gradini o rombetti piccoli) dello stesso colore del bordo; la punta e la base hanno un bordo ispessito.
+  - **Guardia**: una forma sola e riconoscibile (triangolo con gemma/occhio, volute a spirale quadrata, rami/spine, piume) con la gemma/occhio come punto focale (quadrato 2x2 con riflesso 1 px bianco).
+  - **Impugnatura**: stesso materiale scuro con 1-2 ghiere e un pomolo a rombo con gemma piccola.
+  - **Ascia**: lama a «mezzaluna» ottenuta con bordo chiaro + riempimento scuro; testa con cristalli a punta; manico di legno con fasce colorate; eventuale filo/nastro appeso.
+  - Lama larga e tozza (2-3 volte più larga dei miei T1): sagome «fumettose» e massicce, spesso con punta a gradino.
+  - Ombra proiettata viola scuro sul bordo opposto alla luce: dà volume alla forma piatta.

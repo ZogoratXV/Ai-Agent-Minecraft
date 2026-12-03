@@ -1,0 +1,367 @@
+{
+  "name": "bronzo_spada_wx",
+  "output": "model",
+  "format": "java_block",
+  "pixelsPerUnit": 2,
+  "texture": {
+    "width": 64,
+    "height": 64
+  },
+  "bones": [],
+  "cubes": [
+    {
+      "name": "blade",
+      "from": [
+        5.5,
+        4.25,
+        7.5
+      ],
+      "to": [
+        10.5,
+        26.25,
+        8.5
+      ],
+      "hideFaces": [
+        "down",
+        "up"
+      ],
+      "uvOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "blade_tip",
+      "from": [
+        6.25,
+        24.5,
+        7.375
+      ],
+      "to": [
+        9.75,
+        28,
+        8.375
+      ],
+      "pivot": [
+        8,
+        26.25,
+        7.875
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "hideFaces": [
+        "down",
+        "west"
+      ],
+      "uvOffset": [
+        0,
+        53
+      ]
+    },
+    {
+      "name": "guard_bar",
+      "from": [
+        2.5,
+        2.75,
+        7
+      ],
+      "to": [
+        13.5,
+        4.25,
+        9
+      ],
+      "uvOffset": [
+        0,
+        46
+      ]
+    },
+    {
+      "name": "guard_end_l",
+      "from": [
+        12,
+        4.25,
+        7
+      ],
+      "to": [
+        13.5,
+        6.25,
+        9
+      ],
+      "hideFaces": [
+        "down"
+      ],
+      "uvOffset": [
+        50,
+        0
+      ]
+    },
+    {
+      "name": "guard_end_r",
+      "from": [
+        2.5,
+        4.25,
+        7
+      ],
+      "to": [
+        4,
+        6.25,
+        9
+      ],
+      "hideFaces": [
+        "down"
+      ],
+      "uvFrom": "guard_end_l",
+      "mirrorUv": true
+    },
+    {
+      "name": "guard_core",
+      "from": [
+        6,
+        1.5,
+        6.75
+      ],
+      "to": [
+        10,
+        5.5,
+        9.25
+      ],
+      "pivot": [
+        8,
+        3.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "uvOffset": [
+        24,
+        0
+      ]
+    },
+    {
+      "name": "ferrule",
+      "from": [
+        6.5,
+        0.75,
+        6.5
+      ],
+      "to": [
+        9.5,
+        2.75,
+        9.5
+      ],
+      "uvOffset": [
+        24,
+        13
+      ]
+    },
+    {
+      "name": "grip",
+      "from": [
+        7,
+        -6.25,
+        7
+      ],
+      "to": [
+        9,
+        0.75,
+        9
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ],
+      "uvOffset": [
+        48,
+        13
+      ]
+    },
+    {
+      "name": "ghiera",
+      "from": [
+        6.5,
+        -7.25,
+        6.5
+      ],
+      "to": [
+        9.5,
+        -6.25,
+        9.5
+      ],
+      "uvOffset": [
+        24,
+        23
+      ]
+    },
+    {
+      "name": "pommel",
+      "from": [
+        6.5,
+        -10.25,
+        6.75
+      ],
+      "to": [
+        9.5,
+        -7.25,
+        9.25
+      ],
+      "pivot": [
+        8,
+        -8.75,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "uvOffset": [
+        24,
+        31
+      ]
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        -10
+      ],
+      "translation": [
+        0,
+        6.03,
+        1.06
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        10
+      ],
+      "translation": [
+        0,
+        6.03,
+        1.06
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        6.46,
+        0.59
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        6.46,
+        0.59
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.38,
+        0.38
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        12,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

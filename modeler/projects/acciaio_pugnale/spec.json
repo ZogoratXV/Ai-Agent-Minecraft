@@ -1,0 +1,246 @@
+{
+  "name": "acciaio_pugnale",
+  "output": "model",
+  "format": "java_block",
+  "pixelsPerUnit": 2,
+  "texture": {
+    "width": 64,
+    "height": 64
+  },
+  "bones": [],
+  "cubes": [
+    {
+      "name": "blade",
+      "from": [
+        6.25,
+        12,
+        7.5
+      ],
+      "to": [
+        9.75,
+        23,
+        8.5
+      ],
+      "hideFaces": [
+        "down"
+      ]
+    },
+    {
+      "name": "blade_tip",
+      "from": [
+        6.75,
+        21.75,
+        7.375
+      ],
+      "to": [
+        9.25,
+        24.25,
+        8.375
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "pivot": [
+        8,
+        23,
+        7.875
+      ]
+    },
+    {
+      "name": "guard",
+      "from": [
+        5.5,
+        11,
+        6.75
+      ],
+      "to": [
+        10.5,
+        12,
+        9.25
+      ]
+    },
+    {
+      "name": "grip",
+      "from": [
+        7,
+        7.5,
+        7
+      ],
+      "to": [
+        9,
+        11,
+        9
+      ],
+      "hideFaces": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "name": "wrap",
+      "from": [
+        6.75,
+        8.75,
+        6.75
+      ],
+      "to": [
+        9.25,
+        9.25,
+        9.25
+      ]
+    },
+    {
+      "name": "pommel",
+      "from": [
+        6.75,
+        5.5,
+        6.75
+      ],
+      "to": [
+        9.25,
+        7.5,
+        9.25
+      ]
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        -10
+      ],
+      "translation": [
+        0,
+        -1.5,
+        -0.15
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        10
+      ],
+      "translation": [
+        0,
+        -1.5,
+        -0.15
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        1.6,
+        3.55
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        1.6,
+        3.55
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -3.3,
+        -3.3,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        -3.5,
+        -3.5,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        8.8,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

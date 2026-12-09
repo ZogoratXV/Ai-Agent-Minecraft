@@ -168,3 +168,7 @@ Cinque immagini inviate dal cliente (salvate solo in locale: `styles/rpg_armi/re
 ## Serie T2 acciaio + tasso (2026-12-06)
 - Derivata dalla baseline bronzo approvata (stessa geometria, UV e presa in mano): `acciaio_spada`, `acciaio_spadone`, `acciaio_scudo`, `acciaio_pugnale`, `tasso_arco`, `tasso_bastone`.
 - Acciaio: rampa fredda grigio-azzurra (lama chiara, guardia/pomolo in acciaio scuro brunito), fasce dell'impugnatura e gemme in blu cobalto al posto del rosso. Tasso: legno rosso-bruno scuro (non pallido come il frassino), richiami in acciaio.
+
+## [CLIENTE] Posizioni in mano di riferimento (2026-12-09)
+- Il cliente ha fornito `modelli.zip` con le posizioni `display` regolate in gioco: valgono da riferimento e sovrascrivono i valori calcolati. Copiate su tutti i modelli (bronzo, frassino, acciaio, tasso). Es.: spada thirdperson dx rot [0,-90,0] T [0,5.25,1] s 0.57; spadone dx rot [-0.75,-90,0] T [0,8.25,0.71] s 0.75; pugnale T [0,-0.7,-0.12] s 0.57; arco dx T [0,-2,0.5] s 0.65; scudo dx rot [83.69,-84.73,76.06] T [2.75,-4.79,1.61].
+- Per nuove armi della stessa famiglia partire da questi valori, non dalle formule.

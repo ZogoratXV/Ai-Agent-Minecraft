@@ -172,3 +172,8 @@ Cinque immagini inviate dal cliente (salvate solo in locale: `styles/rpg_armi/re
 ## [CLIENTE] Posizioni in mano di riferimento (2026-12-09)
 - Il cliente ha fornito `modelli.zip` con le posizioni `display` regolate in gioco: valgono da riferimento e sovrascrivono i valori calcolati. Copiate su tutti i modelli (bronzo, frassino, acciaio, tasso). Es.: spada thirdperson dx rot [0,-90,0] T [0,5.25,1] s 0.57; spadone dx rot [-0.75,-90,0] T [0,8.25,0.71] s 0.75; pugnale T [0,-0.7,-0.12] s 0.57; arco dx T [0,-2,0.5] s 0.65; scudo dx rot [83.69,-84.73,76.06] T [2.75,-4.79,1.61].
 - Per nuove armi della stessa famiglia partire da questi valori, non dalle formule.
+
+## Serie T3 acciaio al crogiolo + legnoferro (2026-12-09)
+- Derivata dalla famiglia T2 (stessa geometria e `display` del cliente): `crogiolo_spada`, `crogiolo_spadone`, `crogiolo_pugnale` (netherite, fasce amatista, cuoio bruno-violaceo), `legnoferro_scudo` e `legnoferro_arco` (legno grigio-verde scuro con metallo al crogiolo e amatista).
+- Spada e spadone T3: oltre alle ali ricurve verso il basso, due speroni sopra le ali (appoggiati al bordo dell'ala, non staccati). Damascato con `flow` solo sull'anima (margin 2, 6 px) su spada/spadone; sul pugnale (lama 7 px) il flow viene a macchie → lama a fasce pulite.
+- Scudo legnoferro: piastra e retro in legno; cornice, umbone, borchie, nervatura e fasce in netherite (chiavi palette `m_*`).

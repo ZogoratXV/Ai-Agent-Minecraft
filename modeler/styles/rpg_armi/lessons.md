@@ -177,3 +177,4 @@ Cinque immagini inviate dal cliente (salvate solo in locale: `styles/rpg_armi/re
 - Derivata dalla famiglia T2 (stessa geometria e `display` del cliente): `crogiolo_spada`, `crogiolo_spadone`, `crogiolo_pugnale` (netherite, fasce amatista, cuoio bruno-violaceo), `legnoferro_scudo` e `legnoferro_arco` (legno grigio-verde scuro con metallo al crogiolo e amatista).
 - Spada e spadone T3: oltre alle ali ricurve verso il basso, due speroni sopra le ali (appoggiati al bordo dell'ala, non staccati). Damascato con `flow` solo sull'anima (margin 2, 6 px) su spada/spadone; sul pugnale (lama 7 px) il flow viene a macchie → lama a fasce pulite.
 - Scudo legnoferro: piastra e retro in legno; cornice, umbone, borchie, nervatura e fasce in netherite (chiavi palette `m_*`).
+- Spadone al crogiolo: [CLIENTE] niente linee damascate (bocciate sullo spadone); lama a fasce pulite. Il damascato resta solo sulla spada.

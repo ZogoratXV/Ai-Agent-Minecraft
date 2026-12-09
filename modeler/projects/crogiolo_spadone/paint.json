@@ -155,41 +155,6 @@
       "anchor": "top-left"
     },
     {
-      "op": "rect",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "x": 2,
-      "y": 0,
-      "w": 6,
-      "h": 48,
-      "color": "bz2"
-    },
-    {
-      "op": "flow",
-      "target": {
-        "cubes": "blade",
-        "faces": [
-          "north",
-          "south"
-        ]
-      },
-      "colors": [
-        "bz3",
-        "bz4"
-      ],
-      "direction": "vertical",
-      "spacing": 3,
-      "amplitude": 1,
-      "wavelength": 24,
-      "margin": 2,
-      "seed": 2
-    },
-    {
       "op": "fill",
       "target": {
         "cubes": "blade",

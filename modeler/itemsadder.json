@@ -43,5 +43,27 @@
       "name": "Varie"
     }
   ],
-  "items": {}
+  "items": {
+    "bronzo_spada_rpg2": {
+      "include": false
+    },
+    "bronzo_spadone_rpg2": {
+      "include": false
+    },
+    "bronzo_spada_t1": {
+      "include": false
+    },
+    "bronzo_spadone_t1": {
+      "include": false
+    },
+    "bronzo_spada_wx": {
+      "include": false
+    },
+    "bronzo_spada_wx2": {
+      "include": false
+    },
+    "bronzo_spada_team": {
+      "include": false
+    }
+  }
 }
